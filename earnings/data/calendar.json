@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-11-30T23:32:03+08:00",
+ "updated": "2026-12-01T23:25:01+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -1537,40 +1537,63 @@
    "surprisePct": 0.2
   },
   {
+   "id": "us-ism-2026-11",
+   "region": "US",
+   "name": "ISM 制造业PMI（11月）",
+   "releaseAt": "2026-12-01T23:00:00+08:00",
+   "status": "released",
+   "actual": "55.4",
+   "forecast": "55.2（ForexFactory）",
+   "previous": "55.5",
+   "verdict": "高于预期",
+   "diff": "+0.2",
+   "source": {
+    "name": "ISM 官方报告",
+    "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+   },
+   "importance": 2,
+   "surprisePct": 0.4,
+   "note": "ISM：11月制造业PMI 55.4（前值55.5）。发布前一致预期55.2见ForexFactory周历。"
+  },
+  {
    "id": "ff-USD-202612012300-ISMManufacturingPMI",
    "region": "US",
    "name": "ISM Manufacturing PMI",
    "releaseAt": "2026-12-01T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "55.4",
    "forecast": "55.2",
    "previous": "55.5",
-   "verdict": null,
-   "diff": null,
+   "verdict": "高于预期",
+   "diff": "+0.2",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "ISM 官方报告（2026年11月制造业PMI）",
+    "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": 0.4,
+   "note": "ISM：11月制造业PMI 55.4（前值55.5），连续第11个月扩张；新订单56.9，生产54.8，就业54.2，价格指数70.2。发布前一致预期55.2见ForexFactory周历。"
   },
   {
    "id": "ff-USD-202612012300-JOLTSJobOpenings",
    "region": "US",
    "name": "JOLTS Job Openings",
    "releaseAt": "2026-12-01T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "7.739M",
    "forecast": "7.49M",
-   "previous": "7.52M",
-   "verdict": null,
-   "diff": null,
+   "previous": "7.525M",
+   "verdict": "高于预期",
+   "diff": "+0.249M",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "美国劳工统计局（BLS）JOLTS 新闻稿 USDL-26-1744 / Table 1",
+    "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": 3.3,
+   "note": "BLS Table 1：10月季调后非农职位空缺773.9万（初值），空缺率4.6%；9月由约752.3万修正为752.5万。新闻稿标题口径为770万。发布前一致预期7.49M见ForexFactory周历。"
   },
   {
    "id": "ff-USD-202612032300-ISMServicesPMI",
