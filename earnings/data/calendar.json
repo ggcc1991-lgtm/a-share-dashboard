@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-11-23T23:33:02+08:00",
+ "updated": "2026-12-02T22:38:15+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -856,6 +856,25 @@
    "surprisePct": -1.2
   },
   {
+   "id": "us-ism-2026-10",
+   "region": "US",
+   "name": "ISM 制造业PMI（10月）",
+   "releaseAt": "2026-11-02T23:00:00+08:00",
+   "status": "released",
+   "actual": "55.5",
+   "forecast": "54.6（TipRanks/The Fly）",
+   "previous": "54.5",
+   "verdict": "高于预期",
+   "diff": "+0.9",
+   "source": {
+    "name": "ISM 官方报告 / 预期来自 TipRanks（The Fly）",
+    "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/"
+   },
+   "importance": 2,
+   "surprisePct": 1.6,
+   "note": "ISM：10月制造业PMI 55.5（前值54.5）。发布前一致预期 54.6 见 TipRanks/The Fly（https://www.tipranks.com/news/the-fly/october-ism-manufacturing-pmi-rises-to-55-5-from-54-5-consensus-54-6-thefly-news）。路透/Bloomberg 调查亦有 54.5 的口径。"
+  },
+  {
    "id": "us-nfp-2026-10",
    "region": "US",
    "name": "非农就业人数（10月）",
@@ -1175,221 +1194,109 @@
    "surprisePct": null
   },
   {
-   "id": "ff-USD-202611170100-FedChairmanWarshSpea",
-   "region": "US",
-   "name": "Fed Chairman Warsh Speaks",
-   "releaseAt": "2026-11-17T01:00:00+08:00",
+   "id": "cn-pmi-2026-11",
+   "region": "CN",
+   "name": "官方制造业PMI（11月）",
+   "releaseAt": "2026-11-30T09:30:00+08:00",
    "status": "released",
-   "actual": "在美联储/旧金山西储银行主办的「生产率与就业工作组」会议上发表开幕讲话：称“超级智能”(SI)将显著影响经济并对未来货币政策有重要含义；给出三种示意情景（生产率提高且接近充分就业；技术替代推高失业率；投资与估值不及预期导致经济放缓），并强调这是情景而非预测，讲话未涉及利率决定。",
-   "forecast": "暂无",
-   "previous": "暂无",
-   "verdict": "已发表（未涉及利率决定）",
-   "diff": null,
-   "impact": "High",
-   "source": {
-    "name": "美联储官网 · Chairman Warsh 开幕讲话（2026-11-16）",
-    "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm"
-   },
-   "importance": 3
-  },
-  {
-   "id": "ff-USD-202611172130-CoreRetailSalesmm",
-   "region": "US",
-   "name": "Core Retail Sales m/m",
-   "releaseAt": "2026-11-17T21:30:00+08:00",
-   "status": "released",
-   "actual": "0.6%",
-   "forecast": "0.4%",
-   "previous": "1.1%（9月修正，初值0.9%）",
-   "verdict": "高于预期",
-   "diff": "+0.2pp",
-   "impact": "High",
-   "source": {
-    "name": "美国普查局 Advance Monthly Retail Trade Survey（CB26-181，2026-11-17）",
-    "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
-   },
-   "importance": 3,
-   "surprisePct": 50.0
-  },
-  {
-   "id": "ff-USD-202611172130-RetailSalesmm",
-   "region": "US",
-   "name": "Retail Sales m/m",
-   "releaseAt": "2026-11-17T21:30:00+08:00",
-   "status": "released",
-   "actual": "0.2%",
-   "forecast": "0.2%",
-   "previous": "0.8%",
+   "actual": "49.4",
+   "forecast": "49.4（路透调查）",
+   "previous": "49.3",
    "verdict": "符合预期",
-   "diff": "0.0pp",
-   "impact": "High",
+   "diff": "0",
    "source": {
-    "name": "美国普查局 Advance Monthly Retail Trade Survey（CB26-181，2026-11-17）",
-    "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+    "name": "国家统计局",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
    },
-   "importance": 3,
+   "importance": 2,
    "surprisePct": 0.0
   },
   {
-   "id": "ff-USD-202611190300-FOMCMeetingMinutes",
-   "region": "US",
-   "name": "FOMC Meeting Minutes",
-   "releaseAt": "2026-11-19T03:00:00+08:00",
+   "id": "cn-nmpmi-2026-11",
+   "region": "CN",
+   "name": "官方非制造业PMI（11月）",
+   "releaseAt": "2026-11-30T09:30:00+08:00",
    "status": "released",
-   "actual": "10月27–28日会议纪要已发布：维持联邦基金目标区间3.75%–4.00%（10–2；Cook、Hammack主张加息25bp）。几乎所有与会者认为，在其通胀与就业的基线前景下，进一步上调联邦基金目标区间——大体与9月SEP一致——很可能是合适的，以确保通胀及时回到2%。若后续通胀数据不利，个别与会者认为下次会议可考虑加息超过25bp。多数与会者将AI扩张视为重要通胀风险。",
-   "forecast": "暂无",
-   "previous": "暂无",
-   "verdict": "偏鹰派（几乎所有与会者认为仍需进一步加息）",
-   "diff": null,
-   "impact": "High",
-   "source": {
-    "name": "美联储官网 · 10月27–28日FOMC会议纪要（2026-11-18 14:00 EST发布）",
-    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
-   },
-   "importance": 3,
-   "note": "官方纪要：almost all participants judged that, under their baseline outlooks for inflation and the labor market, further action to raise the target range for the federal funds rate—broadly consistent with the September Summary of Economic Projections—would likely be appropriate, in order to ensure a timely return of inflation to the 2 percent objective。A couple of participants noted that an increase of more than 25 basis points could warrant consideration at the next meeting if incoming inflation data were unfavorable。Many participants viewed the AI buildout as a material source of inflation risk。表决赞成：Warsh、Williams、Barr、Bowman、Jefferson、Kashkari、Logan、Paulson、Powell、Waller；反对：Cook、Hammack。"
-  },
-  {
-   "id": "ff-USD-202611192130-PhillyFedManufacturi",
-   "region": "US",
-   "name": "Philly Fed Manufacturing Index",
-   "releaseAt": "2026-11-19T21:30:00+08:00",
-   "status": "released",
-   "actual": "6.3",
-   "forecast": "19.2",
-   "previous": "20.9",
-   "verdict": "低于预期",
-   "diff": "-12.9",
-   "impact": "Medium",
-   "source": {
-    "name": "费城联储 Manufacturing Business Outlook Survey（2026年11月，2026-11-19 8:30 ET）",
-    "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-11"
-   },
-   "importance": 1,
-   "surprisePct": -67.2
-  },
-  {
-   "id": "ff-USD-202611192130-UnemploymentClaims",
-   "region": "US",
-   "name": "Unemployment Claims",
-   "releaseAt": "2026-11-19T21:30:00+08:00",
-   "status": "released",
-   "actual": "203K",
-   "forecast": "199K",
-   "previous": "202K（前值修正，初值200K）",
+   "actual": "49.7",
+   "forecast": "49.6（行情猫）",
+   "previous": "49.7",
    "verdict": "高于预期",
-   "diff": "+4K",
+   "diff": "+0.1",
+   "source": {
+    "name": "国家统计局",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+   },
+   "importance": 2,
+   "surprisePct": 0.2
+  },
+  {
+   "id": "us-ism-2026-11",
+   "region": "US",
+   "name": "ISM 制造业PMI（11月）",
+   "releaseAt": "2026-12-01T23:00:00+08:00",
+   "status": "released",
+   "actual": "55.4",
+   "forecast": "55.2（ForexFactory）",
+   "previous": "55.5",
+   "verdict": "高于预期",
+   "diff": "+0.2",
+   "source": {
+    "name": "ISM 官方报告",
+    "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+   },
+   "importance": 2,
+   "surprisePct": 0.4,
+   "note": "ISM：11月制造业PMI 55.4（前值55.5）。发布前一致预期55.2见ForexFactory周历。"
+  },
+  {
+   "id": "ff-USD-202612012300-ISMManufacturingPMI",
+   "region": "US",
+   "name": "ISM Manufacturing PMI",
+   "releaseAt": "2026-12-01T23:00:00+08:00",
+   "status": "released",
+   "actual": "55.4",
+   "forecast": "55.2",
+   "previous": "55.5",
+   "verdict": "高于预期",
+   "diff": "+0.2",
    "impact": "Medium",
    "source": {
-    "name": "美国劳工部 Unemployment Insurance Weekly Claims（USDL 26-1722-NAT，2026-11-19）",
-    "url": "https://www.dol.gov/ui/data.pdf"
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
    },
    "importance": 1,
-   "surprisePct": 2.0
+   "surprisePct": 0.4,
+   "note": "ISM：11月制造业PMI 55.4（前值55.5），连续第11个月扩张；新订单56.9，生产54.8，就业54.2，价格指数70.2。发布前一致预期55.2见ForexFactory周历。"
   },
   {
-   "id": "ff-USD-202611202300-RevisedUoMConsumerSe",
+   "id": "ff-USD-202612012300-JOLTSJobOpenings",
    "region": "US",
-   "name": "Revised UoM Consumer Sentiment",
-   "releaseAt": "2026-11-20T23:00:00+08:00",
+   "name": "JOLTS Job Openings",
+   "releaseAt": "2026-12-01T23:00:00+08:00",
    "status": "released",
-   "actual": "51.5",
-   "forecast": "52.1",
-   "previous": "51.0",
-   "verdict": "低于预期",
-   "diff": "-0.6",
+   "actual": "7.739M",
+   "forecast": "7.49M",
+   "previous": "7.52M",
+   "verdict": "高于预期",
+   "diff": "+0.249M",
    "impact": "Medium",
    "source": {
-    "name": "密歇根大学消费者调查 · 2026年11月终值（2026-11-20 10:00 ET）",
-    "url": "https://www.sca.isr.umich.edu/"
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
    },
    "importance": 1,
-   "surprisePct": -1.2
+   "surprisePct": 3.3,
+   "note": "BLS Table 1：10月季调后非农职位空缺773.9万（初值），空缺率4.6%；9月由约752.3万修正为752.5万。新闻稿标题口径为770万。发布前一致预期7.49M见ForexFactory周历。"
   },
   {
-   "id": "ff-USD-202611202300-RevisedUoMInflationE",
+   "id": "ff-USD-202612032300-ISMServicesPMI",
    "region": "US",
-   "name": "Revised UoM Inflation Expectations",
-   "releaseAt": "2026-11-20T23:00:00+08:00",
-   "status": "released",
-   "actual": "3.7%",
-   "forecast": "暂无",
-   "previous": "4.3%",
-   "verdict": null,
-   "diff": null,
-   "impact": "Medium",
-   "source": {
-    "name": "密歇根大学消费者调查 · 2026年11月终值（一年期通胀预期；2026-11-20 10:00 ET）",
-    "url": "https://www.sca.isr.umich.edu/"
-   },
-   "importance": 1,
-   "surprisePct": null
-  },
-  {
-   "id": "ff-USD-202611210100-PresidentTrumpSpeaks",
-   "region": "US",
-   "name": "President Trump Speaks",
-   "releaseAt": "2026-11-21T01:00:00+08:00",
-   "status": "released",
-   "actual": "白宫记者会（约两小时，副总统万斯、国务卿鲁比奥一同出席）：刚结束亚洲行程，称四天内会见20余位领导人、达成两项新贸易协议（另有约十项将至），并介绍与习近平、普京的会晤；称将不允许/重税美国企业在海外建设数据中心，要求在美建设；表示愿就医保等与民主党合作，同时称可能否决议案；称普京希望通过外交结束俄乌战争。讲话未公布新的利率或宏观数据。",
-   "forecast": "暂无",
-   "previous": "暂无",
-   "verdict": null,
-   "diff": null,
-   "impact": "Medium",
-   "source": {
-    "name": "White House / CBS News",
-    "url": "https://www.whitehouse.gov/releases/2026/11/at-press-briefing-president-trump-touts-historic-wins-for-americans-signals-deal-making-on-healthcare/"
-   },
-   "importance": 1
-  },
-  {
-   "id": "ff-USD-202611232245-FlashManufacturingPM",
-   "region": "US",
-   "name": "Flash Manufacturing PMI",
-   "releaseAt": "2026-11-23T22:45:00+08:00",
-   "status": "released",
-   "actual": "54.5",
-   "forecast": "54.5",
-   "previous": "54.9",
-   "verdict": "符合预期",
-   "diff": "0.0",
-   "impact": "Medium",
-   "source": {
-    "name": "S&P Global Flash US PMI（2026年11月初值，官方新闻稿 2026-11-23 09:45 ET）",
-    "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/18abd879261e464fbcc1bc22d4ea64eb"
-   },
-   "importance": 1,
-   "surprisePct": 0.0
-  },
-  {
-   "id": "ff-USD-202611232245-FlashServicesPMI",
-   "region": "US",
-   "name": "Flash Services PMI",
-   "releaseAt": "2026-11-23T22:45:00+08:00",
-   "status": "released",
-   "actual": "54.7",
-   "forecast": "55.6",
-   "previous": "56.1",
-   "verdict": "低于预期",
-   "diff": "-0.9",
-   "impact": "Medium",
-   "source": {
-    "name": "S&P Global Flash US PMI（2026年11月初值，官方新闻稿 2026-11-23 09:45 ET）",
-    "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/18abd879261e464fbcc1bc22d4ea64eb"
-   },
-   "importance": 1,
-   "surprisePct": -1.6
-  },
-  {
-   "id": "ff-USD-202611242300-CBConsumerConfidence",
-   "region": "US",
-   "name": "CB Consumer Confidence",
-   "releaseAt": "2026-11-24T23:00:00+08:00",
+   "name": "ISM Services PMI",
+   "releaseAt": "2026-12-03T23:00:00+08:00",
    "status": "upcoming",
    "actual": null,
-   "forecast": "92.1",
-   "previous": "91.7",
+   "forecast": "54.6",
+   "previous": "54.5",
    "verdict": null,
    "diff": null,
    "impact": "Medium",
@@ -1400,14 +1307,14 @@
    "importance": 1
   },
   {
-   "id": "ff-USD-202611252130-CorePCEPriceIndexmm",
+   "id": "ff-USD-202612042130-AverageHourlyEarning",
    "region": "US",
-   "name": "Core PCE Price Index m/m",
-   "releaseAt": "2026-11-25T21:30:00+08:00",
+   "name": "Average Hourly Earnings m/m",
+   "releaseAt": "2026-12-04T21:30:00+08:00",
    "status": "upcoming",
    "actual": null,
    "forecast": "0.3%",
-   "previous": "0.3%",
+   "previous": "0.4%",
    "verdict": null,
    "diff": null,
    "impact": "High",
@@ -1418,14 +1325,14 @@
    "importance": 3
   },
   {
-   "id": "ff-USD-202611252130-PrelimGDPqq",
+   "id": "ff-USD-202612042130-NonFarmEmploymentCha",
    "region": "US",
-   "name": "Prelim GDP q/q",
-   "releaseAt": "2026-11-25T21:30:00+08:00",
+   "name": "Non-Farm Employment Change",
+   "releaseAt": "2026-12-04T21:30:00+08:00",
    "status": "upcoming",
    "actual": null,
-   "forecast": "3.5%",
-   "previous": "3.4%",
+   "forecast": "92K",
+   "previous": "165K",
    "verdict": null,
    "diff": null,
    "impact": "High",
@@ -1436,14 +1343,32 @@
    "importance": 3
   },
   {
-   "id": "ff-USD-202611252130-PrelimGDPPriceIndexq",
+   "id": "ff-USD-202612042130-UnemploymentRate",
    "region": "US",
-   "name": "Prelim GDP Price Index q/q",
-   "releaseAt": "2026-11-25T21:30:00+08:00",
+   "name": "Unemployment Rate",
+   "releaseAt": "2026-12-04T21:30:00+08:00",
    "status": "upcoming",
    "actual": null,
-   "forecast": "2.3%",
-   "previous": "2.3%",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "ff-USD-202612042300-PrelimUoMConsumerSen",
+   "region": "US",
+   "name": "Prelim UoM Consumer Sentiment",
+   "releaseAt": "2026-12-04T23:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "53.1",
+   "previous": "51.0",
    "verdict": null,
    "diff": null,
    "impact": "Medium",
@@ -1454,14 +1379,14 @@
    "importance": 1
   },
   {
-   "id": "ff-USD-202611252130-UnemploymentClaims",
+   "id": "ff-USD-202612042300-PrelimUoMInflationEx",
    "region": "US",
-   "name": "Unemployment Claims",
-   "releaseAt": "2026-11-25T21:30:00+08:00",
+   "name": "Prelim UoM Inflation Expectations",
+   "releaseAt": "2026-12-04T23:00:00+08:00",
    "status": "upcoming",
    "actual": null,
-   "forecast": "201K",
-   "previous": "203K",
+   "forecast": "暂无",
+   "previous": "4.3%",
    "verdict": null,
    "diff": null,
    "impact": "Medium",

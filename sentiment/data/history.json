@@ -1,6 +1,6 @@
 {
   "algoVersion": "market-emotion-eod-v3",
-  "exportedAt": "2026-11-23T07:31:00.000Z",
+  "exportedAt": "2026-12-02T07:31:00.000Z",
   "source": "sina/tencent (eastmoney provider; EM push2 skipped on box)",
   "days": [
     {
@@ -12968,11 +12968,731 @@
           "rawValue": "炸板 26 + 跌停 4 * 2 = 34"
         }
       ]
+    },
+    {
+      "date": "20261124",
+      "emotionScore": 55.2,
+      "regime": "neutral",
+      "regimeLabel": "Neutral (中性)",
+      "suggestedPosition": 30,
+      "positionTier": "轻仓试探",
+      "allowOpen": true,
+      "hs300Close": 3963.82,
+      "hs300ChangePct": 0.14,
+      "volumeRatio": 1.11,
+      "banReasons": [],
+      "gates": [
+        {
+          "key": "emotion",
+          "label": "情绪阈值",
+          "current": "55.2",
+          "threshold": ">= 54",
+          "passed": true
+        },
+        {
+          "key": "volume",
+          "label": "量能阈值",
+          "current": "1.11",
+          "threshold": ">= 0.55",
+          "passed": true
+        },
+        {
+          "key": "hs300",
+          "label": "HS300 涨跌幅",
+          "current": "0.14%",
+          "threshold": ">= -3.00%",
+          "passed": true
+        }
+      ],
+      "factors": [
+        {
+          "id": "hs300_trend",
+          "name": "沪深300趋势",
+          "score": 68.02,
+          "weight": 0.2,
+          "contribution": 13.6,
+          "rawValue": "3963.82 / MA5 3969.06 / MA20 4022.94"
+        },
+        {
+          "id": "volume",
+          "name": "量能健康度",
+          "score": 55.05,
+          "weight": 0.15,
+          "contribution": 8.26,
+          "rawValue": "当日成交额 5068.66 亿\n60日均额 4584.81 亿\n量能比 1.11"
+        },
+        {
+          "id": "volume_trend",
+          "name": "量能趋势",
+          "score": 51.58,
+          "weight": 0.05,
+          "contribution": 2.58,
+          "rawValue": "20日均额 4642.81 亿\n60日均额 4584.81 亿\n20/60趋势 1.01"
+        },
+        {
+          "id": "market_breadth",
+          "name": "市场宽度",
+          "score": 18.4,
+          "weight": 0.15,
+          "contribution": 2.76,
+          "rawValue": "上涨 1388\n下跌 2726\n平盘 916\n上涨占比 27.6%"
+        },
+        {
+          "id": "advance_decline",
+          "name": "涨跌比",
+          "score": 25.46,
+          "weight": 0.15,
+          "contribution": 3.82,
+          "rawValue": "1388 / 2726 = 0.51"
+        },
+        {
+          "id": "limit_up_down",
+          "name": "涨跌停比",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "56 / 2 = 28"
+        },
+        {
+          "id": "max_height",
+          "name": "连板高度",
+          "score": 80,
+          "weight": 0.1,
+          "contribution": 8,
+          "rawValue": "最高连板 4"
+        },
+        {
+          "id": "panic_factor",
+          "name": "恐慌因子",
+          "score": 22.67,
+          "weight": 0.05,
+          "contribution": 1.13,
+          "rawValue": "炸板 92 + 跌停 2 * 2 = 96"
+        }
+      ]
+    },
+    {
+      "date": "20261125",
+      "emotionScore": 35.3,
+      "regime": "weak",
+      "regimeLabel": "Risk-Off (防守)",
+      "suggestedPosition": 0,
+      "positionTier": "空仓观望",
+      "allowOpen": false,
+      "hs300Close": 3898.24,
+      "hs300ChangePct": -1.65,
+      "volumeRatio": 0.9,
+      "banReasons": [
+        "情绪得分 35.3 < 54"
+      ],
+      "gates": [
+        {
+          "key": "emotion",
+          "label": "情绪阈值",
+          "current": "35.3",
+          "threshold": ">= 54",
+          "passed": false
+        },
+        {
+          "key": "volume",
+          "label": "量能阈值",
+          "current": "0.9",
+          "threshold": ">= 0.55",
+          "passed": true
+        },
+        {
+          "key": "hs300",
+          "label": "HS300 涨跌幅",
+          "current": "-1.65%",
+          "threshold": ">= -3.00%",
+          "passed": true
+        }
+      ],
+      "factors": [
+        {
+          "id": "hs300_trend",
+          "name": "沪深300趋势",
+          "score": 49.61,
+          "weight": 0.2,
+          "contribution": 9.92,
+          "rawValue": "3898.24 / MA5 3951.95 / MA20 4013.66"
+        },
+        {
+          "id": "volume",
+          "name": "量能健康度",
+          "score": 36.24,
+          "weight": 0.15,
+          "contribution": 5.44,
+          "rawValue": "当日成交额 4109.85 亿\n60日均额 4573.24 亿\n量能比 0.9"
+        },
+        {
+          "id": "volume_trend",
+          "name": "量能趋势",
+          "score": 51.79,
+          "weight": 0.05,
+          "contribution": 2.59,
+          "rawValue": "20日均额 4638.66 亿\n60日均额 4573.24 亿\n20/60趋势 1.01"
+        },
+        {
+          "id": "market_breadth",
+          "name": "市场宽度",
+          "score": 5.05,
+          "weight": 0.15,
+          "contribution": 0.76,
+          "rawValue": "上涨 381\n下跌 4332\n平盘 315\n上涨占比 7.6%"
+        },
+        {
+          "id": "advance_decline",
+          "name": "涨跌比",
+          "score": 4.4,
+          "weight": 0.15,
+          "contribution": 0.66,
+          "rawValue": "381 / 4332 = 0.09"
+        },
+        {
+          "id": "limit_up_down",
+          "name": "涨跌停比",
+          "score": 39.39,
+          "weight": 0.15,
+          "contribution": 5.91,
+          "rawValue": "52 / 66 = 0.79"
+        },
+        {
+          "id": "max_height",
+          "name": "连板高度",
+          "score": 100,
+          "weight": 0.1,
+          "contribution": 10,
+          "rawValue": "最高连板 5"
+        },
+        {
+          "id": "panic_factor",
+          "name": "恐慌因子",
+          "score": 0,
+          "weight": 0.05,
+          "contribution": 0,
+          "rawValue": "炸板 30 + 跌停 66 * 2 = 162"
+        }
+      ]
+    },
+    {
+      "date": "20261126",
+      "emotionScore": 52.7,
+      "regime": "neutral",
+      "regimeLabel": "Neutral (中性)",
+      "suggestedPosition": 0,
+      "positionTier": "空仓观望",
+      "allowOpen": false,
+      "hs300Close": 3900.55,
+      "hs300ChangePct": 0.06,
+      "volumeRatio": 0.82,
+      "banReasons": [
+        "情绪得分 52.7 < 54"
+      ],
+      "gates": [
+        {
+          "key": "emotion",
+          "label": "情绪阈值",
+          "current": "52.7",
+          "threshold": ">= 54",
+          "passed": false
+        },
+        {
+          "key": "volume",
+          "label": "量能阈值",
+          "current": "0.82",
+          "threshold": ">= 0.55",
+          "passed": true
+        },
+        {
+          "key": "hs300",
+          "label": "HS300 涨跌幅",
+          "current": "0.06%",
+          "threshold": ">= -3.00%",
+          "passed": true
+        }
+      ],
+      "factors": [
+        {
+          "id": "hs300_trend",
+          "name": "沪深300趋势",
+          "score": 56.83,
+          "weight": 0.2,
+          "contribution": 11.37,
+          "rawValue": "3900.55 / MA5 3935.09 / MA20 4006.59"
+        },
+        {
+          "id": "volume",
+          "name": "量能健康度",
+          "score": 28.69,
+          "weight": 0.15,
+          "contribution": 4.3,
+          "rawValue": "当日成交额 3713.98 亿\n60日均额 4553.63 亿\n量能比 0.82"
+        },
+        {
+          "id": "volume_trend",
+          "name": "量能趋势",
+          "score": 51.78,
+          "weight": 0.05,
+          "contribution": 2.59,
+          "rawValue": "20日均额 4618.42 亿\n60日均额 4553.63 亿\n20/60趋势 1.01"
+        },
+        {
+          "id": "market_breadth",
+          "name": "市场宽度",
+          "score": 17.39,
+          "weight": 0.15,
+          "contribution": 2.61,
+          "rawValue": "上涨 1312\n下跌 2805\n平盘 912\n上涨占比 26.1%"
+        },
+        {
+          "id": "advance_decline",
+          "name": "涨跌比",
+          "score": 23.39,
+          "weight": 0.15,
+          "contribution": 3.51,
+          "rawValue": "1312 / 2805 = 0.47"
+        },
+        {
+          "id": "limit_up_down",
+          "name": "涨跌停比",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "69 / 5 = 13.8"
+        },
+        {
+          "id": "max_height",
+          "name": "连板高度",
+          "score": 100,
+          "weight": 0.1,
+          "contribution": 10,
+          "rawValue": "最高连板 5"
+        },
+        {
+          "id": "panic_factor",
+          "name": "恐慌因子",
+          "score": 67,
+          "weight": 0.05,
+          "contribution": 3.35,
+          "rawValue": "炸板 33 + 跌停 5 * 2 = 43"
+        }
+      ]
+    },
+    {
+      "date": "20261127",
+      "emotionScore": 87.9,
+      "regime": "strong",
+      "regimeLabel": "Risk-On (进攻)",
+      "suggestedPosition": 90,
+      "positionTier": "满仓进攻",
+      "allowOpen": true,
+      "hs300Close": 4063.06,
+      "hs300ChangePct": 4.17,
+      "volumeRatio": 1.35,
+      "banReasons": [],
+      "gates": [
+        {
+          "key": "emotion",
+          "label": "情绪阈值",
+          "current": "87.9",
+          "threshold": ">= 54",
+          "passed": true
+        },
+        {
+          "key": "volume",
+          "label": "量能阈值",
+          "current": "1.35",
+          "threshold": ">= 0.55",
+          "passed": true
+        },
+        {
+          "key": "hs300",
+          "label": "HS300 涨跌幅",
+          "current": "4.17%",
+          "threshold": ">= -3.00%",
+          "passed": true
+        }
+      ],
+      "factors": [
+        {
+          "id": "hs300_trend",
+          "name": "沪深300趋势",
+          "score": 70,
+          "weight": 0.2,
+          "contribution": 14,
+          "rawValue": "4063.06 / MA5 3956.79 / MA20 4010.47"
+        },
+        {
+          "id": "volume",
+          "name": "量能健康度",
+          "score": 77.07,
+          "weight": 0.15,
+          "contribution": 11.56,
+          "rawValue": "当日成交额 6143.37 亿\n60日均额 4558.17 亿\n量能比 1.35"
+        },
+        {
+          "id": "volume_trend",
+          "name": "量能趋势",
+          "score": 53.81,
+          "weight": 0.05,
+          "contribution": 2.69,
+          "rawValue": "20日均额 4697.16 亿\n60日均额 4558.17 亿\n20/60趋势 1.03"
+        },
+        {
+          "id": "market_breadth",
+          "name": "市场宽度",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "上涨 4814\n下跌 127\n平盘 88\n上涨占比 95.7%"
+        },
+        {
+          "id": "advance_decline",
+          "name": "涨跌比",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "4814 / 127 = 37.91"
+        },
+        {
+          "id": "limit_up_down",
+          "name": "涨跌停比",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "507 / 1 = 507"
+        },
+        {
+          "id": "max_height",
+          "name": "连板高度",
+          "score": 100,
+          "weight": 0.1,
+          "contribution": 10,
+          "rawValue": "最高连板 5"
+        },
+        {
+          "id": "panic_factor",
+          "name": "恐慌因子",
+          "score": 93,
+          "weight": 0.05,
+          "contribution": 4.65,
+          "rawValue": "炸板 15 + 跌停 1 * 2 = 17"
+        }
+      ]
+    },
+    {
+      "date": "20261130",
+      "emotionScore": 89.8,
+      "regime": "strong",
+      "regimeLabel": "Risk-On (进攻)",
+      "suggestedPosition": 90,
+      "positionTier": "满仓进攻",
+      "allowOpen": true,
+      "hs300Close": 4114.32,
+      "hs300ChangePct": 1.26,
+      "volumeRatio": 1.53,
+      "banReasons": [],
+      "gates": [
+        {
+          "key": "emotion",
+          "label": "情绪阈值",
+          "current": "89.8",
+          "threshold": ">= 54",
+          "passed": true
+        },
+        {
+          "key": "volume",
+          "label": "量能阈值",
+          "current": "1.53",
+          "threshold": ">= 0.55",
+          "passed": true
+        },
+        {
+          "key": "hs300",
+          "label": "HS300 涨跌幅",
+          "current": "1.26%",
+          "threshold": ">= -3.00%",
+          "passed": true
+        }
+      ],
+      "factors": [
+        {
+          "id": "hs300_trend",
+          "name": "沪深300趋势",
+          "score": 70,
+          "weight": 0.2,
+          "contribution": 14,
+          "rawValue": "4114.32 / MA5 3988 / MA20 4015.34"
+        },
+        {
+          "id": "volume",
+          "name": "量能健康度",
+          "score": 94,
+          "weight": 0.15,
+          "contribution": 14.1,
+          "rawValue": "当日成交额 7031.19 亿\n60日均额 4583.72 亿\n量能比 1.53"
+        },
+        {
+          "id": "volume_trend",
+          "name": "量能趋势",
+          "score": 55.47,
+          "weight": 0.05,
+          "contribution": 2.77,
+          "rawValue": "20日均额 4784.29 亿\n60日均额 4583.72 亿\n20/60趋势 1.04"
+        },
+        {
+          "id": "market_breadth",
+          "name": "市场宽度",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "上涨 4255\n下跌 313\n平盘 462\n上涨占比 84.6%"
+        },
+        {
+          "id": "advance_decline",
+          "name": "涨跌比",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "4255 / 313 = 13.59"
+        },
+        {
+          "id": "limit_up_down",
+          "name": "涨跌停比",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "233 / 0 = 999"
+        },
+        {
+          "id": "max_height",
+          "name": "连板高度",
+          "score": 100,
+          "weight": 0.1,
+          "contribution": 10,
+          "rawValue": "最高连板 5"
+        },
+        {
+          "id": "panic_factor",
+          "name": "恐慌因子",
+          "score": 78,
+          "weight": 0.05,
+          "contribution": 3.9,
+          "rawValue": "炸板 32 + 跌停 0 * 2 = 32"
+        }
+      ]
+    },
+    {
+      "date": "20261201",
+      "emotionScore": 53.9,
+      "regime": "neutral",
+      "regimeLabel": "Neutral (中性)",
+      "suggestedPosition": 0,
+      "positionTier": "空仓观望",
+      "allowOpen": false,
+      "hs300Close": 4082.27,
+      "hs300ChangePct": -0.78,
+      "volumeRatio": 1.11,
+      "banReasons": [
+        "情绪得分 53.9 < 54"
+      ],
+      "gates": [
+        {
+          "key": "emotion",
+          "label": "情绪阈值",
+          "current": "53.9",
+          "threshold": ">= 54",
+          "passed": false
+        },
+        {
+          "key": "volume",
+          "label": "量能阈值",
+          "current": "1.11",
+          "threshold": ">= 0.55",
+          "passed": true
+        },
+        {
+          "key": "hs300",
+          "label": "HS300 涨跌幅",
+          "current": "-0.78%",
+          "threshold": ">= -3.00%",
+          "passed": true
+        }
+      ],
+      "factors": [
+        {
+          "id": "hs300_trend",
+          "name": "沪深300趋势",
+          "score": 70,
+          "weight": 0.2,
+          "contribution": 14,
+          "rawValue": "4082.27 / MA5 4011.69 / MA20 4019.01"
+        },
+        {
+          "id": "volume",
+          "name": "量能健康度",
+          "score": 55.5,
+          "weight": 0.15,
+          "contribution": 8.33,
+          "rawValue": "当日成交额 5076.22 亿\n60日均额 4571.08 亿\n量能比 1.11"
+        },
+        {
+          "id": "volume_trend",
+          "name": "量能趋势",
+          "score": 55.21,
+          "weight": 0.05,
+          "contribution": 2.76,
+          "rawValue": "20日均额 4761.58 亿\n60日均额 4571.08 亿\n20/60趋势 1.04"
+        },
+        {
+          "id": "market_breadth",
+          "name": "市场宽度",
+          "score": 14.05,
+          "weight": 0.15,
+          "contribution": 2.11,
+          "rawValue": "上涨 1060\n下跌 3095\n平盘 874\n上涨占比 21.1%"
+        },
+        {
+          "id": "advance_decline",
+          "name": "涨跌比",
+          "score": 17.12,
+          "weight": 0.15,
+          "contribution": 2.57,
+          "rawValue": "1060 / 3095 = 0.34"
+        },
+        {
+          "id": "limit_up_down",
+          "name": "涨跌停比",
+          "score": 85.56,
+          "weight": 0.15,
+          "contribution": 12.83,
+          "rawValue": "64 / 18 = 3.56"
+        },
+        {
+          "id": "max_height",
+          "name": "连板高度",
+          "score": 100,
+          "weight": 0.1,
+          "contribution": 10,
+          "rawValue": "最高连板 5"
+        },
+        {
+          "id": "panic_factor",
+          "name": "恐慌因子",
+          "score": 26.67,
+          "weight": 0.05,
+          "contribution": 1.33,
+          "rawValue": "炸板 54 + 跌停 18 * 2 = 90"
+        }
+      ]
+    },
+    {
+      "date": "20261202",
+      "emotionScore": 83.9,
+      "regime": "strong",
+      "regimeLabel": "Risk-On (进攻)",
+      "suggestedPosition": 75,
+      "positionTier": "重仓",
+      "allowOpen": true,
+      "hs300Close": 4076.09,
+      "hs300ChangePct": -0.15,
+      "volumeRatio": 1.06,
+      "banReasons": [],
+      "gates": [
+        {
+          "key": "emotion",
+          "label": "情绪阈值",
+          "current": "83.9",
+          "threshold": ">= 54",
+          "passed": true
+        },
+        {
+          "key": "volume",
+          "label": "量能阈值",
+          "current": "1.06",
+          "threshold": ">= 0.55",
+          "passed": true
+        },
+        {
+          "key": "hs300",
+          "label": "HS300 涨跌幅",
+          "current": "-0.15%",
+          "threshold": ">= -3.00%",
+          "passed": true
+        }
+      ],
+      "factors": [
+        {
+          "id": "hs300_trend",
+          "name": "沪深300趋势",
+          "score": 100,
+          "weight": 0.2,
+          "contribution": 20,
+          "rawValue": "4076.09 / MA5 4047.26 / MA20 4017.75"
+        },
+        {
+          "id": "volume",
+          "name": "量能健康度",
+          "score": 50.68,
+          "weight": 0.15,
+          "contribution": 7.6,
+          "rawValue": "当日成交额 4824.26 亿\n60日均额 4562.2 亿\n量能比 1.06"
+        },
+        {
+          "id": "volume_trend",
+          "name": "量能趋势",
+          "score": 53.89,
+          "weight": 0.05,
+          "contribution": 2.69,
+          "rawValue": "20日均额 4704.16 亿\n60日均额 4562.2 亿\n20/60趋势 1.03"
+        },
+        {
+          "id": "market_breadth",
+          "name": "市场宽度",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "上涨 2906\n下跌 1068\n平盘 1057\n上涨占比 57.8%"
+        },
+        {
+          "id": "advance_decline",
+          "name": "涨跌比",
+          "score": 70,
+          "weight": 0.15,
+          "contribution": 10.5,
+          "rawValue": "2906 / 1068 = 2.72"
+        },
+        {
+          "id": "limit_up_down",
+          "name": "涨跌停比",
+          "score": 100,
+          "weight": 0.15,
+          "contribution": 15,
+          "rawValue": "83 / 0 = 999"
+        },
+        {
+          "id": "max_height",
+          "name": "连板高度",
+          "score": 100,
+          "weight": 0.1,
+          "contribution": 10,
+          "rawValue": "最高连板 5"
+        },
+        {
+          "id": "panic_factor",
+          "name": "恐慌因子",
+          "score": 63,
+          "weight": 0.05,
+          "contribution": 3.15,
+          "rawValue": "炸板 47 + 跌停 0 * 2 = 47"
+        }
+      ]
     }
   ],
   "failed": [],
   "notes": [
     "成交额单位已统一为亿元（部分日期原始为错位单位，已/1000 修正；量能比不受影响）",
-    "2026-11-23 收盘 EOD 快照（覆盖午盘）"
+    "2026-12-02 收盘 EOD 快照（覆盖午盘）"
   ]
 }
