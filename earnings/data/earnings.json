@@ -1,8 +1,8 @@
 {
  "schema": "earnings-v2",
- "updated": "2026-11-30T06:32:37+08:00",
+ "updated": "2026-12-02T22:43:02+08:00",
  "consensusSource": "一致预期：A股年度 ashareAnnual 优先 Tushare report_rc / Wind 一致预期，季度仍 Yahoo；日期优先 overrides / Wind 预约披露 / Tushare disclosure_date / HKEXnews > Yahoo > Nasdaq/Zacks。早发/过期规则：importance≥2 或 nextDate∈now±36h，或 nextDate<今天且 lastReported 已覆盖该期时，清空 nextDate（dateStatus=reported）；overrides 不得回填已过期 nextDate。不编造、不抹 importance/旧 overrides。优先 Wind/THS 缓存，Tushare soft-fallback。",
- "consensusAsOf": "2026-11-30",
+ "consensusAsOf": "2026-12-02",
  "companies": [
   {
    "symbol": "AAPL",
@@ -16,7 +16,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AAPL/analysis",
-      "asOf": "2026-11-30T06:28:01+08:00"
+      "asOf": "2026-12-02T22:38:18+08:00"
      }
     ],
     "lastReported": [
@@ -69,7 +69,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/MSFT/analysis",
-      "asOf": "2026-11-30T06:28:06+08:00"
+      "asOf": "2026-12-02T22:38:21+08:00"
      }
     ],
     "lastReported": [
@@ -81,7 +81,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/MSFT/analysis",
-      "asOf": "2026-11-24T06:25:55+08:00"
+      "asOf": "2026-12-02T22:38:22+08:00"
      }
     ]
    },
@@ -91,10 +91,10 @@
     "epsHigh": 4.97073,
     "epsAnalysts": 24.0,
     "epsYearAgo": 4.14,
-    "revAvg": 96702371680.0,
+    "revAvg": 96700125050.0,
     "revLow": 95582000000.0,
     "revHigh": 97868000000.0,
-    "revAnalysts": 37.0,
+    "revAnalysts": 38.0,
     "revGrowth": 0.1898,
     "currency": "USD"
    },
@@ -141,7 +141,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/GOOGL/analysis",
-      "asOf": "2026-11-30T06:28:10+08:00"
+      "asOf": "2026-12-02T22:38:26+08:00"
      }
     ],
     "lastReported": [
@@ -153,7 +153,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/GOOGL/analysis",
-      "asOf": "2026-11-24T06:25:57+08:00"
+      "asOf": "2026-12-02T22:38:27+08:00"
      }
     ]
    },
@@ -163,11 +163,11 @@
     "epsHigh": 3.48,
     "epsAnalysts": 40.0,
     "epsYearAgo": 2.82,
-    "revAvg": 142333501680.0,
+    "revAvg": 142292541110.0,
     "revLow": 139000000000.0,
     "revHigh": 148055000000.0,
-    "revAnalysts": 37.0,
-    "revGrowth": 0.2504,
+    "revAnalysts": 38.0,
+    "revGrowth": 0.25010002,
     "currency": "USD"
    },
    "lastReported": {
@@ -232,7 +232,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AMZN/analysis",
-      "asOf": "2026-11-30T06:28:12+08:00"
+      "asOf": "2026-12-02T22:38:29+08:00"
      }
     ],
     "lastReported": [
@@ -244,21 +244,21 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AMZN/analysis",
-      "asOf": "2026-11-24T06:26:00+08:00"
+      "asOf": "2026-12-02T22:38:30+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 2.39514,
+    "epsAvg": 2.39335,
     "epsLow": 2.13,
     "epsHigh": 2.67,
-    "epsAnalysts": 43.0,
+    "epsAnalysts": 42.0,
     "epsYearAgo": 1.95,
-    "revAvg": 244980536200.0,
+    "revAvg": 244954213280.0,
     "revLow": 242221000000.0,
     "revHigh": 247611000000.0,
-    "revAnalysts": 47.0,
-    "revGrowth": 0.1481,
+    "revAnalysts": 46.0,
+    "revGrowth": 0.1479,
     "currency": "USD"
    },
    "lastReported": {
@@ -302,24 +302,24 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/META/analysis",
-      "asOf": "2026-11-30T06:28:16+08:00"
+      "asOf": "2026-12-02T22:38:32+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/META/analysis",
-      "asOf": "2026-11-24T06:26:05+08:00"
+      "asOf": "2026-12-02T22:38:32+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 8.32906,
+    "epsAvg": 8.32406,
     "epsLow": 7.64,
     "epsHigh": 9.65,
     "epsAnalysts": 40.0,
     "epsYearAgo": 8.88,
-    "revAvg": 75180008660.0,
+    "revAvg": 75180017350.0,
     "revLow": 74010000000.0,
     "revHigh": 76065000000.0,
     "revAnalysts": 46.0,
@@ -367,7 +367,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/NVDA/analysis",
-      "asOf": "2026-11-30T06:28:19+08:00"
+      "asOf": "2026-12-02T22:38:34+08:00"
      }
     ],
     "lastReported": [
@@ -426,14 +426,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/TSLA/analysis",
-      "asOf": "2026-11-30T06:28:21+08:00"
+      "asOf": "2026-12-02T22:38:36+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/TSLA/analysis",
-      "asOf": "2026-11-24T06:26:14+08:00"
+      "asOf": "2026-12-02T22:38:37+08:00"
      }
     ]
    },
@@ -443,11 +443,11 @@
     "epsHigh": 0.88,
     "epsAnalysts": 28.0,
     "epsYearAgo": 0.5,
-    "revAvg": 29284898640.0,
+    "revAvg": 29096946060.0,
     "revLow": 26676000000.0,
-    "revHigh": 35449624740.0,
+    "revHigh": 32679000000.0,
     "revAnalysts": 29.0,
-    "revGrowth": 0.1761,
+    "revGrowth": 0.1685,
     "currency": "USD"
    },
    "lastReported": {
@@ -478,26 +478,27 @@
    "name": "台积电(ADR)",
    "region": "TW",
    "currency": "TWD",
-   "nextDate": "2027-01-21",
-   "dateStatus": "estimated",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
      "name": "Nasdaq/Zacks 算法预估",
      "url": "https://www.nasdaq.com/market-activity/stocks/tsm/earnings",
-     "asOf": "2026-11-30T06:28:24+08:00"
+     "asOf": "2026-12-02T22:38:41+08:00",
+     "note": "已披露清空(reportDate=2026-10-15，原预约 nextDate 已清空，reason=early-release)"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/TSM/analysis",
-      "asOf": "2026-11-30T06:28:24+08:00"
+      "asOf": "2026-12-02T22:38:41+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/TSM/analysis",
-      "asOf": "2026-11-24T06:26:16+08:00"
+      "asOf": "2026-12-02T22:38:42+08:00"
      }
     ]
    },
@@ -554,7 +555,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AMD/analysis",
-      "asOf": "2026-11-30T06:28:28+08:00"
+      "asOf": "2026-12-02T22:38:45+08:00"
      }
     ],
     "lastReported": [
@@ -613,20 +614,20 @@
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/AVGO/analysis",
-     "asOf": "2026-11-30T06:28:29+08:00"
+     "asOf": "2026-12-02T22:38:46+08:00"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AVGO/analysis",
-      "asOf": "2026-11-30T06:28:32+08:00"
+      "asOf": "2026-12-02T22:38:49+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AVGO/analysis",
-      "asOf": "2026-11-24T06:26:25+08:00"
+      "asOf": "2026-12-02T22:38:50+08:00"
      }
     ]
    },
@@ -676,7 +677,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/0700.HK/analysis",
-      "asOf": "2026-11-30T06:28:38+08:00"
+      "asOf": "2026-12-02T22:38:56+08:00"
      }
     ],
     "lastReported": [
@@ -688,7 +689,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/0700.HK/analysis",
-      "asOf": "2026-11-24T06:26:33+08:00"
+      "asOf": "2026-12-02T22:38:56+08:00"
      }
     ]
    },
@@ -744,7 +745,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/BABA/analysis",
-      "asOf": "2026-11-30T06:28:50+08:00"
+      "asOf": "2026-12-02T22:39:05+08:00"
      }
     ],
     "lastReported": [
@@ -756,7 +757,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/BABA/analysis",
-      "asOf": "2026-11-24T06:26:41+08:00"
+      "asOf": "2026-12-02T22:39:06+08:00"
      }
     ]
    },
@@ -766,11 +767,11 @@
     "epsHigh": 17.42,
     "epsAnalysts": 17.0,
     "epsYearAgo": 7.09,
-    "revAvg": 305226563410.0,
+    "revAvg": 305145118960.0,
     "revLow": 271519000000.0,
     "revHigh": 316935000000.0,
     "revAnalysts": 18.0,
-    "revGrowth": 0.0716,
+    "revGrowth": 0.0713,
     "currency": "CNY"
    },
    "lastReported": {
@@ -812,7 +813,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/BIDU/analysis",
-      "asOf": "2026-11-30T06:28:59+08:00"
+      "asOf": "2026-12-02T22:39:14+08:00"
      }
     ],
     "lastReported": [
@@ -824,7 +825,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/BIDU/analysis",
-      "asOf": "2026-11-24T06:26:49+08:00"
+      "asOf": "2026-12-02T22:39:15+08:00"
      }
     ]
    },
@@ -834,11 +835,11 @@
     "epsHigh": 9.16,
     "epsAnalysts": 15.0,
     "epsYearAgo": 10.62,
-    "revAvg": 32339386740.0,
+    "revAvg": 32328960960.0,
     "revLow": 31361000000.0,
     "revHigh": 33581000000.0,
-    "revAnalysts": 14.0,
-    "revGrowth": -0.012200001,
+    "revAnalysts": 15.0,
+    "revGrowth": -0.0126,
     "currency": "CNY"
    },
    "lastReported": {
@@ -880,7 +881,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/JD/analysis",
-      "asOf": "2026-11-30T06:29:09+08:00"
+      "asOf": "2026-12-02T22:39:22+08:00"
      }
     ],
     "lastReported": [
@@ -892,7 +893,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/JD/analysis",
-      "asOf": "2026-11-24T06:26:57+08:00"
+      "asOf": "2026-12-02T22:39:22+08:00"
      }
     ]
    },
@@ -948,7 +949,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3690.HK/analysis",
-      "asOf": "2026-11-30T06:29:19+08:00"
+      "asOf": "2026-12-02T22:39:27+08:00"
      }
     ],
     "lastReported": [
@@ -956,25 +957,20 @@
       "name": "美团 2026Q3 业绩公告(HKEXnews)",
       "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700342_c.pdf",
       "asOf": "2026-11-27"
-     },
-     {
-      "name": "美团IR：2026年三季报新闻稿",
-      "url": "https://www.meituan.com/news/NN261127296001055",
-      "asOf": "2026-11-27"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 0.33517,
-    "epsLow": 0.33517,
-    "epsHigh": 0.33517,
-    "epsAnalysts": 1.0,
+    "epsAvg": 0.17265,
+    "epsLow": -0.13,
+    "epsHigh": 0.46,
+    "epsAnalysts": 10.0,
     "epsYearAgo": null,
-    "revAvg": 108357821290.0,
+    "revAvg": 110027051170.0,
     "revLow": 106521000000.0,
-    "revHigh": 110514000000.0,
-    "revAnalysts": 11.0,
-    "revGrowth": 0.1766,
+    "revHigh": 111930000000.0,
+    "revAnalysts": 16.0,
+    "revGrowth": 0.19469999,
     "currency": "CNY"
    },
    "lastReported": {
@@ -1034,7 +1030,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/PDD/analysis",
-      "asOf": "2026-11-30T06:29:23+08:00"
+      "asOf": "2026-12-02T22:39:30+08:00"
      }
     ],
     "lastReported": [
@@ -1046,7 +1042,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/PDD/analysis",
-      "asOf": "2026-11-24T06:27:08+08:00"
+      "asOf": "2026-12-02T22:39:31+08:00"
      }
     ]
    },
@@ -1102,7 +1098,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/1810.HK/analysis",
-      "asOf": "2026-11-30T06:29:32+08:00"
+      "asOf": "2026-12-02T22:39:38+08:00"
      }
     ],
     "lastReported": [
@@ -1112,28 +1108,23 @@
       "asOf": "2026-11-24"
      },
      {
-      "name": "小米 2026Q2 业绩公告(HKEXnews)",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081801014.pdf",
-      "asOf": "2026-10-27"
-     },
-     {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/1810.HK/analysis",
-      "asOf": "2026-11-24T06:27:16+08:00"
+      "asOf": "2026-12-02T22:39:38+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 0.20399,
-    "epsLow": 0.17303,
+    "epsAvg": 0.20177,
+    "epsLow": 0.17,
     "epsHigh": 0.22325,
     "epsAnalysts": 9.0,
     "epsYearAgo": 0.22316,
-    "revAvg": 117458606970.0,
+    "revAvg": 117548440310.0,
     "revLow": 112025000000.0,
     "revHigh": 126255000000.0,
     "revAnalysts": 12.0,
-    "revGrowth": 0.0046,
+    "revGrowth": 0.0054,
     "currency": "CNY"
    },
    "lastReported": {
@@ -1175,7 +1166,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/NTES/analysis",
-      "asOf": "2026-11-30T06:29:42+08:00"
+      "asOf": "2026-12-02T22:39:49+08:00"
      }
     ],
     "lastReported": [
@@ -1187,7 +1178,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/NTES/analysis",
-      "asOf": "2026-11-24T06:27:27+08:00"
+      "asOf": "2026-12-02T22:39:50+08:00"
      }
     ]
    },
@@ -1197,11 +1188,11 @@
     "epsHigh": 15.48,
     "epsAnalysts": 11.0,
     "epsYearAgo": 10.95,
-    "revAvg": 27802113130.0,
+    "revAvg": 27671713130.0,
     "revLow": 26041000000.0,
     "revHigh": 29844900000.0,
     "revAnalysts": 15.0,
-    "revGrowth": 0.0093,
+    "revGrowth": 0.0045,
     "currency": "CNY"
    },
    "lastReported": {
@@ -1243,12 +1234,12 @@
      {
       "name": "Tushare report_rc 688981.SH 2026Q4",
       "url": "https://tushare.pro/document/2",
-      "asOf": "2026-11-30T06:29:50+08:00"
+      "asOf": "2026-12-02T22:40:01+08:00"
      },
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/0981.HK/analysis",
-      "asOf": "2026-11-30T06:29:50+08:00"
+      "asOf": "2026-12-02T22:40:02+08:00"
      }
     ],
     "lastReported": [
@@ -1260,7 +1251,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/0981.HK/analysis",
-      "asOf": "2026-11-24T06:27:37+08:00"
+      "asOf": "2026-12-02T22:40:02+08:00"
      }
     ]
    },
@@ -1287,7 +1278,7 @@
       "n": 7
      },
      "orgs": 8,
-     "window": "2026-09-01~2026-11-30",
+     "window": "2026-09-03~2026-12-02",
      "source": "Tushare report_rc 688981.SH",
      "asOf": "2026-11-24",
      "unit": "CNY（np/op_rt 万元×1e4）"
@@ -1350,7 +1341,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/1211.HK/analysis",
-      "asOf": "2026-11-30T06:30:00+08:00"
+      "asOf": "2026-12-02T22:40:09+08:00"
      }
     ],
     "lastReported": [
@@ -1362,7 +1353,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/1211.HK/analysis",
-      "asOf": "2026-11-26T06:25:39+08:00"
+      "asOf": "2026-12-02T22:40:10+08:00"
      }
     ]
    },
@@ -1449,14 +1440,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2330.TW/analysis",
-      "asOf": "2026-11-30T06:30:02+08:00"
+      "asOf": "2026-12-02T22:40:10+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2330.TW/analysis",
-      "asOf": "2026-11-24T06:27:47+08:00"
+      "asOf": "2026-12-02T22:40:11+08:00"
      }
     ]
    },
@@ -1505,7 +1496,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2454.TW/analysis",
-      "asOf": "2026-11-30T06:30:03+08:00"
+      "asOf": "2026-12-02T22:40:12+08:00"
      }
     ],
     "lastReported": [
@@ -1517,21 +1508,21 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2454.TW/analysis",
-      "asOf": "2026-11-24T06:27:48+08:00"
+      "asOf": "2026-12-02T22:40:13+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 25.3499,
+    "epsAvg": 25.39428,
     "epsLow": 23.2,
-    "epsHigh": 26.74,
+    "epsHigh": 26.82,
     "epsAnalysts": 16.0,
     "epsYearAgo": 14.39,
-    "revAvg": 219528095510.0,
+    "revAvg": 219777345510.0,
     "revLow": 211061000000.0,
-    "revHigh": 225933000000.0,
+    "revHigh": 229921000000.0,
     "revAnalysts": 16.0,
-    "revGrowth": 0.4617,
+    "revGrowth": 0.46330002,
     "currency": "TWD"
    },
    "lastReported": {
@@ -1577,7 +1568,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3711.TW/analysis",
-      "asOf": "2026-11-30T06:30:04+08:00"
+      "asOf": "2026-12-02T22:40:13+08:00"
      }
     ],
     "lastReported": [
@@ -1589,7 +1580,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3711.TW/analysis",
-      "asOf": "2026-11-24T06:27:49+08:00"
+      "asOf": "2026-12-02T22:40:14+08:00"
      }
     ]
    },
@@ -1649,7 +1640,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/005930.KS/analysis",
-      "asOf": "2026-11-30T06:30:06+08:00"
+      "asOf": "2026-12-02T22:40:15+08:00"
      }
     ],
     "lastReported": [
@@ -1661,7 +1652,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/005930.KS/analysis",
-      "asOf": "2026-11-24T06:27:51+08:00"
+      "asOf": "2026-12-02T22:40:15+08:00"
      }
     ]
    },
@@ -1671,11 +1662,11 @@
     "epsHigh": 18498.37,
     "epsAnalysts": 10.0,
     "epsYearAgo": 2909.0,
-    "revAvg": 224878406180000.0,
+    "revAvg": 224954596660000.0,
     "revLow": 212400000000000.0,
     "revHigh": 257970000000000.0,
     "revAnalysts": 21.0,
-    "revGrowth": 1.3965,
+    "revGrowth": 1.3973,
     "currency": "KRW"
    },
    "lastReported": {
@@ -1728,7 +1719,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
-      "asOf": "2026-11-30T06:30:07+08:00"
+      "asOf": "2026-12-02T22:40:16+08:00"
      }
     ],
     "lastReported": [
@@ -1740,7 +1731,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
-      "asOf": "2026-11-24T06:27:52+08:00"
+      "asOf": "2026-12-02T22:40:17+08:00"
      }
     ]
    },
@@ -1750,11 +1741,11 @@
     "epsHigh": 133655.0,
     "epsAnalysts": 11.0,
     "epsYearAgo": 21522.0,
-    "revAvg": 130774074240000.0,
+    "revAvg": 130199502810000.0,
     "revLow": 124000000000000.0,
     "revHigh": 151041000000000.0,
     "revAnalysts": 28.0,
-    "revGrowth": 2.9838,
+    "revGrowth": 2.9663,
     "currency": "KRW"
    },
    "lastReported": {
@@ -1802,20 +1793,20 @@
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/SONY/analysis",
-     "asOf": "2026-11-30T06:30:08+08:00"
+     "asOf": "2026-12-02T22:40:17+08:00"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SONY/analysis",
-      "asOf": "2026-11-30T06:30:10+08:00"
+      "asOf": "2026-12-02T22:40:20+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SONY/analysis",
-      "asOf": "2026-11-24T06:27:55+08:00"
+      "asOf": "2026-12-02T22:40:21+08:00"
      }
     ]
    },
@@ -1863,7 +1854,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/8035.T/analysis",
-      "asOf": "2026-11-30T06:30:12+08:00"
+      "asOf": "2026-12-02T22:40:22+08:00"
      }
     ],
     "lastReported": [
@@ -1875,7 +1866,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/8035.T/analysis",
-      "asOf": "2026-11-24T06:27:57+08:00"
+      "asOf": "2026-12-02T22:40:23+08:00"
      }
     ]
    },
@@ -1936,7 +1927,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/9984.T/analysis",
-      "asOf": "2026-11-30T06:30:13+08:00"
+      "asOf": "2026-12-02T22:40:23+08:00"
      }
     ],
     "lastReported": [
@@ -1948,7 +1939,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/9984.T/analysis",
-      "asOf": "2026-11-24T06:27:58+08:00"
+      "asOf": "2026-12-02T22:40:24+08:00"
      }
     ]
    },
@@ -1993,26 +1984,27 @@
    "name": "ASML",
    "region": "EU",
    "currency": "EUR",
-   "nextDate": "2027-01-27T21:30:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/ASML/analysis",
-     "asOf": "2026-11-30T06:30:14+08:00"
+     "asOf": "2026-12-02T22:40:24+08:00",
+     "note": "已披露清空(reportDate=2026-10-14，原预约 nextDate 已清空，reason=early-release)"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ASML/analysis",
-      "asOf": "2026-11-30T06:30:17+08:00"
+      "asOf": "2026-12-02T22:40:26+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ASML/analysis",
-      "asOf": "2026-11-24T06:28:02+08:00"
+      "asOf": "2026-12-02T22:40:26+08:00"
      }
     ]
    },
@@ -2049,26 +2041,27 @@
    "name": "SAP",
    "region": "EU",
    "currency": "EUR",
-   "nextDate": "2027-01-28T21:30:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/SAP/analysis",
-     "asOf": "2026-11-30T06:30:18+08:00"
+     "asOf": "2026-12-02T22:40:27+08:00",
+     "note": "已披露清空(reportDate=2026-10-21，原预约 nextDate 已清空，reason=early-release)"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SAP/analysis",
-      "asOf": "2026-11-30T06:30:19+08:00"
+      "asOf": "2026-12-02T22:40:28+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SAP/analysis",
-      "asOf": "2026-11-24T06:28:04+08:00"
+      "asOf": "2026-12-02T22:40:29+08:00"
      }
     ]
    },
@@ -2118,7 +2111,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ENR.DE/analysis",
-      "asOf": "2026-11-30T06:30:21+08:00"
+      "asOf": "2026-12-02T22:40:29+08:00"
      }
     ],
     "lastReported": [
@@ -2130,7 +2123,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ENR.DE/analysis",
-      "asOf": "2026-11-24T06:28:06+08:00"
+      "asOf": "2026-12-02T22:40:30+08:00"
      }
     ]
    },
@@ -2193,7 +2186,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3008.TW/analysis",
-      "asOf": "2026-11-30T06:30:22+08:00"
+      "asOf": "2026-12-02T22:40:31+08:00"
      }
     ],
     "lastReported": [
@@ -2205,7 +2198,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3008.TW/analysis",
-      "asOf": "2026-11-24T06:28:07+08:00"
+      "asOf": "2026-12-02T22:40:31+08:00"
      }
     ]
    },
@@ -2272,7 +2265,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6488.TWO/analysis",
-      "asOf": "2026-11-30T06:30:23+08:00"
+      "asOf": "2026-12-02T22:40:32+08:00"
      }
     ],
     "lastReported": [
@@ -2284,7 +2277,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6488.TWO/analysis",
-      "asOf": "2026-11-24T06:28:08+08:00"
+      "asOf": "2026-12-02T22:40:33+08:00"
      }
     ]
    },
@@ -2339,7 +2332,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2308.TW/analysis",
-      "asOf": "2026-11-30T06:30:24+08:00"
+      "asOf": "2026-12-02T22:40:33+08:00"
      }
     ],
     "lastReported": [
@@ -2351,7 +2344,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2308.TW/analysis",
-      "asOf": "2026-11-24T06:28:09+08:00"
+      "asOf": "2026-12-02T22:40:34+08:00"
      }
     ]
    },
@@ -2402,26 +2395,26 @@
    "name": "联咏",
    "region": "TW",
    "currency": "TWD",
-   "nextDate": "2027-02-12T13:30:00+08:00",
+   "nextDate": "2027-02-12T18:00:00+08:00",
    "dateStatus": "estimated",
    "sources": {
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/3034.TW/analysis",
-     "asOf": "2026-11-30T06:30:26+08:00"
+     "asOf": "2026-12-02T22:40:34+08:00"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3034.TW/analysis",
-      "asOf": "2026-11-30T06:30:26+08:00"
+      "asOf": "2026-12-02T22:40:34+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3034.TW/analysis",
-      "asOf": "2026-11-24T06:28:11+08:00"
+      "asOf": "2026-12-02T22:40:35+08:00"
      }
     ]
    },
@@ -2431,11 +2424,11 @@
     "epsHigh": 8.89,
     "epsAnalysts": 14.0,
     "epsYearAgo": 6.07,
-    "revAvg": 28706765940.0,
+    "revAvg": 28695553170.0,
     "revLow": 28214000000.0,
     "revHigh": 29112000000.0,
-    "revAnalysts": 12.0,
-    "revGrowth": 0.2581,
+    "revAnalysts": 13.0,
+    "revGrowth": 0.2576,
     "currency": "TWD"
    },
    "lastReported": {
@@ -2468,7 +2461,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/373220.KS/analysis",
-      "asOf": "2026-11-30T06:30:27+08:00"
+      "asOf": "2026-12-02T22:40:36+08:00"
      }
     ],
     "lastReported": [
@@ -2480,7 +2473,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/373220.KS/analysis",
-      "asOf": "2026-11-24T06:28:12+08:00"
+      "asOf": "2026-12-02T22:40:37+08:00"
      }
     ]
    },
@@ -2552,7 +2545,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/207940.KS/analysis",
-      "asOf": "2026-11-30T06:30:28+08:00"
+      "asOf": "2026-12-02T22:40:37+08:00"
      }
     ],
     "lastReported": [
@@ -2564,7 +2557,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/207940.KS/analysis",
-      "asOf": "2026-11-24T06:28:13+08:00"
+      "asOf": "2026-12-02T22:40:38+08:00"
      }
     ]
    },
@@ -2624,7 +2617,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/035420.KS/analysis",
-      "asOf": "2026-11-30T06:30:29+08:00"
+      "asOf": "2026-12-02T22:40:39+08:00"
      }
     ],
     "lastReported": [
@@ -2636,7 +2629,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/035420.KS/analysis",
-      "asOf": "2026-11-24T06:28:15+08:00"
+      "asOf": "2026-12-02T22:40:39+08:00"
      }
     ]
    },
@@ -2691,7 +2684,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6861.T/analysis",
-      "asOf": "2026-11-30T06:30:30+08:00"
+      "asOf": "2026-12-02T22:40:40+08:00"
      }
     ],
     "lastReported": [
@@ -2703,7 +2696,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6861.T/analysis",
-      "asOf": "2026-11-24T06:28:16+08:00"
+      "asOf": "2026-12-02T22:40:41+08:00"
      }
     ]
    },
@@ -2766,7 +2759,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6857.T/analysis",
-      "asOf": "2026-11-30T06:30:32+08:00"
+      "asOf": "2026-12-02T22:40:41+08:00"
      }
     ],
     "lastReported": [
@@ -2778,7 +2771,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6857.T/analysis",
-      "asOf": "2026-11-24T06:28:17+08:00"
+      "asOf": "2026-12-02T22:40:42+08:00"
      }
     ]
    },
@@ -2818,27 +2811,27 @@
    "name": "Disco",
    "region": "JP",
    "currency": "JPY",
-   "nextDate": "2027-01-28T15:00:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
      "name": "DISCO 官网 IR Calendar：2027-01-28 16:00 JST 公布截至2026-12-31的3Q财报",
      "url": "https://www-hq.disco.co.jp/eg/ir/calendar/",
      "asOf": "2026-11-26",
-     "note": "官方日程 16:00 JST（北京时间 15:00）；Yahoo 原写 14:30+08:00，已按官网校正。"
+     "note": "已披露清空(reportDate=2026-10-22，原预约 nextDate 已清空，reason=early-release)"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6146.T/analysis",
-      "asOf": "2026-11-30T06:30:33+08:00"
+      "asOf": "2026-12-02T22:40:43+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6146.T/analysis",
-      "asOf": "2026-11-24T06:28:18+08:00"
+      "asOf": "2026-12-02T22:40:43+08:00"
      }
     ]
    },
@@ -2887,7 +2880,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6920.T/analysis",
-      "asOf": "2026-11-30T06:30:34+08:00"
+      "asOf": "2026-12-02T22:40:44+08:00"
      }
     ],
     "lastReported": [
@@ -2899,7 +2892,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6920.T/analysis",
-      "asOf": "2026-11-24T06:28:20+08:00"
+      "asOf": "2026-12-02T22:40:45+08:00"
      }
     ]
    },
@@ -2957,14 +2950,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/4063.T/analysis",
-      "asOf": "2026-11-30T06:30:35+08:00"
+      "asOf": "2026-12-02T22:40:45+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/4063.T/analysis",
-      "asOf": "2026-11-24T06:28:21+08:00"
+      "asOf": "2026-12-02T22:40:46+08:00"
      }
     ]
    },
@@ -3013,7 +3006,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6981.T/analysis",
-      "asOf": "2026-11-30T06:30:37+08:00"
+      "asOf": "2026-12-02T22:40:47+08:00"
      }
     ],
     "lastReported": [
@@ -3025,7 +3018,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/6981.T/analysis",
-      "asOf": "2026-11-24T06:28:22+08:00"
+      "asOf": "2026-12-02T22:40:48+08:00"
      }
     ]
    },
@@ -3084,7 +3077,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/IFX.DE/analysis",
-      "asOf": "2026-11-30T06:30:38+08:00"
+      "asOf": "2026-12-02T22:40:48+08:00"
      }
     ],
     "lastReported": [
@@ -3096,7 +3089,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/IFX.DE/analysis",
-      "asOf": "2026-11-24T06:28:23+08:00"
+      "asOf": "2026-12-02T22:40:49+08:00"
      }
     ]
    },
@@ -3142,19 +3135,20 @@
    "name": "意法半导体",
    "region": "EU",
    "currency": "USD",
-   "nextDate": "2027-01-28T21:30:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/STM/analysis",
-     "asOf": "2026-11-30T06:30:39+08:00"
+     "asOf": "2026-12-02T22:40:49+08:00",
+     "note": "已披露清空(reportDate=2026-10-29，原预约 nextDate 已清空，reason=early-release)"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/STM/analysis",
-      "asOf": "2026-11-30T06:30:41+08:00"
+      "asOf": "2026-12-02T22:40:53+08:00"
      }
     ],
     "lastReported": [
@@ -3166,7 +3160,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/STM/analysis",
-      "asOf": "2026-11-24T06:28:28+08:00"
+      "asOf": "2026-12-02T22:40:53+08:00"
      }
     ]
    },
@@ -3220,13 +3214,13 @@
      "name": "ASM 官网日历：2027-02-23 18:00 CET 公布 2026Q4 业绩",
      "url": "https://www.asm.com/calendar",
      "asOf": "2026-11-26",
-     "note": "官方 18:00 CET（北京时间 2027-02-24 01:00）；Yahoo 原写 00:30+08:00，已按官网校正。"
+     "note": "官方 18:00 CET（北京时间 2027-02-24 01:00）；Yahoo 常写 00:30+08:00，以官网为准。写入 overrides 防止 refresh 被 Yahoo 回退。"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ASM.AS/analysis",
-      "asOf": "2026-11-30T06:30:42+08:00"
+      "asOf": "2026-12-02T22:40:54+08:00"
      }
     ],
     "lastReported": [
@@ -3238,7 +3232,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ASM.AS/analysis",
-      "asOf": "2026-11-24T06:28:29+08:00"
+      "asOf": "2026-12-02T22:40:54+08:00"
      }
     ]
    },
@@ -3283,21 +3277,26 @@
    "name": "BE半导体",
    "region": "EU",
    "currency": "EUR",
-   "nextDate": null,
-   "dateStatus": "unknown",
+   "nextDate": "2027-02-25T18:00:00+08:00",
+   "dateStatus": "confirmed",
    "sources": {
+    "nextDate": {
+     "name": "Yahoo Finance(yfinance)",
+     "url": "https://finance.yahoo.com/quote/BESI.AS/analysis",
+     "asOf": "2026-12-02T22:40:55+08:00"
+    },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/BESI.AS/analysis",
-      "asOf": "2026-11-30T06:30:43+08:00"
+      "asOf": "2026-12-02T22:40:55+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/BESI.AS/analysis",
-      "asOf": "2026-11-24T06:28:30+08:00"
+      "asOf": "2026-12-02T22:40:56+08:00"
      }
     ]
    },
@@ -3344,7 +3343,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ADYEN.AS/analysis",
-      "asOf": "2026-11-30T06:30:45+08:00"
+      "asOf": "2026-12-02T22:40:56+08:00"
      }
     ],
     "lastReported": [
@@ -3405,7 +3404,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/NVO/analysis",
-      "asOf": "2026-11-30T06:30:49+08:00"
+      "asOf": "2026-12-02T22:41:00+08:00"
      }
     ],
     "lastReported": [
@@ -3417,21 +3416,21 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/NVO/analysis",
-      "asOf": "2026-11-24T06:28:36+08:00"
+      "asOf": "2026-12-02T22:41:00+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 4.87433,
+    "epsAvg": 4.90575,
     "epsLow": 4.6,
     "epsHigh": 5.16,
-    "epsAnalysts": 3.0,
+    "epsAnalysts": 4.0,
     "epsYearAgo": 6.04,
-    "revAvg": 80376988110.0,
-    "revLow": 77870000000.0,
+    "revAvg": 79965742540.0,
+    "revLow": 76184000000.0,
     "revHigh": 83178661020.0,
-    "revAnalysts": 8.0,
-    "revGrowth": 0.0156,
+    "revAnalysts": 9.0,
+    "revGrowth": 0.0104,
     "currency": "DKK"
    },
    "lastReported": {
@@ -3476,7 +3475,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AMAT/analysis",
-      "asOf": "2026-11-30T06:30:53+08:00"
+      "asOf": "2026-12-02T22:41:04+08:00"
      }
     ],
     "lastReported": [
@@ -3536,14 +3535,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/LRCX/analysis",
-      "asOf": "2026-11-30T06:30:56+08:00"
+      "asOf": "2026-12-02T22:41:08+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/LRCX/analysis",
-      "asOf": "2026-11-24T06:28:40+08:00"
+      "asOf": "2026-12-02T22:41:08+08:00"
      }
     ]
    },
@@ -3587,14 +3586,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/KLAC/analysis",
-      "asOf": "2026-11-30T06:30:58+08:00"
+      "asOf": "2026-12-02T22:41:12+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/KLAC/analysis",
-      "asOf": "2026-11-24T06:28:43+08:00"
+      "asOf": "2026-12-02T22:41:13+08:00"
      }
     ]
    },
@@ -3644,7 +3643,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ADI/analysis",
-      "asOf": "2026-11-30T06:31:03+08:00"
+      "asOf": "2026-12-02T22:41:16+08:00"
      }
     ],
     "lastReported": [
@@ -3656,7 +3655,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ADI/analysis",
-      "asOf": "2026-11-24T06:28:48+08:00"
+      "asOf": "2026-12-02T22:41:16+08:00"
      }
     ]
    },
@@ -3666,11 +3665,11 @@
     "epsHigh": 4.0,
     "epsAnalysts": 25.0,
     "epsYearAgo": 2.46,
-    "revAvg": 4408385150.0,
+    "revAvg": 4408035770.0,
     "revLow": 4177000000.0,
     "revHigh": 4626000000.0,
-    "revAnalysts": 23.0,
-    "revGrowth": 0.39490002,
+    "revAnalysts": 24.0,
+    "revGrowth": 0.3948,
     "currency": "USD"
    },
    "lastReported": {
@@ -3709,7 +3708,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/VRT/analysis",
-      "asOf": "2026-11-30T06:31:06+08:00"
+      "asOf": "2026-12-02T22:41:20+08:00"
      }
     ],
     "lastReported": [
@@ -3721,7 +3720,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/VRT/analysis",
-      "asOf": "2026-11-24T06:28:50+08:00"
+      "asOf": "2026-12-02T22:41:21+08:00"
      }
     ]
    },
@@ -3787,7 +3786,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ETN/analysis",
-      "asOf": "2026-11-30T06:31:08+08:00"
+      "asOf": "2026-12-02T22:41:23+08:00"
      }
     ],
     "lastReported": [
@@ -3799,21 +3798,21 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ETN/analysis",
-      "asOf": "2026-11-24T06:28:53+08:00"
+      "asOf": "2026-12-02T22:41:24+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 4.15155,
-    "epsLow": 4.08,
+    "epsAvg": 4.14061,
+    "epsLow": 3.9,
     "epsHigh": 4.3,
-    "epsAnalysts": 22.0,
+    "epsAnalysts": 23.0,
     "epsYearAgo": 3.33,
-    "revAvg": 8815409840.0,
-    "revLow": 8696000000.0,
+    "revAvg": 8783840350.0,
+    "revLow": 8184020000.0,
     "revHigh": 8989052840.0,
-    "revAnalysts": 19.0,
-    "revGrowth": 0.2495,
+    "revAnalysts": 20.0,
+    "revGrowth": 0.2451,
     "currency": "USD"
    },
    "lastReported": {
@@ -3873,7 +3872,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SU.PA/analysis",
-      "asOf": "2026-11-30T06:31:10+08:00"
+      "asOf": "2026-12-02T22:41:25+08:00"
      }
     ],
     "lastReported": [
@@ -3890,11 +3889,11 @@
     "epsHigh": null,
     "epsAnalysts": null,
     "epsYearAgo": null,
-    "revAvg": 12709679000.0,
-    "revLow": 12709679000.0,
-    "revHigh": 12709679000.0,
+    "revAvg": 12760657000.0,
+    "revLow": 12760657000.0,
+    "revHigh": 12760657000.0,
     "revAnalysts": 1.0,
-    "revGrowth": 0.1455,
+    "revGrowth": 0.15010001,
     "currency": "EUR"
    },
    "lastReported": {
@@ -3928,7 +3927,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SMCI/analysis",
-      "asOf": "2026-11-30T06:31:12+08:00"
+      "asOf": "2026-12-02T22:41:28+08:00"
      }
     ],
     "lastReported": [
@@ -3940,7 +3939,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SMCI/analysis",
-      "asOf": "2026-11-24T06:28:57+08:00"
+      "asOf": "2026-12-02T22:41:29+08:00"
      }
     ]
    },
@@ -3999,7 +3998,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/DELL/analysis",
-      "asOf": "2026-11-30T06:31:14+08:00"
+      "asOf": "2026-12-02T22:41:30+08:00"
      }
     ],
     "lastReported": [
@@ -4007,40 +4006,20 @@
       "name": "Dell Technologies 官网新闻稿：FY27Q3业绩（2026-11-24 16:05 ET）",
       "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
       "asOf": "2026-11-25"
-     },
-     {
-      "name": "Dell Technologies FY27Q3 Financial Tables",
-      "url": "https://investors.delltechnologies.com/_assets/_ac8eb2555e5a0153972bd8852ad15163/delltechnologies/db/3595/34778/financial_tables/Q3_FY27_Financial_Tables.pdf",
-      "asOf": "2026-11-25"
-     },
-     {
-      "name": "Dell Technologies Q3 FY27 Performance Review",
-      "url": "https://investors.delltechnologies.com/_assets/_0f9cfb12d02468203f5253ccbb5d12d8/delltechnologies/db/3576/34781/pdf/Q3_FY27_Performance_Review.pdf",
-      "asOf": "2026-11-25"
-     },
-     {
-      "name": "CNBC：Dell earnings report Q3 2027（LSEG一致预期）",
-      "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-      "asOf": "2026-11-25"
-     },
-     {
-      "name": "Yahoo Finance(yfinance)",
-      "url": "https://finance.yahoo.com/quote/DELL/analysis",
-      "asOf": "2026-11-24T06:29:00+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 8.58238,
+    "epsAvg": 8.57343,
     "epsLow": 8.39855,
     "epsHigh": 9.72,
-    "epsAnalysts": 22.0,
+    "epsAnalysts": 24.0,
     "epsYearAgo": 3.89,
-    "revAvg": 56824406030.0,
+    "revAvg": 56816338790.0,
     "revLow": 56251000000.0,
     "revHigh": 61319000000.0,
-    "revAnalysts": 19.0,
-    "revGrowth": 0.70239997,
+    "revAnalysts": 21.0,
+    "revGrowth": 0.7022,
     "currency": "USD"
    },
    "lastReported": {
@@ -4085,7 +4064,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ANET/analysis",
-      "asOf": "2026-11-30T06:31:18+08:00"
+      "asOf": "2026-12-02T22:41:33+08:00"
      }
     ],
     "lastReported": [
@@ -4097,7 +4076,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ANET/analysis",
-      "asOf": "2026-11-24T06:29:03+08:00"
+      "asOf": "2026-12-02T22:41:34+08:00"
      }
     ]
    },
@@ -4156,7 +4135,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/CSCO/analysis",
-      "asOf": "2026-11-30T06:31:21+08:00"
+      "asOf": "2026-12-02T22:41:36+08:00"
      }
     ],
     "lastReported": [
@@ -4222,7 +4201,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2382.TW/analysis",
-      "asOf": "2026-11-30T06:31:22+08:00"
+      "asOf": "2026-12-02T22:41:38+08:00"
      }
     ],
     "lastReported": [
@@ -4234,7 +4213,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2382.TW/analysis",
-      "asOf": "2026-11-24T06:29:06+08:00"
+      "asOf": "2026-12-02T22:41:38+08:00"
      }
     ]
    },
@@ -4297,7 +4276,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3231.TW/analysis",
-      "asOf": "2026-11-30T06:31:23+08:00"
+      "asOf": "2026-12-02T22:41:39+08:00"
      }
     ],
     "lastReported": [
@@ -4309,7 +4288,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/3231.TW/analysis",
-      "asOf": "2026-11-24T06:29:07+08:00"
+      "asOf": "2026-12-02T22:41:40+08:00"
      }
     ]
    },
@@ -4381,7 +4360,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2317.TW/analysis",
-      "asOf": "2026-11-30T06:31:25+08:00"
+      "asOf": "2026-12-02T22:41:40+08:00"
      }
     ],
     "lastReported": [
@@ -4393,7 +4372,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/2317.TW/analysis",
-      "asOf": "2026-11-24T06:29:09+08:00"
+      "asOf": "2026-12-02T22:41:41+08:00"
      }
     ]
    },
@@ -4452,7 +4431,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ARM/analysis",
-      "asOf": "2026-11-30T06:31:28+08:00"
+      "asOf": "2026-12-02T22:41:45+08:00"
      }
     ],
     "lastReported": [
@@ -4464,7 +4443,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ARM/analysis",
-      "asOf": "2026-11-24T06:29:12+08:00"
+      "asOf": "2026-12-02T22:41:46+08:00"
      }
     ]
    },
@@ -4510,55 +4489,85 @@
    "name": "Marvell",
    "region": "US",
    "currency": "USD",
-   "nextDate": "2026-12-02T05:00:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
-     "name": "Yahoo Finance(yfinance)",
-     "url": "https://finance.yahoo.com/quote/MRVL/analysis",
-     "asOf": "2026-11-30T06:31:29+08:00"
+     "name": "Marvell 官网新闻稿：FY27Q3业绩（2026-12-01，盘后）",
+     "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+     "asOf": "2026-12-02",
+     "note": "官方已于北京时间2026-12-02 05:00前后发布FY27Q3（截至2026-10-31）业绩，见 lastReported。原Yahoo/Nasdaq预约为2026-12-01盘后（北京时间 12-02 05:00）。"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/MRVL/analysis",
-      "asOf": "2026-11-30T06:31:32+08:00"
+      "asOf": "2026-12-02T22:41:48+08:00"
      }
     ],
     "lastReported": [
      {
+      "name": "Marvell 官网新闻稿：FY27Q3业绩（2026-12-01，盘后）",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+      "asOf": "2026-12-02"
+     },
+     {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/MRVL/analysis",
-      "asOf": "2026-11-24T06:29:15+08:00"
+      "asOf": "2026-12-02T22:41:49+08:00"
      }
     ]
    },
-   "nasdaqText": "Marvell Technology, Inc. Common Stock is expected* to report earnings on  12/01/2026 after market close.  The report will be for the fiscal Quarter ending Oct 2026.  According to Zacks Investment Research, based on  12 analysts'  forecasts, the consensus EPS forecast for the quarter is $0.79.  The reported EPS for the same quarter last year was $0.62.",
    "consensus": {
-    "epsAvg": 1.10098,
-    "epsLow": 1.07628,
-    "epsHigh": 1.14,
-    "epsAnalysts": 32.0,
-    "epsYearAgo": 0.76,
-    "revAvg": 3152214940.0,
-    "revLow": 3032522050.0,
-    "revHigh": 3227800000.0,
-    "revAnalysts": 31.0,
-    "revGrowth": 0.5195,
+    "epsAvg": 1.38459,
+    "epsLow": 1.31,
+    "epsHigh": 1.5,
+    "epsAnalysts": 30.0,
+    "epsYearAgo": 0.8,
+    "revAvg": 3773478830.0,
+    "revLow": 3620000000.0,
+    "revHigh": 3952000000.0,
+    "revAnalysts": 29.0,
+    "revGrowth": 0.7008,
     "currency": "USD"
    },
    "lastReported": {
+    "quarterEnd": "2026-10-31",
+    "reportDate": "2026-12-02T05:00:00+08:00",
+    "revenue": 3155000000,
+    "revenueYoY": 0.52,
+    "netIncome": 693100000,
+    "epsGaap": 0.75,
+    "epsGaapBasis": "GAAP 摊薄 EPS",
+    "epsNonGaap": 1.11,
+    "epsNonGaapBasis": "Non-GAAP 摊薄 EPS",
+    "epsActual": 1.11,
+    "epsEstimate": 1.10098,
+    "epsSurprisePct": 0.0082,
+    "revSurprisePct": 0.0009,
+    "epsCompareBasis": "预期对比口径=Non-GAAP 摊薄 EPS；预期取 11-30 06:31 刷新时 Yahoo 一致预期快照 1.10098（32位分析师；营收约31.522亿美元）。TheFly/Investing.com 援引一致预期 EPS 1.10 美元、营收 31.5 亿美元。",
     "verdict": "超预期",
-    "epsActual": 0.94,
-    "epsEstimate": 0.93077,
-    "epsSurprisePct": 0.0099,
-    "quarterEnd": "2026-07-31",
-    "reportDate": "2026-08-28T04:00:00+08:00",
-    "revenue": 2739300000.0,
-    "netIncome": 308000000.0,
-    "revenueYoY": 0.3654852699267235,
-    "netIncomeYoY": 0.5811088295687885
+    "guidance": "Q4 FY27指引：营收39.00亿美元±5%；GAAP毛利率55.3%–56.3%，Non-GAAP毛利率59.0%–60.0%；GAAP营业费用约11.26亿美元，Non-GAAP约7.60亿美元；GAAP摊薄EPS 0.89美元±0.09美元，Non-GAAP摊薄EPS 1.47美元±0.09美元。相对10月6日投资者日再次上调FY2028营收展望。",
+    "note": "FY27Q3（截至2026-10-31）营收31.55亿美元（同比+52%）略超刷新前Yahoo一致预期约31.52亿美元（+0.09%）；Non-GAAP摊薄EPS 1.11美元 vs 预期1.10098，超预期约0.82%；GAAP摊薄EPS 0.75美元，GAAP净利润6.931亿美元；Non-GAAP净利润10.25亿美元。数据中心业务营收同比+75%。经营现金流7.755亿美元（纪录）。Q4指引营收39.00亿美元±5%、Non-GAAP摊薄EPS 1.47美元±0.09美元，Investing.com援引一致预期为营收37.3亿美元、EPS 1.36美元；并上调相对10月6日投资者日的FY2028营收展望。",
+    "consensusSources": [
+     {
+      "name": "Yahoo Finance 一致预期快照（2026-11-30 刷新）",
+      "url": "https://finance.yahoo.com/quote/MRVL/analysis",
+      "asOf": "2026-11-30T06:31:32+08:00"
+     },
+     {
+      "name": "TheFly（TipRanks）：EPS 1.11 vs 共识 1.10，营收 31.55 亿 vs 31.5 亿",
+      "url": "https://www.tipranks.com/news/the-fly/marvell-reports-q3-eps-1-11-consensus-1-10-thefly-news",
+      "asOf": "2026-12-02"
+     },
+     {
+      "name": "Investing.com：Q4指引对比共识营收 37.3 亿、EPS 1.36",
+      "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616",
+      "asOf": "2026-12-02"
+     }
+    ]
    },
+   "guidance": "Q4 FY27指引：营收39.00亿美元±5%；GAAP毛利率55.3%–56.3%，Non-GAAP毛利率59.0%–60.0%；GAAP营业费用约11.26亿美元，Non-GAAP约7.60亿美元；GAAP摊薄EPS 0.89美元±0.09美元，Non-GAAP摊薄EPS 1.47美元±0.09美元。相对10月6日投资者日再次上调FY2028营收展望。",
    "note": "AI芯片·数据中心定制加速/互联（Marvell）。",
    "importance": 3
   },
@@ -4580,7 +4589,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ALAB/analysis",
-      "asOf": "2026-11-30T06:31:36+08:00"
+      "asOf": "2026-12-02T22:41:53+08:00"
      }
     ],
     "lastReported": [
@@ -4592,7 +4601,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ALAB/analysis",
-      "asOf": "2026-11-24T06:29:19+08:00"
+      "asOf": "2026-12-02T22:41:54+08:00"
      }
     ]
    },
@@ -4638,55 +4647,82 @@
    "name": "Credo",
    "region": "US",
    "currency": "USD",
-   "nextDate": "2026-12-02T05:00:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
-     "name": "Yahoo Finance(yfinance)",
-     "url": "https://finance.yahoo.com/quote/CRDO/analysis",
-     "asOf": "2026-11-30T06:31:37+08:00"
+     "name": "Credo 官网新闻稿：FY27Q2业绩（2026-12-01，盘后）",
+     "url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+     "asOf": "2026-12-02",
+     "note": "官方已于北京时间2026-12-02 05:00前后发布FY27Q2（截至2026-10-31）业绩，见 lastReported。原Yahoo/Nasdaq预约为2026-12-01盘后（北京时间 12-02 05:00）。"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/CRDO/analysis",
-      "asOf": "2026-11-30T06:31:40+08:00"
+      "asOf": "2026-12-02T22:41:56+08:00"
      }
     ],
     "lastReported": [
      {
+      "name": "Credo 官网新闻稿：FY27Q2业绩（2026-12-01，盘后）",
+      "url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "asOf": "2026-12-02"
+     },
+     {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/CRDO/analysis",
-      "asOf": "2026-11-24T06:29:23+08:00"
+      "asOf": "2026-12-02T22:41:57+08:00"
      }
     ]
    },
-   "nasdaqText": "Credo Technology Group Holding Ltd Ordinary Shares is expected* to report earnings on  12/01/2026 after market close.  The report will be for the fiscal Quarter ending Oct 2026.  According to Zacks Investment Research, based on  6 analysts'  forecasts, the consensus EPS forecast for the quarter is $1.03.  The reported EPS for the same quarter last year was $0.44.",
    "consensus": {
-    "epsAvg": 1.2835,
-    "epsLow": 1.22,
-    "epsHigh": 1.32,
-    "epsAnalysts": 18.0,
-    "epsYearAgo": 0.67,
-    "revAvg": 531946580.0,
-    "revLow": 529800000.0,
-    "revHigh": 551000000.0,
-    "revAnalysts": 17.0,
-    "revGrowth": 0.9847,
+    "epsAvg": 1.57288,
+    "epsLow": 1.53,
+    "epsHigh": 1.603,
+    "epsAnalysts": 8.0,
+    "epsYearAgo": 1.07,
+    "revAvg": 645111400.0,
+    "revLow": 626500000.0,
+    "revHigh": 698000000.0,
+    "revAnalysts": 16.0,
+    "revGrowth": 0.585,
     "currency": "USD"
    },
    "lastReported": {
+    "quarterEnd": "2026-10-31",
+    "reportDate": "2026-12-02T05:00:00+08:00",
+    "revenue": 540200000,
+    "revenueYoY": 1.015,
+    "netIncome": 157000000,
+    "adjNetIncome": 271100000,
+    "adjNetIncomeYoY": 1.12,
+    "epsGaap": 0.8,
+    "epsGaapBasis": "GAAP 摊薄 EPS",
+    "epsNonGaap": 1.36,
+    "epsNonGaapBasis": "Non-GAAP 摊薄 EPS",
+    "epsActual": 1.36,
+    "epsEstimate": 1.2835,
+    "epsSurprisePct": 0.0596,
+    "revSurprisePct": 0.0155,
+    "epsCompareBasis": "预期对比口径=Non-GAAP 摊薄 EPS；预期取 11-30 06:31 刷新时 Yahoo 一致预期快照 1.2835（18位分析师；营收约5.319亿美元）。Investing.com 援引一致预期 EPS 1.29 美元、营收 5.3184 亿美元。",
     "verdict": "超预期",
-    "epsActual": 1.2,
-    "epsEstimate": 1.16862,
-    "epsSurprisePct": 0.0269,
-    "quarterEnd": "2026-07-31",
-    "reportDate": "2026-09-02T04:00:00+08:00",
-    "revenue": 479003000.0,
-    "netIncome": 129425000.0,
-    "revenueYoY": 1.1472829643974647,
-    "netIncomeYoY": 1.0414359847947128
+    "guidance": "Q3 FY27指引：营收6.450–6.550亿美元；GAAP毛利率62.0%–64.0%，Non-GAAP毛利率65.0%–67.0%；GAAP营业费用2.040–2.090亿美元，Non-GAAP营业费用1.000–1.050亿美元。",
+    "note": "FY27Q2（截至2026-10-31）营收5.402亿美元（环比+12.8%，同比+101.5%）超刷新前Yahoo一致预期约5.319亿美元（+1.55%）；Non-GAAP摊薄EPS 1.36美元 vs 预期1.2835，超预期约5.96%；GAAP摊薄EPS 0.80美元，GAAP净利润1.570亿美元；Non-GAAP净利润2.711亿美元（同比+112%）。Investing.com援引一致预期为EPS 1.29美元、营收5.3184亿美元。GAAP毛利率63.9%，Non-GAAP毛利率67.6%。Q3指引营收6.450–6.550亿美元，Investing.com援引一致预期6.430亿美元。",
+    "consensusSources": [
+     {
+      "name": "Yahoo Finance 一致预期快照（2026-11-30 刷新）",
+      "url": "https://finance.yahoo.com/quote/CRDO/analysis",
+      "asOf": "2026-11-30T06:31:40+08:00"
+     },
+     {
+      "name": "Investing.com：EPS 1.36 vs 1.29，营收 5.402 亿 vs 5.3184 亿；Q3指引 vs 共识 6.430 亿",
+      "url": "https://www.investing.com/news/earnings/credo-technology-earnings-beat-by-007-revenue-topped-estimates-5059678",
+      "asOf": "2026-12-02"
+     }
+    ]
    },
+   "guidance": "Q3 FY27指引：营收6.450–6.550亿美元；GAAP毛利率62.0%–64.0%，Non-GAAP毛利率65.0%–67.0%；GAAP营业费用2.040–2.090亿美元，Non-GAAP营业费用1.000–1.050亿美元。",
    "note": "AI芯片·高速串行连接与 AEC（Credo）。",
    "importance": 3
   },
@@ -4702,7 +4738,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/COHR/analysis",
-      "asOf": "2026-11-30T06:31:42+08:00"
+      "asOf": "2026-12-02T22:42:01+08:00"
      }
     ],
     "lastReported": [
@@ -4714,7 +4750,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/COHR/analysis",
-      "asOf": "2026-11-24T06:29:27+08:00"
+      "asOf": "2026-12-02T22:42:01+08:00"
      }
     ]
    },
@@ -4767,19 +4803,19 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/NOW/analysis",
-      "asOf": "2026-11-30T06:31:45+08:00"
+      "asOf": "2026-12-02T22:42:04+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/NOW/analysis",
-      "asOf": "2026-11-24T06:29:31+08:00"
+      "asOf": "2026-12-02T22:42:05+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 1.07213,
+    "epsAvg": 1.06845,
     "epsLow": 0.99,
     "epsHigh": 1.21,
     "epsAnalysts": 38.0,
@@ -4818,7 +4854,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/PLTR/analysis",
-      "asOf": "2026-11-30T06:31:47+08:00"
+      "asOf": "2026-12-02T22:42:08+08:00"
      }
     ],
     "lastReported": [
@@ -4830,21 +4866,21 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/PLTR/analysis",
-      "asOf": "2026-11-24T06:29:34+08:00"
+      "asOf": "2026-12-02T22:42:09+08:00"
      }
     ]
    },
    "consensus": {
-    "epsAvg": 0.52023,
+    "epsAvg": 0.52294,
     "epsLow": 0.5,
-    "epsHigh": 0.56527,
-    "epsAnalysts": 24.0,
+    "epsHigh": 0.59,
+    "epsAnalysts": 27.0,
     "epsYearAgo": 0.25,
-    "revAvg": 2671797880.0,
+    "revAvg": 2674889040.0,
     "revLow": 2650100000.0,
-    "revHigh": 2771399940.0,
-    "revAnalysts": 24.0,
-    "revGrowth": 0.89919996,
+    "revHigh": 2772066000.0,
+    "revAnalysts": 26.0,
+    "revGrowth": 0.90139997,
     "currency": "USD"
    },
    "lastReported": {
@@ -4878,35 +4914,34 @@
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/SNOW/analysis",
-     "asOf": "2026-11-30T06:31:49+08:00"
+     "asOf": "2026-12-02T22:42:09+08:00"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SNOW/analysis",
-      "asOf": "2026-11-30T06:31:50+08:00"
+      "asOf": "2026-12-02T22:42:12+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SNOW/analysis",
-      "asOf": "2026-11-24T06:29:39+08:00"
+      "asOf": "2026-12-02T22:42:12+08:00"
      }
     ]
    },
-   "nasdaqText": "Snowflake Inc. Common Stock is expected* to report earnings on  12/02/2026 after market close.  The report will be for the fiscal Quarter ending Oct 2026.  According to Zacks Investment Research, based on  11 analysts'  forecasts, the consensus EPS forecast for the quarter is $-0.32.  The reported EPS for the same quarter last year was $-0.84.",
    "consensus": {
-    "epsAvg": 0.59759,
+    "epsAvg": 0.59808,
     "epsLow": 0.54,
     "epsHigh": 0.75755,
     "epsAnalysts": 41.0,
     "epsYearAgo": 0.35,
-    "revAvg": 1654470430.0,
+    "revAvg": 1654649920.0,
     "revLow": 1645400000.0,
     "revHigh": 1710240590.0,
     "revAnalysts": 39.0,
-    "revGrowth": 0.3641,
+    "revGrowth": 0.3642,
     "currency": "USD"
    },
    "lastReported": {
@@ -4929,33 +4964,22 @@
    "region": "US",
    "currency": "USD",
    "nextDate": null,
-   "dateStatus": "reported",
+   "dateStatus": "unknown",
    "sources": {
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/CRWD/analysis",
-      "asOf": "2026-11-30T06:31:54+08:00"
+      "asOf": "2026-12-02T22:42:16+08:00"
      }
     ],
     "lastReported": [
      {
-      "name": "CrowdStrike IR 官网新闻稿（Q3 FY27，2026-11-23）",
-      "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial",
-      "asOf": "2026-11-23T23:33:02+08:00"
-     },
-     {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/CRWD/analysis",
-      "asOf": "2026-11-23T23:30:17+08:00"
+      "asOf": "2026-12-02T22:42:17+08:00"
      }
-    ],
-    "nextDate": {
-     "name": "Nasdaq/Zacks 算法预估",
-     "url": "https://www.nasdaq.com/market-activity/stocks/crwd/earnings",
-     "asOf": "2026-11-24T06:29:40+08:00",
-     "note": "已披露清空(reportDate=2026-11-23，原预约 nextDate 已清空，reason=early-release)"
-    }
+    ]
    },
    "consensus": {
     "epsAvg": 0.36071,
@@ -4963,10 +4987,10 @@
     "epsHigh": 0.38,
     "epsAnalysts": 43.0,
     "epsYearAgo": 0.28,
-    "revAvg": 1643505250.0,
+    "revAvg": 1643444150.0,
     "revLow": 1640055000.0,
     "revHigh": 1700387000.0,
-    "revAnalysts": 40.0,
+    "revAnalysts": 41.0,
     "revGrowth": 0.259,
     "currency": "USD"
    },
@@ -4975,21 +4999,11 @@
     "epsActual": 0.34,
     "epsEstimate": 0.31141,
     "epsSurprisePct": 0.091800004,
-    "revenue": 1583419000,
-    "netIncome": 24856000,
-    "revenueYoY": 0.2829,
+    "revenue": null,
+    "netIncome": null,
+    "revenueYoY": null,
     "netIncomeYoY": null,
-    "reportDate": "2026-11-23T18:00:00+08:00",
-    "epsGaap": 0.02,
-    "epsGaapBasis": "GAAP 摊薄 EPS",
-    "epsNonGaap": 0.34,
-    "epsNonGaapBasis": "Non-GAAP 摊薄 EPS",
-    "revSurprisePct": 0.0359,
-    "epsCompareBasis": "预期对比口径=Non-GAAP 摊薄 EPS；预期取 11-23 06:30 刷新时 Yahoo 一致预期快照",
-    "adjNetIncome": 354898000,
-    "verdict": "超预期",
-    "guidance": "Q4 FY27营收16.381–16.441亿美元，Non-GAAP摊薄EPS 0.36美元；FY27全年营收60.781–60.841亿美元，Non-GAAP摊薄EPS 1.28美元；期末ARR指引67.122–67.162亿美元。上调FY27净新增ARR增速指引中值至同比+45%（上调1060个基点）。另宣布以全股票交易收购Zscaler，估值约439亿美元（每股Zscaler兑换1.135股CrowdStrike）。",
-    "note": "FY27Q3（截至2026-10-31）营收15.83419亿美元（同比+28%）超刷新前Yahoo一致预期约15.28559亿美元（+3.59%）；Non-GAAP摊薄EPS 0.34 vs 预期0.31146，超预期约9.16%；GAAP归母净利2485.6万美元（上年同期亏损2677.6万美元），GAAP摊薄EPS 0.02；Non-GAAP归母净利3.54898亿美元。订阅收入15.02926亿美元（同比+29%）；期末ARR 62.6亿美元（同比+27%），当季净新增ARR 4.192亿美元（同比+58%，历史新高）。经营现金流6.652亿美元，自由现金流4.744亿美元。同期宣布以全股票交易收购Zscaler（估值约439亿美元）。官网：https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
+    "reportDate": "2026-11-23T18:00:00+08:00"
    },
    "guidance": "Q4 FY27营收16.381–16.441亿美元，Non-GAAP摊薄EPS 0.36美元；FY27全年营收60.781–60.841亿美元，Non-GAAP摊薄EPS 1.28美元；期末ARR指引67.122–67.162亿美元。上调FY27净新增ARR增速指引中值至同比+45%（上调1060个基点）。另宣布以全股票交易收购Zscaler，估值约439亿美元（每股Zscaler兑换1.135股CrowdStrike）。",
    "note": "AI下游·云端网络安全（CrowdStrike）。",
@@ -5007,7 +5021,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/DDOG/analysis",
-      "asOf": "2026-11-30T06:31:56+08:00"
+      "asOf": "2026-12-02T22:42:18+08:00"
      }
     ],
     "lastReported": [
@@ -5019,7 +5033,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/DDOG/analysis",
-      "asOf": "2026-11-24T06:29:43+08:00"
+      "asOf": "2026-12-02T22:42:19+08:00"
      }
     ]
    },
@@ -5065,26 +5079,27 @@
    "name": "Adobe",
    "region": "US",
    "currency": "USD",
-   "nextDate": "2026-12-10T05:00:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/ADBE/analysis",
-     "asOf": "2026-11-30T06:31:57+08:00"
+     "asOf": "2026-12-02T22:42:20+08:00",
+     "note": "已披露清空(reportDate=2026-09-11，原预约 nextDate 已清空，reason=early-release)"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ADBE/analysis",
-      "asOf": "2026-11-30T06:32:00+08:00"
+      "asOf": "2026-12-02T22:42:21+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ADBE/analysis",
-      "asOf": "2026-11-24T06:29:47+08:00"
+      "asOf": "2026-12-02T22:42:22+08:00"
      }
     ]
    },
@@ -5095,7 +5110,7 @@
     "epsHigh": 6.44,
     "epsAnalysts": 29.0,
     "epsYearAgo": 5.5,
-    "revAvg": 6830593430.0,
+    "revAvg": 6830578620.0,
     "revLow": 6764000000.0,
     "revHigh": 6936000000.0,
     "revAnalysts": 27.0,
@@ -5127,26 +5142,25 @@
     "nextDate": {
      "name": "Yahoo Finance(yfinance)",
      "url": "https://finance.yahoo.com/quote/CRM/analysis",
-     "asOf": "2026-11-30T06:32:01+08:00"
+     "asOf": "2026-12-02T22:42:22+08:00"
     },
     "consensus": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/CRM/analysis",
-      "asOf": "2026-11-30T06:32:02+08:00"
+      "asOf": "2026-12-02T22:42:25+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/CRM/analysis",
-      "asOf": "2026-11-24T06:29:49+08:00"
+      "asOf": "2026-12-02T22:42:26+08:00"
      }
     ]
    },
-   "nasdaqText": "Salesforce, Inc. Common Stock is expected* to report earnings on  12/02/2026 after market close.  The report will be for the fiscal Quarter ending Oct 2026.  According to Zacks Investment Research, based on  13 analysts'  forecasts, the consensus EPS forecast for the quarter is $2.41.  The reported EPS for the same quarter last year was $2.66.",
    "consensus": {
-    "epsAvg": 3.44637,
+    "epsAvg": 3.44661,
     "epsLow": 3.39,
     "epsHigh": 3.85,
     "epsAnalysts": 41.0,
@@ -5189,7 +5203,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SHOP/analysis",
-      "asOf": "2026-11-30T06:32:05+08:00"
+      "asOf": "2026-12-02T22:42:29+08:00"
      }
     ],
     "lastReported": [
@@ -5201,7 +5215,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/SHOP/analysis",
-      "asOf": "2026-11-24T06:29:53+08:00"
+      "asOf": "2026-12-02T22:42:29+08:00"
      }
     ]
    },
@@ -5211,10 +5225,10 @@
     "epsHigh": 0.78,
     "epsAnalysts": 33.0,
     "epsYearAgo": 0.48,
-    "revAvg": 4818102250.0,
+    "revAvg": 4818169110.0,
     "revLow": 4768231000.0,
     "revHigh": 4897000000.0,
-    "revAnalysts": 42.0,
+    "revAnalysts": 43.0,
     "revGrowth": 0.3121,
     "currency": "USD"
    },
@@ -5268,7 +5282,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/MELI/analysis",
-      "asOf": "2026-11-30T06:32:09+08:00"
+      "asOf": "2026-12-02T22:42:31+08:00"
      }
     ],
     "lastReported": [
@@ -5280,7 +5294,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/MELI/analysis",
-      "asOf": "2026-11-24T06:29:56+08:00"
+      "asOf": "2026-12-02T22:42:32+08:00"
      }
     ]
    },
@@ -5339,7 +5353,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002371.SZ/analysis",
-      "asOf": "2026-11-30T06:32:10+08:00"
+      "asOf": "2026-12-02T22:42:32+08:00"
      }
     ],
     "lastReported": [
@@ -5351,7 +5365,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002371.SZ/analysis",
-      "asOf": "2026-11-24T06:29:58+08:00"
+      "asOf": "2026-12-02T22:42:33+08:00"
      },
      {
       "name": "同花顺 MCP income 002371.SZ",
@@ -5454,7 +5468,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688012.SS/analysis",
-      "asOf": "2026-11-30T06:32:11+08:00"
+      "asOf": "2026-12-02T22:42:34+08:00"
      }
     ],
     "lastReported": [
@@ -5466,7 +5480,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688012.SS/analysis",
-      "asOf": "2026-11-24T06:29:59+08:00"
+      "asOf": "2026-12-02T22:42:34+08:00"
      }
     ]
    },
@@ -5551,7 +5565,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688072.SS/analysis",
-      "asOf": "2026-11-30T06:32:12+08:00"
+      "asOf": "2026-12-02T22:42:35+08:00"
      }
     ],
     "lastReported": [
@@ -5563,7 +5577,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688072.SS/analysis",
-      "asOf": "2026-11-24T06:30:00+08:00"
+      "asOf": "2026-12-02T22:42:36+08:00"
      }
     ]
    },
@@ -5651,7 +5665,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688120.SS/analysis",
-      "asOf": "2026-11-30T06:32:13+08:00"
+      "asOf": "2026-12-02T22:42:36+08:00"
      }
     ],
     "lastReported": [
@@ -5663,7 +5677,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688120.SS/analysis",
-      "asOf": "2026-11-24T06:30:01+08:00"
+      "asOf": "2026-12-02T22:42:37+08:00"
      }
     ]
    },
@@ -5748,7 +5762,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688082.SS/analysis",
-      "asOf": "2026-11-30T06:32:15+08:00"
+      "asOf": "2026-12-02T22:42:38+08:00"
      }
     ],
     "lastReported": [
@@ -5760,7 +5774,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688082.SS/analysis",
-      "asOf": "2026-11-24T06:30:02+08:00"
+      "asOf": "2026-12-02T22:42:39+08:00"
      },
      {
       "name": "同花顺 MCP income 688082.SH",
@@ -5863,7 +5877,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688126.SS/analysis",
-      "asOf": "2026-11-30T06:32:16+08:00"
+      "asOf": "2026-12-02T22:42:39+08:00"
      }
     ],
     "lastReported": [
@@ -5875,7 +5889,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688126.SS/analysis",
-      "asOf": "2026-11-24T06:30:04+08:00"
+      "asOf": "2026-12-02T22:42:40+08:00"
      }
     ]
    },
@@ -5965,7 +5979,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688019.SS/analysis",
-      "asOf": "2026-11-30T06:32:18+08:00"
+      "asOf": "2026-12-02T22:42:41+08:00"
      }
     ],
     "lastReported": [
@@ -5977,7 +5991,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688019.SS/analysis",
-      "asOf": "2026-11-24T06:30:05+08:00"
+      "asOf": "2026-12-02T22:42:41+08:00"
      }
     ]
    },
@@ -6062,14 +6076,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688256.SS/analysis",
-      "asOf": "2026-11-30T06:32:19+08:00"
+      "asOf": "2026-12-02T22:42:42+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688256.SS/analysis",
-      "asOf": "2026-11-24T06:30:06+08:00"
+      "asOf": "2026-12-02T22:42:43+08:00"
      }
     ]
    },
@@ -6145,14 +6159,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688041.SS/analysis",
-      "asOf": "2026-11-30T06:32:20+08:00"
+      "asOf": "2026-12-02T22:42:43+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688041.SS/analysis",
-      "asOf": "2026-11-24T06:30:08+08:00"
+      "asOf": "2026-12-02T22:42:44+08:00"
      }
     ]
    },
@@ -6231,7 +6245,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/603986.SS/analysis",
-      "asOf": "2026-11-30T06:32:21+08:00"
+      "asOf": "2026-12-02T22:42:45+08:00"
      }
     ],
     "lastReported": [
@@ -6243,7 +6257,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/603986.SS/analysis",
-      "asOf": "2026-11-24T06:30:09+08:00"
+      "asOf": "2026-12-02T22:42:45+08:00"
      },
      {
       "name": "同花顺 MCP income 603986.SH",
@@ -6341,7 +6355,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/603501.SS/analysis",
-      "asOf": "2026-11-30T06:32:22+08:00"
+      "asOf": "2026-12-02T22:42:46+08:00"
      }
     ],
     "lastReported": [
@@ -6353,7 +6367,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/603501.SS/analysis",
-      "asOf": "2026-11-24T06:30:10+08:00"
+      "asOf": "2026-12-02T22:42:47+08:00"
      },
      {
       "name": "同花顺 MCP income 603501.SH",
@@ -6449,7 +6463,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688008.SS/analysis",
-      "asOf": "2026-11-30T06:32:24+08:00"
+      "asOf": "2026-12-02T22:42:47+08:00"
      }
     ],
     "lastReported": [
@@ -6461,7 +6475,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688008.SS/analysis",
-      "asOf": "2026-11-24T06:30:11+08:00"
+      "asOf": "2026-12-02T22:42:48+08:00"
      },
      {
       "name": "同花顺 MCP income 688008.SH",
@@ -6559,14 +6573,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/600584.SS/analysis",
-      "asOf": "2026-11-30T06:32:25+08:00"
+      "asOf": "2026-12-02T22:42:49+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/600584.SS/analysis",
-      "asOf": "2026-11-24T06:30:13+08:00"
+      "asOf": "2026-12-02T22:42:49+08:00"
      }
     ]
    },
@@ -6640,7 +6654,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002463.SZ/analysis",
-      "asOf": "2026-11-30T06:32:26+08:00"
+      "asOf": "2026-12-02T22:42:50+08:00"
      }
     ],
     "lastReported": [
@@ -6652,7 +6666,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002463.SZ/analysis",
-      "asOf": "2026-11-24T06:30:14+08:00"
+      "asOf": "2026-12-02T22:42:51+08:00"
      }
     ]
    },
@@ -6684,10 +6698,10 @@
      "asOf": "2026-11-16",
      "unit": "CNY（营收/净利原单位亿元×1e8；EPS 元）"
     },
-    "epsAvg": 1.23993,
-    "epsLow": 1.23993,
-    "epsHigh": 1.23993,
-    "epsAnalysts": 1.0,
+    "epsAvg": 1.19,
+    "epsLow": 1.15,
+    "epsHigh": 1.23,
+    "epsAnalysts": 2.0,
     "epsYearAgo": 0.57,
     "revAvg": 10470275080.0,
     "revLow": 9999000000.0,
@@ -6742,7 +6756,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/600183.SS/analysis",
-      "asOf": "2026-11-30T06:32:27+08:00"
+      "asOf": "2026-12-02T22:42:51+08:00"
      }
     ],
     "lastReported": [
@@ -6754,7 +6768,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/600183.SS/analysis",
-      "asOf": "2026-11-24T06:30:15+08:00"
+      "asOf": "2026-12-02T22:42:52+08:00"
      },
      {
       "name": "同花顺 MCP income 600183.SH",
@@ -6862,7 +6876,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/300308.SZ/analysis",
-      "asOf": "2026-11-30T06:32:28+08:00"
+      "asOf": "2026-12-02T22:42:52+08:00"
      }
     ],
     "lastReported": [
@@ -6874,7 +6888,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/300308.SZ/analysis",
-      "asOf": "2026-11-24T06:30:17+08:00"
+      "asOf": "2026-12-02T22:42:53+08:00"
      },
      {
       "name": "同花顺 MCP income 300308.SZ",
@@ -6977,7 +6991,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/300502.SZ/analysis",
-      "asOf": "2026-11-30T06:32:30+08:00"
+      "asOf": "2026-12-02T22:42:54+08:00"
      }
     ],
     "lastReported": [
@@ -6989,7 +7003,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/300502.SZ/analysis",
-      "asOf": "2026-11-24T06:30:18+08:00"
+      "asOf": "2026-12-02T22:42:55+08:00"
      },
      {
       "name": "同花顺 MCP income 300502.SZ",
@@ -7087,7 +7101,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/300394.SZ/analysis",
-      "asOf": "2026-11-30T06:32:31+08:00"
+      "asOf": "2026-12-02T22:42:55+08:00"
      }
     ],
     "lastReported": [
@@ -7099,7 +7113,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/300394.SZ/analysis",
-      "asOf": "2026-11-24T06:30:19+08:00"
+      "asOf": "2026-12-02T22:42:56+08:00"
      },
      {
       "name": "同花顺 MCP income 300394.SZ",
@@ -7202,7 +7216,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/601138.SS/analysis",
-      "asOf": "2026-11-30T06:32:32+08:00"
+      "asOf": "2026-12-02T22:42:57+08:00"
      }
     ],
     "lastReported": [
@@ -7214,7 +7228,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/601138.SS/analysis",
-      "asOf": "2026-11-24T06:30:20+08:00"
+      "asOf": "2026-12-02T22:42:57+08:00"
      },
      {
       "name": "同花顺 MCP income 601138.SH",
@@ -7312,7 +7326,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/000977.SZ/analysis",
-      "asOf": "2026-11-30T06:32:33+08:00"
+      "asOf": "2026-12-02T22:42:58+08:00"
      }
     ],
     "lastReported": [
@@ -7324,7 +7338,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/000977.SZ/analysis",
-      "asOf": "2026-11-24T06:30:21+08:00"
+      "asOf": "2026-12-02T22:42:58+08:00"
      },
      {
       "name": "同花顺 MCP income 000977.SZ",
@@ -7422,14 +7436,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002837.SZ/analysis",
-      "asOf": "2026-11-30T06:32:34+08:00"
+      "asOf": "2026-12-02T22:42:59+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002837.SZ/analysis",
-      "asOf": "2026-11-24T06:30:23+08:00"
+      "asOf": "2026-12-02T22:43:00+08:00"
      }
     ]
    },
@@ -7503,7 +7517,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688111.SS/analysis",
-      "asOf": "2026-11-30T06:32:35+08:00"
+      "asOf": "2026-12-02T22:43:00+08:00"
      }
     ],
     "lastReported": [
@@ -7515,7 +7529,7 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/688111.SS/analysis",
-      "asOf": "2026-11-24T06:30:24+08:00"
+      "asOf": "2026-12-02T22:43:01+08:00"
      }
     ]
    },
@@ -7600,14 +7614,14 @@
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002230.SZ/analysis",
-      "asOf": "2026-11-30T06:32:37+08:00"
+      "asOf": "2026-12-02T22:43:01+08:00"
      }
     ],
     "lastReported": [
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/002230.SZ/analysis",
-      "asOf": "2026-11-24T06:30:25+08:00"
+      "asOf": "2026-12-02T22:43:02+08:00"
      }
     ]
    },
