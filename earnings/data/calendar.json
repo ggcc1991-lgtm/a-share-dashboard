@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-03T23:21:15+08:00",
+ "updated": "2026-12-04T23:22:52+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -891,7 +891,7 @@
    },
    "importance": 3,
    "surprisePct": 179.7,
-   "note": "BLS USDL-26-1632：10月非农就业+16.5万（远高于近12个月月均+4.8万）；失业率4.1%。8月由+13.3万上修至+18.6万、9月由+2.9万上修至+6.0万，两月合计上修+8.4万。平均时薪环比+0.4%至38.00美元、同比+3.1%。专业和商业服务、医疗、运输仓储为主要增岗来源。"
+   "note": "BLS USDL-26-1632：10月非农就业+16.5万（远高于近12个月月均+4.8万）；失业率4.1%。8月由+13.3万上修至+18.6万、9月由+2.9万上修至+6.0万，两月合计上修+8.4万。平均时薪环比+0.4%至38.00美元、同比+3.1%。专业和商业服务、医疗、运输仓储为主要增岗来源。 12月4日报告将10月下修至+14.4万，9月由当时公布的+6.0万再下修至+0.3万，两月合计下修7.8万。"
   },
   {
    "id": "us-ur-2026-10",
@@ -1620,90 +1620,138 @@
    "region": "US",
    "name": "Average Hourly Earnings m/m",
    "releaseAt": "2026-12-04T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "0.2%",
    "forecast": "0.3%",
    "previous": "0.4%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "低于预期",
+   "diff": "-0.1pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "美国劳工统计局（BLS）就业形势报告 USDL-26-1747",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": -33.3,
+   "note": "BLS：11月私人非农平均时薪环比+0.2%（+8美分）至38.10美元，同比+3.0%。发布前ForexFactory预期0.3%。"
   },
   {
    "id": "ff-USD-202612042130-NonFarmEmploymentCha",
    "region": "US",
    "name": "Non-Farm Employment Change",
    "releaseAt": "2026-12-04T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "-6K",
    "forecast": "92K",
-   "previous": "165K",
-   "verdict": null,
-   "diff": null,
+   "previous": "144K（10月修正，初值165K）",
+   "verdict": "不及预期",
+   "diff": "-98K",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "美国劳工统计局（BLS）就业形势报告 USDL-26-1747",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": -106.5,
+   "note": "BLS：11月非农就业基本持平（-6,000），近12个月月均+67,000；9月由+60,000下修至+3,000、10月由+165,000下修至+144,000，两月合计下修78,000。发布前ForexFactory预期92K。"
   },
   {
    "id": "ff-USD-202612042130-UnemploymentRate",
    "region": "US",
    "name": "Unemployment Rate",
    "releaseAt": "2026-12-04T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "4.0%",
    "forecast": "4.1%",
    "previous": "4.1%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "低于预期",
+   "diff": "-0.1pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "美国劳工统计局（BLS）就业形势报告 USDL-26-1747",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": -2.4,
+   "note": "BLS：11月失业率4.0%（10月4.1%），失业人数约690万；劳动参与率61.8%，就业人口比59.3%。发布前ForexFactory预期4.1%。"
+  },
+  {
+   "id": "us-nfp-2026-11",
+   "region": "US",
+   "name": "非农就业人数（11月）",
+   "releaseAt": "2026-12-04T21:30:00+08:00",
+   "status": "released",
+   "actual": "-0.6万",
+   "forecast": "+8.6万",
+   "previous": "+14.4万（10月修正，初值+16.5万）",
+   "verdict": "不及预期",
+   "diff": "-9.2万",
+   "source": {
+    "name": "BLS / CNBC(道琼斯预期)",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+   },
+   "importance": 3,
+   "surprisePct": -107.0,
+   "note": "BLS USDL-26-1747：11月非农就业基本持平（-0.6万），近12个月月均+6.7万；失业率4.0%。9月由+6.0万下修至+0.3万、10月由+16.5万下修至+14.4万，两月合计下修7.8万（近三个月月均约+4.7万）。平均时薪环比+0.2%至38.10美元、同比+3.0%。医疗(+1.7万)、制造业(+1.3万)继续增加，运输仓储(-1.3万)、零售(-0.6万)、金融活动(-0.5万)等大体持平或小幅下降。发布前道琼斯一致预期+8.6万（CNBC）。"
+  },
+  {
+   "id": "us-ur-2026-11",
+   "region": "US",
+   "name": "失业率（11月）",
+   "releaseAt": "2026-12-04T21:30:00+08:00",
+   "status": "released",
+   "actual": "4.0%",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "verdict": "低于预期",
+   "diff": "-0.1pp",
+   "source": {
+    "name": "BLS / ForexFactory周历预期",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+   },
+   "importance": 1,
+   "surprisePct": -2.4,
+   "note": "BLS：11月失业率4.0%（10月4.1%），失业人数约690万（低于一年前的4.5%/780万）；劳动参与率61.8%，就业人口比59.3%。发布前ForexFactory预期4.1%。"
   },
   {
    "id": "ff-USD-202612042300-PrelimUoMConsumerSen",
    "region": "US",
    "name": "Prelim UoM Consumer Sentiment",
    "releaseAt": "2026-12-04T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "55.7",
    "forecast": "53.1",
-   "previous": "51.0",
-   "verdict": null,
-   "diff": null,
+   "previous": "51.5",
+   "verdict": "高于预期",
+   "diff": "+2.6",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "密歇根大学消费者调查（12月初值）",
+    "url": "https://www.sca.isr.umich.edu/"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": 4.9,
+   "note": "密歇根大学：12月消费者信心初值55.7（11月终值51.5，周历原记前值51.0），当前状况50.8、预期指数58.8。访谈期11月17日–12月1日。发布前ForexFactory预期53.1。"
   },
   {
    "id": "ff-USD-202612042300-PrelimUoMInflationEx",
    "region": "US",
    "name": "Prelim UoM Inflation Expectations",
    "releaseAt": "2026-12-04T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "3.5%",
    "forecast": "暂无",
-   "previous": "4.3%",
-   "verdict": null,
+   "previous": "3.7%",
+   "verdict": "已发布",
    "diff": null,
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "密歇根大学消费者调查（12月初值）",
+    "url": "https://www.sca.isr.umich.edu/"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": null,
+   "note": "密歇根大学：一年期通胀预期初值3.5%（11月3.7%）；长期通胀预期3.2%（11月3.3%）。周历原记前值4.3%，已按官方11月终值更正。发布前一致预期暂无。"
   }
  ]
 }
