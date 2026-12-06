@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-04T23:22:52+08:00",
+ "updated": "2026-12-07T06:31:16+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -62,12 +62,16 @@
    "decisionAt": "2026-12-10T03:00:00+08:00",
    "status": "scheduled",
    "result": null,
-   "expectation": "暂无",
+   "expectation": "加息25bp至4.00%–4.25%（CME FedWatch：2026-12-06媒体转述约95.6%概率；ForexFactory预期上限4.25%）",
    "verdict": null,
    "sources": [
     {
      "name": "Fed 会议日历",
      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+     "name": "CME FedWatch（经GSM Global 2026-12-06转述） / ForexFactory 周历",
+     "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
     }
    ],
    "importance": 3
@@ -221,9 +225,14 @@
    "decisionAt": null,
    "status": "tbd",
    "result": null,
-   "expectation": "日期暂无（惯例12月上中旬，未官宣）",
+   "expectation": "日期暂无（惯例12月上中旬，未官宣；中国政府网政治局会议专栏截至2026-12-07最新仍为2026-10-23）",
    "verdict": null,
-   "sources": [],
+   "sources": [
+    {
+     "name": "中国政府网·中央政治局会议",
+     "url": "https://www.gov.cn/toutiao/zyzzjhy/home.htm"
+    }
+   ],
    "importance": 3
   },
   {
@@ -1616,6 +1625,44 @@
    "note": "ISM：11月服务业PMI 55.8（前值54.5），连续第29个月扩张，为2月（56.1）以来最高、2022年8月（55.9）以来次高；商业活动59.4，新订单61.9，就业48.9（时隔两个月再入收缩），供应商交货52.9，价格指数68.5。发布前一致预期54.6见ForexFactory周历。"
   },
   {
+   "id": "us-nfp-2026-11",
+   "region": "US",
+   "name": "非农就业人数（11月）",
+   "releaseAt": "2026-12-04T21:30:00+08:00",
+   "status": "released",
+   "actual": "-0.6万",
+   "forecast": "+8.6万",
+   "previous": "+14.4万（10月修正，初值+16.5万）",
+   "verdict": "不及预期",
+   "diff": "-9.2万",
+   "source": {
+    "name": "BLS / CNBC(道琼斯预期)",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+   },
+   "importance": 3,
+   "surprisePct": -107.0,
+   "note": "BLS USDL-26-1747：11月非农就业基本持平（-0.6万），近12个月月均+6.7万；失业率4.0%。9月由+6.0万下修至+0.3万、10月由+16.5万下修至+14.4万，两月合计下修7.8万（近三个月月均约+4.7万）。平均时薪环比+0.2%至38.10美元、同比+3.0%。医疗(+1.7万)、制造业(+1.3万)继续增加，运输仓储(-1.3万)、零售(-0.6万)、金融活动(-0.5万)等大体持平或小幅下降。发布前道琼斯一致预期+8.6万（CNBC）。"
+  },
+  {
+   "id": "us-ur-2026-11",
+   "region": "US",
+   "name": "失业率（11月）",
+   "releaseAt": "2026-12-04T21:30:00+08:00",
+   "status": "released",
+   "actual": "4.0%",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "verdict": "低于预期",
+   "diff": "-0.1pp",
+   "source": {
+    "name": "BLS / ForexFactory周历预期",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+   },
+   "importance": 1,
+   "surprisePct": -2.4,
+   "note": "BLS：11月失业率4.0%（10月4.1%），失业人数约690万（低于一年前的4.5%/780万）；劳动参与率61.8%，就业人口比59.3%。发布前ForexFactory预期4.1%。"
+  },
+  {
    "id": "ff-USD-202612042130-AverageHourlyEarning",
    "region": "US",
    "name": "Average Hourly Earnings m/m",
@@ -1676,44 +1723,6 @@
    "note": "BLS：11月失业率4.0%（10月4.1%），失业人数约690万；劳动参与率61.8%，就业人口比59.3%。发布前ForexFactory预期4.1%。"
   },
   {
-   "id": "us-nfp-2026-11",
-   "region": "US",
-   "name": "非农就业人数（11月）",
-   "releaseAt": "2026-12-04T21:30:00+08:00",
-   "status": "released",
-   "actual": "-0.6万",
-   "forecast": "+8.6万",
-   "previous": "+14.4万（10月修正，初值+16.5万）",
-   "verdict": "不及预期",
-   "diff": "-9.2万",
-   "source": {
-    "name": "BLS / CNBC(道琼斯预期)",
-    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-   },
-   "importance": 3,
-   "surprisePct": -107.0,
-   "note": "BLS USDL-26-1747：11月非农就业基本持平（-0.6万），近12个月月均+6.7万；失业率4.0%。9月由+6.0万下修至+0.3万、10月由+16.5万下修至+14.4万，两月合计下修7.8万（近三个月月均约+4.7万）。平均时薪环比+0.2%至38.10美元、同比+3.0%。医疗(+1.7万)、制造业(+1.3万)继续增加，运输仓储(-1.3万)、零售(-0.6万)、金融活动(-0.5万)等大体持平或小幅下降。发布前道琼斯一致预期+8.6万（CNBC）。"
-  },
-  {
-   "id": "us-ur-2026-11",
-   "region": "US",
-   "name": "失业率（11月）",
-   "releaseAt": "2026-12-04T21:30:00+08:00",
-   "status": "released",
-   "actual": "4.0%",
-   "forecast": "4.1%",
-   "previous": "4.1%",
-   "verdict": "低于预期",
-   "diff": "-0.1pp",
-   "source": {
-    "name": "BLS / ForexFactory周历预期",
-    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-   },
-   "importance": 1,
-   "surprisePct": -2.4,
-   "note": "BLS：11月失业率4.0%（10月4.1%），失业人数约690万（低于一年前的4.5%/780万）；劳动参与率61.8%，就业人口比59.3%。发布前ForexFactory预期4.1%。"
-  },
-  {
    "id": "ff-USD-202612042300-PrelimUoMConsumerSen",
    "region": "US",
    "name": "Prelim UoM Consumer Sentiment",
@@ -1752,6 +1761,317 @@
    "importance": 1,
    "surprisePct": null,
    "note": "密歇根大学：一年期通胀预期初值3.5%（11月3.7%）；长期通胀预期3.2%（11月3.3%）。周历原记前值4.3%，已按官方11月终值更正。发布前一致预期暂无。"
+  },
+  {
+   "id": "cn-ex-2026-11",
+   "region": "CN",
+   "name": "出口 同比·美元（11月）",
+   "releaseAt": "2026-12-08T10:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "30.52%（Wind一致预期）",
+   "previous": "35.2%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-04）",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1,
+   "surprisePct": null,
+   "note": "市场日历多标2026-12-08公布，具体时点以海关总署为准。"
+  },
+  {
+   "id": "cn-im-2026-11",
+   "region": "CN",
+   "name": "进口 同比·美元（11月）",
+   "releaseAt": "2026-12-08T10:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "40.85%（Wind一致预期）",
+   "previous": "41.6%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-04）",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1,
+   "surprisePct": null,
+   "note": "市场日历多标2026-12-08公布，具体时点以海关总署为准。"
+  },
+  {
+   "id": "cn-cpi-2026-11",
+   "region": "CN",
+   "name": "CPI / PPI 同比（11月）",
+   "releaseAt": "2026-12-09T09:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "CPI 0.6% / PPI 5.1%（Wind一致预期）",
+   "previous": "CPI 0.7% / PPI 5.7%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "国家统计局发布日程 / Wind一致预期（2026-12-04，CPI 0.57%四舍五入）",
+    "url": "https://www.stats.gov.cn/sj/fbrc/"
+   },
+   "importance": 3,
+   "surprisePct": null
+  },
+  {
+   "id": "ff-USD-202612100300-FederalFundsRate",
+   "region": "US",
+   "name": "Federal Funds Rate",
+   "releaseAt": "2026-12-10T03:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "4.25%",
+   "previous": "4.00%",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "ff-USD-202612100300-FOMCEconomicProjecti",
+   "region": "US",
+   "name": "FOMC Economic Projections",
+   "releaseAt": "2026-12-10T03:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "暂无",
+   "previous": "暂无",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "ff-USD-202612100300-FOMCStatement",
+   "region": "US",
+   "name": "FOMC Statement",
+   "releaseAt": "2026-12-10T03:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "暂无",
+   "previous": "暂无",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "ff-USD-202612100330-FOMCPressConference",
+   "region": "US",
+   "name": "FOMC Press Conference",
+   "releaseAt": "2026-12-10T03:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "暂无",
+   "previous": "暂无",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "cn-loan-2026-11",
+   "region": "CN",
+   "name": "新增人民币贷款（11月）",
+   "releaseAt": "2026-12-10T17:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "1800亿（Wind一致预期）",
+   "previous": "-1000亿",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-03）",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1,
+   "surprisePct": null,
+   "note": "市场日历（FF）标2026-12-10约17:00，具体时点以人民银行公布为准。"
+  },
+  {
+   "id": "cn-m2-2026-11",
+   "region": "CN",
+   "name": "M2 同比（11月）",
+   "releaseAt": "2026-12-10T17:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "7.1%（Wind一致预期）",
+   "previous": "7.1%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-04，7.05%四舍五入）",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1,
+   "surprisePct": null,
+   "note": "市场日历（FF）标2026-12-10约17:00，具体时点以人民银行公布为准。"
+  },
+  {
+   "id": "cn-tsf-2026-11",
+   "region": "CN",
+   "name": "新增社融（11月）",
+   "releaseAt": "2026-12-10T17:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "1.93万亿（Wind一致预期）",
+   "previous": "1.14万亿",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "Wind一致预期（2026-12-04，19334.6亿元）；日期与贷款/M2同一市场日历窗口",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 2,
+   "surprisePct": null,
+   "note": "FF未单列社融；按以往与新增贷款、M2同批公布处理，具体时点以人民银行公布为准。"
+  },
+  {
+   "id": "ff-USD-202612102130-CoreCPImm",
+   "region": "US",
+   "name": "Core CPI m/m",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "ff-USD-202612102130-CoreCPIyy",
+   "region": "US",
+   "name": "Core CPI y/y",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "2.9%",
+   "previous": "2.6%",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "ff-USD-202612102130-CPImm",
+   "region": "US",
+   "name": "CPI m/m",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "-0.1%",
+   "previous": "0.4%",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "ff-USD-202612102130-CPIyy",
+   "region": "US",
+   "name": "CPI y/y",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "3.7%",
+   "previous": "3.7%",
+   "verdict": null,
+   "diff": null,
+   "impact": "High",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 3
+  },
+  {
+   "id": "us-cpi-2026-11",
+   "region": "US",
+   "name": "CPI 环比（11月）",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "-0.1%（ForexFactory）",
+   "previous": "0.4%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "BLS 发布日程 / 预期来自 ForexFactory",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "importance": 3,
+   "surprisePct": null
+  },
+  {
+   "id": "us-ccpi-2026-11",
+   "region": "US",
+   "name": "核心CPI 环比（11月）",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "0.2%（ForexFactory）",
+   "previous": "0.3%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "BLS 发布日程 / 预期来自 ForexFactory",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "importance": 3,
+   "surprisePct": null
+  },
+  {
+   "id": "ff-USD-202612120300-FOMCMemberWallerSpea",
+   "region": "US",
+   "name": "FOMC Member Waller Speaks",
+   "releaseAt": "2026-12-12T03:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "暂无",
+   "previous": "暂无",
+   "verdict": null,
+   "diff": null,
+   "impact": "Medium",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1
   }
  ]
 }
