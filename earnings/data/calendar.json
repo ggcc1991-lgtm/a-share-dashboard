@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-07T06:31:16+08:00",
+ "updated": "2026-12-07T23:33:43+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -218,19 +218,42 @@
   },
   {
    "id": "politburo-2026-12",
-   "name": "中央政治局会议（12月经济工作） / 中央经济工作会议",
+   "name": "中央政治局会议（分析研究2027年经济工作）",
+   "region": "CN",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "decisionAt": "2026-12-07T14:11:00+08:00",
+   "status": "done",
+   "result": "分析研究2027年经济工作：坚持稳中求进、以进促稳，保持宏观政策基本稳定；实施更加积极有效的财政政策、适度宽松的货币政策，强化就业优先政策；把实施扩大内需战略和就业优先战略摆在突出位置；推动消费扩容提质、促进投资止跌回稳；加快建设现代化产业体系；推动房地产发展新模式基础制度平稳落地、努力稳住房地产市场；完善资本市场稳市机制，促进资本市场平稳健康发展；有序化解存量风险、有效防范增量风险。并研究部署2027年党风廉政建设和反腐败工作；同意2027年1月11日至13日召开二十届中央纪委七次全会。",
+   "expectation": "分析研究2027年经济工作（会前日期未官宣）",
+   "verdict": "已发布",
+   "sources": [
+    {
+     "name": "中国政府网·新华社通稿",
+     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088062.htm"
+    },
+    {
+     "name": "新华网",
+     "url": "http://www2.xinhuanet.com/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
+    }
+   ],
+   "importance": 3
+  },
+  {
+   "id": "cewc-2026-12",
+   "name": "中央经济工作会议",
    "region": "CN",
    "start": null,
    "end": null,
    "decisionAt": null,
    "status": "tbd",
    "result": null,
-   "expectation": "日期暂无（惯例12月上中旬，未官宣；中国政府网政治局会议专栏截至2026-12-07最新仍为2026-10-23）",
+   "expectation": "日期暂无（12月7日政治局会议已召开，中央经济工作会议尚未官宣）",
    "verdict": null,
    "sources": [
     {
-     "name": "中国政府网·中央政治局会议",
-     "url": "https://www.gov.cn/toutiao/zyzzjhy/home.htm"
+     "name": "中国政府网",
+     "url": "https://www.gov.cn/"
     }
    ],
    "importance": 3
@@ -1948,6 +1971,42 @@
    "note": "FF未单列社融；按以往与新增贷款、M2同批公布处理，具体时点以人民银行公布为准。"
   },
   {
+   "id": "us-cpi-2026-11",
+   "region": "US",
+   "name": "CPI 环比（11月）",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "-0.1%（ForexFactory）",
+   "previous": "0.4%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "BLS 发布日程 / 预期来自 ForexFactory",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "importance": 3,
+   "surprisePct": null
+  },
+  {
+   "id": "us-ccpi-2026-11",
+   "region": "US",
+   "name": "核心CPI 环比（11月）",
+   "releaseAt": "2026-12-10T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "0.2%（ForexFactory）",
+   "previous": "0.3%",
+   "verdict": null,
+   "diff": null,
+   "source": {
+    "name": "BLS 发布日程 / 预期来自 ForexFactory",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "importance": 3,
+   "surprisePct": null
+  },
+  {
    "id": "ff-USD-202612102130-CoreCPImm",
    "region": "US",
    "name": "Core CPI m/m",
@@ -2018,42 +2077,6 @@
     "url": "https://www.forexfactory.com/calendar"
    },
    "importance": 3
-  },
-  {
-   "id": "us-cpi-2026-11",
-   "region": "US",
-   "name": "CPI 环比（11月）",
-   "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
-   "forecast": "-0.1%（ForexFactory）",
-   "previous": "0.4%",
-   "verdict": null,
-   "diff": null,
-   "source": {
-    "name": "BLS 发布日程 / 预期来自 ForexFactory",
-    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
-   },
-   "importance": 3,
-   "surprisePct": null
-  },
-  {
-   "id": "us-ccpi-2026-11",
-   "region": "US",
-   "name": "核心CPI 环比（11月）",
-   "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
-   "forecast": "0.2%（ForexFactory）",
-   "previous": "0.3%",
-   "verdict": null,
-   "diff": null,
-   "source": {
-    "name": "BLS 发布日程 / 预期来自 ForexFactory",
-    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
-   },
-   "importance": 3,
-   "surprisePct": null
   },
   {
    "id": "ff-USD-202612120300-FOMCMemberWallerSpea",
