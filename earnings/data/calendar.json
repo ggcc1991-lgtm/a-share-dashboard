@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-07T23:33:43+08:00",
+ "updated": "2026-12-08T23:22:23+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -1790,38 +1790,56 @@
    "region": "CN",
    "name": "出口 同比·美元（11月）",
    "releaseAt": "2026-12-08T10:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "30.2%",
    "forecast": "30.52%（Wind一致预期）",
    "previous": "35.2%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "低于预期",
+   "diff": "-0.32pp",
    "source": {
-    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-04）",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "海关总署（澎湃新闻/财新转述，美元口径） / Wind一致预期（预期）",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34654984"
    },
    "importance": 1,
-   "surprisePct": null,
-   "note": "市场日历多标2026-12-08公布，具体时点以海关总署为准。"
+   "surprisePct": -1.0,
+   "note": "海关总署12月8日公布：以美元计，11月出口4297.3亿美元，同比+30.2%，较10月（+35.2%）回落5.0个百分点；进口3121.9亿美元，同比+41.8%；贸易顺差1175.4亿美元。人民币口径出口同比+23.4%。与Wind一致预期30.52%相比低0.32pp（港媒转述市场预期约30.5%–31%，亦为略低于预期）。"
   },
   {
    "id": "cn-im-2026-11",
    "region": "CN",
    "name": "进口 同比·美元（11月）",
    "releaseAt": "2026-12-08T10:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "41.8%",
    "forecast": "40.85%（Wind一致预期）",
    "previous": "41.6%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "高于预期",
+   "diff": "+0.95pp",
    "source": {
-    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-04）",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "海关总署（澎湃新闻/财新转述，美元口径） / Wind一致预期（预期）",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34654984"
    },
    "importance": 1,
-   "surprisePct": null,
-   "note": "市场日历多标2026-12-08公布，具体时点以海关总署为准。"
+   "surprisePct": 2.3,
+   "note": "海关总署12月8日公布：以美元计，11月进口3121.9亿美元，同比+41.8%，较10月（+41.6%）加快0.2个百分点，为2010年6月以来最高增速；原油进口额同比+74.7%。人民币口径进口同比+34.3%。与Wind一致预期40.85%相比高0.95pp（信报/阿斯达克转述市场预期约41.9%，按该口径为略低于预期）。"
+  },
+  {
+   "id": "ff-USD-202612082230-TreasurySecBessentSp",
+   "region": "US",
+   "name": "Treasury Sec Bessent Speaks",
+   "releaseAt": "2026-12-08T22:30:00+08:00",
+   "status": "released",
+   "actual": "财政部新闻发布会（主题为对伊朗制裁）：称「Operation Economic Outcast」行动实施100天后，伊朗已无石油在海上运输或待售，收入「大幅崩塌」，已向世界证明没有伊朗石油世界也能运转；下一阶段对伊经济施压将多在公众视线之外推进，未来100天的制裁将是「清算时刻」；若伊朗发动攻击将面临「毁灭性回应」；正与土耳其、欧洲等协调。未涉及美国利率或宏观数据。",
+   "forecast": "暂无",
+   "previous": "暂无",
+   "verdict": "已发表（涉伊朗制裁，未涉及利率）",
+   "diff": null,
+   "impact": "Medium",
+   "source": {
+    "name": "金十数据 / Iran International（贝森特12月8日新闻发布会）",
+    "url": "https://flash.jin10.com/detail/20261208224737412800"
+   },
+   "importance": 1
   },
   {
    "id": "cn-cpi-2026-11",
