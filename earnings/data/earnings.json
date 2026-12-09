@@ -1,6 +1,6 @@
 {
  "schema": "earnings-v2",
- "updated": "2026-12-07T23:31:58+08:00",
+ "updated": "2026-12-10T06:40:00+08:00",
  "consensusSource": "一致预期：A股年度 ashareAnnual 优先 Tushare report_rc / Wind 一致预期，季度仍 Yahoo；日期优先 overrides / Wind 预约披露 / Tushare disclosure_date / HKEXnews > Yahoo > Nasdaq/Zacks。早发/过期规则：importance≥2 或 nextDate∈now±36h，或 nextDate<今天且 lastReported 已覆盖该期时，清空 nextDate（dateStatus=reported）；overrides 不得回填已过期 nextDate。不编造、不抹 importance/旧 overrides。优先 Wind/THS 缓存，Tushare soft-fallback。",
  "consensusAsOf": "2026-12-07",
  "companies": [
@@ -625,13 +625,14 @@
    "name": "博通",
    "region": "US",
    "currency": "USD",
-   "nextDate": "2026-12-10T05:00:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
-     "name": "Yahoo Finance(yfinance)",
-     "url": "https://finance.yahoo.com/quote/AVGO/analysis",
-     "asOf": "2026-12-07T23:27:36+08:00"
+     "name": "Broadcom FY26Q4 业绩新闻稿（PR Newswire，2026-12-09 16:15 EST）",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
+     "asOf": "2026-12-10",
+     "note": "官方已于美东时间2026-12-09盘后（北京时间2026-12-10 05:15）发布FY26Q4（截至2026-11-01）业绩，见 lastReported。原Yahoo/Nasdaq预约为该时点。"
     },
     "consensus": [
      {
@@ -641,6 +642,16 @@
      }
     ],
     "lastReported": [
+     {
+      "name": "Broadcom FY26Q4 业绩新闻稿（PR Newswire，2026-12-09 16:15 EST）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
+      "asOf": "2026-12-10"
+     },
+     {
+      "name": "CNBC：Broadcom beats on earnings and issues strong guidance",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "asOf": "2026-12-10"
+     },
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/AVGO/analysis",
@@ -663,18 +674,45 @@
     "currency": "USD"
    },
    "lastReported": {
+    "quarterEnd": "2026-11-01",
+    "reportDate": "2026-12-10T05:15:00+08:00",
+    "revenue": 35442000000,
+    "revenueYoY": 0.9674,
+    "netIncome": 15719000000,
+    "netIncomeYoY": 0.8453,
+    "epsGaap": 3.22,
+    "epsGaapBasis": "GAAP 摊薄 EPS",
+    "epsNonGaap": 3.91,
+    "epsNonGaapBasis": "Non-GAAP 摊薄 EPS",
+    "epsActual": 3.91,
+    "epsEstimate": 3.82818,
+    "epsSurprisePct": 0.0214,
+    "revEstimate": 34893761030.0,
+    "revSurprisePct": 0.0157,
+    "epsCompareBasis": "预期对比口径=Non-GAAP 摊薄 EPS；预期取 12-09 06:24 刷新时 Yahoo 一致预期快照 3.82818（40位分析师；营收约348.94亿美元）。CNBC援引LSEG一致预期为调整后EPS 3.81美元、营收348.8亿美元。",
     "verdict": "超预期",
-    "epsActual": 3.32,
-    "epsEstimate": 3.238,
-    "epsSurprisePct": 0.0253,
-    "quarterEnd": "2026-07-31",
-    "reportDate": "2026-09-03T04:00:00+08:00",
-    "revenue": 29591000000.0,
-    "netIncome": 13088000000.0,
-    "revenueYoY": 0.8550025075225678,
-    "netIncomeYoY": 2.161352657004831
+    "guidance": "FY27Q1指引：营收约387亿美元（同比+100%），Non-GAAP经营利润率约66%；Q1 AI半导体收入预计260亿美元。FY27 AI收入指引上调至1250亿美元（此前1150亿美元）。季度股息上调11%至0.72美元；董事会授权最高200亿美元回购（至2027年底）。",
+    "note": "FY26Q4（截至2026-11-01）营收354.42亿美元（同比+97%）超刷新前Yahoo一致预期约348.94亿美元（+1.57%）；Non-GAAP摊薄EPS 3.91美元 vs 预期3.82818，超预期约2.14%；GAAP摊薄EPS 3.22美元，GAAP净利润157.19亿美元（同比+85%），Non-GAAP净利润192.72亿美元。AI半导体收入223亿美元（同比+245%），超StreetAccount一致预期213亿美元。半导体解决方案收入265.34亿美元（同比+140%），基础设施软件89.08亿美元（同比+28%）。自由现金流133.44亿美元。FY26全年营收1065.31亿美元（同比+67%）。FY27Q1营收指引约387亿美元，高于LSEG一致预期372亿美元；FY27 AI收入指引上调至1250亿美元（此前1150亿美元）。CNBC：盘后上涨约1%。",
+    "consensusSources": [
+     {
+      "name": "Yahoo Finance 一致预期快照（2026-12-09 06:24 刷新）",
+      "url": "https://finance.yahoo.com/quote/AVGO/analysis",
+      "asOf": "2026-12-09T06:24:09+08:00"
+     },
+     {
+      "name": "CNBC：营收354.4亿 vs LSEG 348.8亿，调整后EPS 3.91 vs 3.81；Q1指引387亿 vs 372亿",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "asOf": "2026-12-10"
+     }
+    ],
+    "source": {
+     "name": "Broadcom FY26Q4 业绩新闻稿（PR Newswire，2026-12-09 16:15 EST）",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
+     "asOf": "2026-12-10"
+    }
    },
-   "importance": 3
+   "importance": 3,
+   "guidance": "FY27Q1指引：营收约387亿美元（同比+100%），Non-GAAP经营利润率约66%；Q1 AI半导体收入预计260亿美元。FY27 AI收入指引上调至1250亿美元（此前1150亿美元）。季度股息上调11%至0.72美元；董事会授权最高200亿美元回购（至2027年底）。"
   },
   {
    "symbol": "0700.HK",
@@ -5195,13 +5233,14 @@
    "name": "Adobe",
    "region": "US",
    "currency": "USD",
-   "nextDate": "2026-12-10T05:00:00+08:00",
-   "dateStatus": "confirmed",
+   "nextDate": null,
+   "dateStatus": "reported",
    "sources": {
     "nextDate": {
-     "name": "Yahoo Finance(yfinance)",
-     "url": "https://finance.yahoo.com/quote/ADBE/analysis",
-     "asOf": "2026-12-07T23:31:17+08:00"
+     "name": "Adobe FY26Q4 及全年业绩 8-K（SEC EDGAR，2026-12-09 16:05 EST）",
+     "url": "https://www.stocktitan.net/sec-filings/ADBE/8-k-adobe-inc-reports-material-event-ba8c75f3e5d7.html",
+     "asOf": "2026-12-10",
+     "note": "官方已于美东时间2026-12-09盘后（北京时间2026-12-10 05:05前后）发布FY26Q4（截至2026-11-27）业绩，见 lastReported。原Yahoo/Nasdaq预约为该时点。"
     },
     "consensus": [
      {
@@ -5211,6 +5250,16 @@
      }
     ],
     "lastReported": [
+     {
+      "name": "Adobe FY26Q4 及全年业绩 8-K（SEC EDGAR，2026-12-09 16:05 EST）",
+      "url": "https://www.stocktitan.net/sec-filings/ADBE/8-k-adobe-inc-reports-material-event-ba8c75f3e5d7.html",
+      "asOf": "2026-12-10"
+     },
+     {
+      "name": "Yahoo Finance：Adobe stock sinks as 2027 revenue forecast disappoints",
+      "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+      "asOf": "2026-12-10"
+     },
      {
       "name": "Yahoo Finance(yfinance)",
       "url": "https://finance.yahoo.com/quote/ADBE/analysis",
@@ -5233,18 +5282,46 @@
     "currency": "USD"
    },
    "lastReported": {
-    "quarterEnd": "2026-08-31",
-    "epsActual": 6.13,
-    "epsEstimate": 6.08663,
-    "epsSurprisePct": 0.0070999996,
-    "revenue": 6760000000.0,
-    "netIncome": 1827000000.0,
-    "revenueYoY": 0.12892451569806274,
-    "netIncomeYoY": 0.031038374717832884,
-    "reportDate": "2026-09-11T04:00:00+08:00"
+    "quarterEnd": "2026-11-27",
+    "reportDate": "2026-12-10T05:05:00+08:00",
+    "revenue": 6870000000,
+    "revenueYoY": 0.11,
+    "epsGaap": 4.8,
+    "epsGaapBasis": "GAAP 摊薄 EPS",
+    "epsNonGaap": 6.38,
+    "epsNonGaapBasis": "Non-GAAP 摊薄 EPS",
+    "epsActual": 6.38,
+    "epsEstimate": 6.32888,
+    "epsSurprisePct": 0.0081,
+    "revEstimate": 6828054380.0,
+    "revSurprisePct": 0.0061,
+    "epsCompareBasis": "预期对比口径=Non-GAAP 摊薄 EPS；预期取 12-09 06:27 刷新时 Yahoo 一致预期快照 6.32888（30位分析师；营收约68.28亿美元）。Yahoo Finance 报道援引华尔街预期为调整后EPS 6.33美元、营收68.27亿美元。",
+    "verdict": "季报小幅超预期、FY27营收指引不及预期",
+    "guidance": "FY27Q1指引：营收73.0–73.5亿美元，Non-GAAP摊薄EPS 7.30–7.35美元。FY27全年目标：营收279.0–281.0亿美元（53周财年，第53周约贡献5.2亿美元），GAAP摊薄EPS 21.25–21.45美元，Non-GAAP摊薄EPS 28.00–28.20美元；期末ARR增长约3%；Creativity订阅收入基本持平，Productivity高单位数增长，CXO低双位数增长。",
+    "note": "FY26Q4（截至2026-11-27）营收68.7亿美元（同比+11%，恒定汇率+10%）略超刷新前Yahoo一致预期约68.28亿美元（+0.61%）；Non-GAAP摊薄EPS 6.38美元 vs 预期6.32888，小幅超预期约0.81%；GAAP摊薄EPS 4.80美元。期末ARR 281.0亿美元（同比+9.5%），低于公司10.2%的目标。FY26全年营收266.4亿美元（同比+12%）。AI-first收入超过4.5亿美元（同比三倍以上）。FY27营收目标279.0–281.0亿美元，低于华尔街一致预期290.5亿美元；Creativity（最大订阅业务）预计FY27基本持平。Yahoo Finance：盘后下跌约7%。",
+    "consensusSources": [
+     {
+      "name": "Yahoo Finance 一致预期快照（2026-12-09 06:27 刷新）",
+      "url": "https://finance.yahoo.com/quote/ADBE/analysis",
+      "asOf": "2026-12-09T06:27:05+08:00"
+     },
+     {
+      "name": "Yahoo Finance：Q4调整后EPS 6.38 vs 6.33，营收68.7亿 vs 68.27亿；FY27营收指引279–281亿 vs 一致预期290.5亿",
+      "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+      "asOf": "2026-12-10"
+     }
+    ],
+    "source": {
+     "name": "Adobe FY26Q4 及全年业绩 8-K（SEC EDGAR，2026-12-09 16:05 EST）",
+     "url": "https://www.stocktitan.net/sec-filings/ADBE/8-k-adobe-inc-reports-material-event-ba8c75f3e5d7.html",
+     "asOf": "2026-12-10"
+    },
+    "netIncome": 1870000000,
+    "netIncomeBasis": "GAAP 净利润（AP 转述，约18.7亿美元）"
    },
    "note": "AI下游·创意与文档 AI（Adobe）。",
-   "importance": 2
+   "importance": 2,
+   "guidance": "FY27Q1指引：营收73.0–73.5亿美元，Non-GAAP摊薄EPS 7.30–7.35美元。FY27全年目标：营收279.0–281.0亿美元（53周财年，第53周约贡献5.2亿美元），GAAP摊薄EPS 21.25–21.45美元，Non-GAAP摊薄EPS 28.00–28.20美元；期末ARR增长约3%；Creativity订阅收入基本持平，Productivity高单位数增长，CXO低双位数增长。"
   },
   {
    "symbol": "CRM",

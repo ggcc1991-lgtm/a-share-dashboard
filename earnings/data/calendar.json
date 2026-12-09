@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-08T23:22:23+08:00",
+ "updated": "2026-12-10T06:40:00+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -60,21 +60,38 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "decisionAt": "2026-12-10T03:00:00+08:00",
-   "status": "scheduled",
-   "result": null,
+   "status": "done",
+   "result": "加息25bp，联邦基金目标区间升至4.00%–4.25%（12–0一致）；IORB升至4.15%（12月10日生效）。SEP点阵图：2026年底联邦基金利率中值4.1%，2027年底中值4.6%（9月为4.1%），上调0.5个百分点，隐含2027年再加息约两次；2026年实际GDP增速中值上调至2.9%（9月2.3%），PCE通胀2026年3.7%、2027年2.4%（9月2.3%）。",
    "expectation": "加息25bp至4.00%–4.25%（CME FedWatch：2026-12-06媒体转述约95.6%概率；ForexFactory预期上限4.25%）",
-   "verdict": null,
+   "verdict": "符合预期（加息25bp）；点阵图偏鹰",
    "sources": [
     {
-     "name": "Fed 会议日历",
+     "name": "Federal Reserve FOMC 声明（2026-12-09 14:00 EST）",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "Implementation Note（IORB 4.15%）",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+     "name": "FOMC 经济预测摘要 SEP（2026-12-09）",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+     "name": "Charles Schwab：Fed Hikes Rates, Signals More Aggressive Path",
+     "url": "https://www.schwab.com/learn/story/fomc-meeting"
+    },
+    {
+     "name": "Fed 会议日历（会前预期）",
      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
-     "name": "CME FedWatch（经GSM Global 2026-12-06转述） / ForexFactory 周历",
+     "name": "CME FedWatch（经GSM Global 2026-12-06转述） / ForexFactory 周历（会前预期）",
      "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
     }
    ],
-   "importance": 3
+   "importance": 3,
+   "note": "声明：经济活动强劲扩张、通胀仍偏高，「今日政策行动将有助于通胀及时回到2%目标」。Schwab：点阵图中9位官员预计2027年再加息两次、8位预计三次、1位预计降息两次；主席 Warsh 发布会称「我们正在运用工具降低通胀」，区分华尔街要的「宽松货币」与普通人需要的「稳定货币」，未就1月是否再加息给出明确信号。"
   },
   {
    "id": "lpr-2026-10",
@@ -1846,70 +1863,84 @@
    "region": "CN",
    "name": "CPI / PPI 同比（11月）",
    "releaseAt": "2026-12-09T09:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "CPI 0.6% / PPI 5.3%",
    "forecast": "CPI 0.6% / PPI 5.1%（Wind一致预期）",
    "previous": "CPI 0.7% / PPI 5.7%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "CPI符合预期、PPI高于预期",
+   "diff": "CPI 0.0pp / PPI +0.2pp",
    "source": {
-    "name": "国家统计局发布日程 / Wind一致预期（2026-12-04，CPI 0.57%四舍五入）",
-    "url": "https://www.stats.gov.cn/sj/fbrc/"
+    "name": "国家统计局（2026-12-09 09:30 发布）/ Wind一致预期（预期）",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
    },
    "importance": 3,
-   "surprisePct": null
+   "surprisePct": null,
+   "note": "国家统计局12月9日公布：11月CPI同比+0.6%，涨幅较10月（+0.7%）回落0.1个百分点，与Wind一致预期0.6%一致；CPI环比-0.2%；核心CPI同比+0.8%（与上月持平）。11月PPI同比+5.3%，涨幅较10月（+5.7%）回落0.4个百分点，高于Wind一致预期5.1%（+0.2pp）；PPI环比-0.3%。",
+   "sources": [
+    {
+     "name": "国家统计局·2026年11月份居民消费价格",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+     "name": "国家统计局·2026年11月份工业生产者出厂价格",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    }
+   ]
   },
   {
    "id": "ff-USD-202612100300-FederalFundsRate",
    "region": "US",
    "name": "Federal Funds Rate",
    "releaseAt": "2026-12-10T03:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "4.25%",
    "forecast": "4.25%",
    "previous": "4.00%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "Federal Reserve FOMC 声明（2026-12-09 14:00 EST）",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "FOMC 12–0一致决定加息25bp，联邦基金目标区间由3.75%–4.00%升至4.00%–4.25%（上限4.25%，与ForexFactory预期4.25%一致）；IORB升至4.15%。"
   },
   {
    "id": "ff-USD-202612100300-FOMCEconomicProjecti",
    "region": "US",
    "name": "FOMC Economic Projections",
    "releaseAt": "2026-12-10T03:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "联邦基金利率中值：2026年底4.1%、2027年底4.6%（9月4.1%）、2028年底4.1%、长期3.4%（9月3.2%）；实际GDP：2026年2.9%（9月2.3%）、2027年2.5%（9月2.4%）；失业率：2026年4.1%、2027年4.2%（9月4.1%）；PCE通胀：2026年3.7%、2027年2.4%（9月2.3%）；核心PCE：2026年3.3%（9月3.4%）、2027年2.7%（9月2.5%）。",
    "forecast": "暂无",
    "previous": "暂无",
-   "verdict": null,
+   "verdict": "偏鹰（2027年底利率中值上调0.5个百分点，隐含再加息约两次）",
    "diff": null,
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "FOMC 经济预测摘要 SEP（2026-12-09）",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "note": "Schwab 统计：9位官员预计2027年再加息两次、8位预计三次、1位预计降息两次。"
   },
   {
    "id": "ff-USD-202612100300-FOMCStatement",
    "region": "US",
    "name": "FOMC Statement",
    "releaseAt": "2026-12-10T03:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "加息25bp至4.00%–4.25%（12–0一致）；经济活动强劲扩张，国内支出有韧性，生产率增长强劲、资本投资稳健；就业增长与劳动力增长同步，失业率变化不大；通胀仍偏高，「今日政策行动将有助于通胀及时回到委员会2%目标」。",
    "forecast": "暂无",
    "previous": "暂无",
-   "verdict": null,
+   "verdict": "符合预期（加息25bp）",
    "diff": null,
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "Federal Reserve FOMC 声明（2026-12-09 14:00 EST）",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
    },
    "importance": 3
   },
@@ -1918,16 +1949,16 @@
    "region": "US",
    "name": "FOMC Press Conference",
    "releaseAt": "2026-12-10T03:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "主席 Warsh：经济强劲、劳动力市场稳健，「我们正在运用工具降低通胀」；目标是让扩张更长久、更持久；其他主要央行判断类似，同步收紧在预期之中；区分华尔街要的「宽松货币」与普通人需要的「稳定货币」；通胀预期仍锚定，本次决定是移除「第二剂宽松」；就1月是否再加息仅称需确信通胀及时回到目标。",
    "forecast": "暂无",
    "previous": "暂无",
-   "verdict": null,
+   "verdict": "偏鹰",
    "diff": null,
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "Charles Schwab：Fed Hikes Rates, Signals More Aggressive Path（发布会要点）",
+    "url": "https://www.schwab.com/learn/story/fomc-meeting"
    },
    "importance": 3
   },
