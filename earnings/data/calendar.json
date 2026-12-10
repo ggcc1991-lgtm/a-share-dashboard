@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-10T06:40:00+08:00",
+ "updated": "2026-12-10T23:40:00+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -260,17 +260,17 @@
    "id": "cewc-2026-12",
    "name": "中央经济工作会议",
    "region": "CN",
-   "start": null,
-   "end": null,
-   "decisionAt": null,
-   "status": "tbd",
-   "result": null,
-   "expectation": "日期暂无（12月7日政治局会议已召开，中央经济工作会议尚未官宣）",
-   "verdict": null,
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "decisionAt": "2026-12-10T18:09:00+08:00",
+   "status": "done",
+   "result": "中央经济工作会议12月9日至10日在北京举行（新华社12月10日18:09通稿）。总结2026年经济工作：经济稳健前行，实现“十五五”良好开局。部署2027年经济工作：坚持稳中求进工作总基调，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策；实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度；实施适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流动性充裕。六大重点：培育和激发内需潜力（推动消费扩容提质、促进投资止跌回稳，制定以高质量发展促进居民增收的政策措施）；推动经济转型发展（因地制宜发展新质生产力、深入推进“人工智能+”行动、深入整治“内卷式”竞争）；统筹发展和安全（有序化解存量风险、有效防范增量风险，完善资本市场稳市机制）；推进高水平对外开放；加强民生保障和促进共同富裕；统筹近中远期问题。房地产：坚定不移控增量、分类施策去库存，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
+   "expectation": "12月7日政治局会议后召开；会前日期未官宣",
+   "verdict": "公报已发布",
    "sources": [
     {
-     "name": "中国政府网",
-     "url": "https://www.gov.cn/"
+     "name": "中国政府网·新华社通稿（2026-12-10 18:09）",
+     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm"
     }
    ],
    "importance": 3
@@ -2024,108 +2024,118 @@
    "region": "US",
    "name": "CPI 环比（11月）",
    "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "-0.1%",
    "forecast": "-0.1%（ForexFactory）",
    "previous": "0.4%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "source": {
-    "name": "BLS 发布日程 / 预期来自 ForexFactory",
-    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    "name": "BLS CPI 新闻稿（2026-12-10）/ 预期来自 ForexFactory（与路透调查一致）",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
    "importance": 3,
-   "surprisePct": null
+   "surprisePct": 0.0,
+   "note": "BLS：11月季调CPI环比-0.1%（10月+0.4%），为6月以来首次环比下降，主因汽油价格回落（能源环比-4.6%）；同比+3.7%。发布前ForexFactory预期-0.1%，路透调查亦为-0.1%，符合预期。"
   },
   {
    "id": "us-ccpi-2026-11",
    "region": "US",
    "name": "核心CPI 环比（11月）",
    "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "0.2%",
    "forecast": "0.2%（ForexFactory）",
    "previous": "0.3%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "source": {
-    "name": "BLS 发布日程 / 预期来自 ForexFactory",
-    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    "name": "BLS CPI 新闻稿（2026-12-10）/ 预期来自 ForexFactory（与路透调查一致）",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
    "importance": 3,
-   "surprisePct": null
+   "surprisePct": 0.0,
+   "note": "BLS：11月季调核心CPI（除食品能源）环比+0.2%，为四个月来最小（此前连续三个月+0.3%）；同比+2.9%。发布前ForexFactory预期0.2%，路透调查亦为0.2%，符合预期。"
   },
   {
    "id": "ff-USD-202612102130-CoreCPImm",
    "region": "US",
    "name": "Core CPI m/m",
    "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "0.2%",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "BLS CPI 新闻稿（2026-12-10）/ 预期来自 ForexFactory（与路透调查一致）",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BLS：11月季调核心CPI环比+0.2%，为四个月来最小（此前连续三个月+0.3%）；发布前ForexFactory预期0.2%。"
   },
   {
    "id": "ff-USD-202612102130-CoreCPIyy",
    "region": "US",
    "name": "Core CPI y/y",
    "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "2.9%",
    "forecast": "2.9%",
    "previous": "2.6%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "BLS CPI 新闻稿（2026-12-10）/ 预期来自 ForexFactory（与路透调查一致）",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BLS：11月核心CPI同比+2.9%（9月同比+2.6%）；发布前ForexFactory预期2.9%。"
   },
   {
    "id": "ff-USD-202612102130-CPImm",
    "region": "US",
    "name": "CPI m/m",
    "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "-0.1%",
    "forecast": "-0.1%",
    "previous": "0.4%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "BLS CPI 新闻稿（2026-12-10）/ 预期来自 ForexFactory（与路透调查一致）",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BLS：11月季调CPI环比-0.1%（10月+0.4%），6月以来首次环比下降，主因汽油价格回落；发布前ForexFactory预期-0.1%。"
   },
   {
    "id": "ff-USD-202612102130-CPIyy",
    "region": "US",
    "name": "CPI y/y",
    "releaseAt": "2026-12-10T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "3.7%",
    "forecast": "3.7%",
    "previous": "3.7%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "BLS CPI 新闻稿（2026-12-10）/ 预期来自 ForexFactory（与路透调查一致）",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BLS：11月CPI同比+3.7%（9月同比亦为3.7%；10月同比因上年政府停摆未采集数据未公布）；发布前ForexFactory预期3.7%。"
   },
   {
    "id": "ff-USD-202612120300-FOMCMemberWallerSpea",
