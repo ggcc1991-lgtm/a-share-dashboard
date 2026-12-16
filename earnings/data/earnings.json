@@ -1,6 +1,6 @@
 {
  "schema": "earnings-v2",
- "updated": "2026-12-11T23:35:00+08:00",
+ "updated": "2026-12-17T06:30:00+08:00",
  "consensusSource": "一致预期：A股年度 ashareAnnual 优先 Tushare report_rc / Wind 一致预期，季度仍 Yahoo；日期优先 overrides / Wind 预约披露 / Tushare disclosure_date / HKEXnews > Yahoo > Nasdaq/Zacks。早发/过期规则：importance≥2 或 nextDate∈now±36h，或 nextDate<今天且 lastReported 已覆盖该期时，清空 nextDate（dateStatus=reported）；overrides 不得回填已过期 nextDate。不编造、不抹 importance/旧 overrides。优先 Wind/THS 缓存，Tushare soft-fallback。",
  "consensusAsOf": "2026-12-07",
  "companies": [
@@ -2818,8 +2818,8 @@
    "name": "爱德万测试",
    "region": "JP",
    "currency": "JPY",
-   "nextDate": null,
-   "dateStatus": "unknown",
+   "nextDate": "2027-01-27T14:30:00+08:00",
+   "dateStatus": "confirmed",
    "sources": {
     "consensus": [
      {
@@ -2839,7 +2839,13 @@
       "url": "https://finance.yahoo.com/quote/6857.T/analysis",
       "asOf": "2026-11-24T06:28:17+08:00"
      }
-    ]
+    ],
+    "nextDate": {
+     "name": "Advantest 官网 IR Calendar：FY2026 3rd Quarter Financial Results 计划于 1月27日 15:30 JST 公布",
+     "url": "https://www.advantest.com/en/investors/ir-calendar/",
+     "asOf": "2026-12-17",
+     "note": "官方日程 15:30 JST（北京时间 14:30）；Yahoo 写 18:00+08:00，以官网为准。"
+    }
    },
    "consensus": {
     "epsAvg": 265.09134,
