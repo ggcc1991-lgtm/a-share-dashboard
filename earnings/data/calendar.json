@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-10T23:40:00+08:00",
+ "updated": "2026-12-16T23:40:00+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -1967,57 +1967,57 @@
    "region": "CN",
    "name": "新增人民币贷款（11月）",
    "releaseAt": "2026-12-10T17:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
-   "forecast": "1800亿（Wind一致预期）",
+   "status": "released",
+   "actual": "2200亿",
+   "forecast": "2055亿（Wind一致预期）",
    "previous": "-1000亿",
-   "verdict": null,
-   "diff": null,
+   "verdict": "高于预期",
+   "diff": "+145亿",
    "source": {
-    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-03）",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "中国人民银行2026年11月金融统计数据（2026-12-14公布）/ 澎湃新闻；预期为 Wind一致预期",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34696335"
    },
    "importance": 1,
-   "surprisePct": null,
-   "note": "市场日历（FF）标2026-12-10约17:00，具体时点以人民银行公布为准。"
+   "surprisePct": 7.1,
+   "note": "人民银行12月14日公布：11月人民币贷款增加2200亿元，高于10月；Wind一致预期2055亿元（此前日历所记1800亿为较早口径）。原定发布时间12-10为市场日历约数。"
   },
   {
    "id": "cn-m2-2026-11",
    "region": "CN",
    "name": "M2 同比（11月）",
    "releaseAt": "2026-12-10T17:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "7.1%",
    "forecast": "7.1%（Wind一致预期）",
    "previous": "7.1%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "source": {
-    "name": "ForexFactory 市场日历（日期） / Wind一致预期（2026-12-04，7.05%四舍五入）",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "中国人民银行2026年11月金融统计数据报告（2026-12-14公布，新浪财经转载）；预期为 Wind一致预期",
+    "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkeccki4617877.shtml"
    },
    "importance": 1,
-   "surprisePct": null,
-   "note": "市场日历（FF）标2026-12-10约17:00，具体时点以人民银行公布为准。"
+   "surprisePct": 0.0,
+   "note": "人民银行：11月末M2余额361.04万亿元，同比增长7.1%，与Wind一致预期7.1%一致。"
   },
   {
    "id": "cn-tsf-2026-11",
    "region": "CN",
    "name": "新增社融（11月）",
    "releaseAt": "2026-12-10T17:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "1.60万亿",
    "forecast": "1.93万亿（Wind一致预期）",
    "previous": "1.14万亿",
-   "verdict": null,
-   "diff": null,
+   "verdict": "低于预期",
+   "diff": "-0.33万亿",
    "source": {
-    "name": "Wind一致预期（2026-12-04，19334.6亿元）；日期与贷款/M2同一市场日历窗口",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "中国人民银行2026年11月金融统计数据（2026-12-14公布）/ 澎湃新闻；预期为 Wind一致预期",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34696335"
    },
    "importance": 2,
-   "surprisePct": null,
-   "note": "FF未单列社融；按以往与新增贷款、M2同批公布处理，具体时点以人民银行公布为准。"
+   "surprisePct": -17.1,
+   "note": "人民银行12月14日公布：11月新增社会融资规模1.6万亿元，高于10月；Wind一致预期1.93万亿。华创证券点评称企业债净融资转负拖累社融。"
   },
   {
    "id": "us-cpi-2026-11",
@@ -2146,6 +2146,140 @@
    "actual": null,
    "forecast": "暂无",
    "previous": "暂无",
+   "verdict": null,
+   "diff": null,
+   "impact": "Medium",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1
+  },
+  {
+   "id": "ff-USD-202612152130-CorePPImm",
+   "region": "US",
+   "name": "Core PPI m/m",
+   "releaseAt": "2026-12-15T21:30:00+08:00",
+   "status": "released",
+   "actual": "0.4%",
+   "forecast": "0.2%",
+   "previous": "0.3%（初值；后修正为0.0%）",
+   "verdict": "高于预期",
+   "diff": "+0.2pp",
+   "impact": "High",
+   "source": {
+    "name": "BLS PPI 新闻稿（2026-12-15）/ Economy Facts、Babypips 汇总；预期来自 ForexFactory",
+    "url": "https://economyfacts.us/releases/ppi/2026-11"
+   },
+   "importance": 3,
+   "surprisePct": 100.0,
+   "note": "BLS：11月核心PPI（剔除食品和能源）环比+0.4%（10月初值+0.3%，修正为0.0%），同比+4.9%；发布前ForexFactory预期0.2%。"
+  },
+  {
+   "id": "ff-USD-202612152130-PPImm",
+   "region": "US",
+   "name": "PPI m/m",
+   "releaseAt": "2026-12-15T21:30:00+08:00",
+   "status": "released",
+   "actual": "-0.1%",
+   "forecast": "-0.1%",
+   "previous": "0.3%（初值；后修正为+0.1%）",
+   "verdict": "符合预期",
+   "diff": "0.0pp",
+   "impact": "High",
+   "source": {
+    "name": "BLS PPI 新闻稿（2026-12-15）/ Economy Facts 汇总 BLS 数据；预期来自 ForexFactory",
+    "url": "https://economyfacts.us/releases/ppi/2026-11"
+   },
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BLS：11月季调最终需求PPI环比-0.1%（10月初值+0.3%，修正为+0.1%），同比+5.7%（10月+6.3%）；主因能源（汽油-15.6%），服务+0.5%。发布前ForexFactory预期-0.1%（此前一度为-0.2%，发布前已调整），符合预期。"
+  },
+  {
+   "id": "ff-USD-202612162130-CoreRetailSalesmm",
+   "region": "US",
+   "name": "Core Retail Sales m/m",
+   "releaseAt": "2026-12-16T21:30:00+08:00",
+   "status": "released",
+   "actual": "0.0%",
+   "forecast": "-0.1%",
+   "previous": "0.6%",
+   "verdict": "高于预期",
+   "diff": "+0.1pp",
+   "impact": "High",
+   "source": {
+    "name": "美国人口普查局 11月零售销售预估（CB26-203，2026-12-16），剔除机动车及零部件口径 / ForexFactory",
+    "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+   },
+   "importance": 3,
+   "surprisePct": 100.0,
+   "note": "ForexFactory 核心零售销售为剔除汽车口径（Retail Sales Ex Autos）：普查局表中「Total (excl. motor vehicle & parts)」11月环比0.0%；ForexFactory 公布实际值0.0%、预期-0.1%。剔除汽车和加油站口径为+0.7%。"
+  },
+  {
+   "id": "ff-USD-202612162130-RetailSalesmm",
+   "region": "US",
+   "name": "Retail Sales m/m",
+   "releaseAt": "2026-12-16T21:30:00+08:00",
+   "status": "released",
+   "actual": "0.0%",
+   "forecast": "0.0%",
+   "previous": "0.2%",
+   "verdict": "符合预期",
+   "diff": "0.0pp",
+   "impact": "High",
+   "source": {
+    "name": "美国人口普查局 11月零售销售预估（CB26-203，2026-12-16）/ ForexFactory",
+    "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+   },
+   "importance": 3,
+   "surprisePct": null,
+   "note": "普查局：11月季调零售和餐饮销售额7487亿美元，环比基本持平0.0%，同比+6.2%；10月由+0.2%上修至+0.3%。加油站销售环比-5.3%。ForexFactory预期0.0%。"
+  },
+  {
+   "id": "ff-USD-202612172130-PhillyFedManufacturi",
+   "region": "US",
+   "name": "Philly Fed Manufacturing Index",
+   "releaseAt": "2026-12-17T21:30:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "11.8",
+   "previous": "6.3",
+   "verdict": null,
+   "diff": null,
+   "impact": "Medium",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1
+  },
+  {
+   "id": "ff-USD-202612182300-RevisedUoMConsumerSe",
+   "region": "US",
+   "name": "Revised UoM Consumer Sentiment",
+   "releaseAt": "2026-12-18T23:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "55.8",
+   "previous": "55.7",
+   "verdict": null,
+   "diff": null,
+   "impact": "Medium",
+   "source": {
+    "name": "ForexFactory 周历",
+    "url": "https://www.forexfactory.com/calendar"
+   },
+   "importance": 1
+  },
+  {
+   "id": "ff-USD-202612182300-RevisedUoMInflationE",
+   "region": "US",
+   "name": "Revised UoM Inflation Expectations",
+   "releaseAt": "2026-12-18T23:00:00+08:00",
+   "status": "upcoming",
+   "actual": null,
+   "forecast": "暂无",
+   "previous": "3.5%",
    "verdict": null,
    "diff": null,
    "impact": "Medium",
