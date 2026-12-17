@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-16T23:40:00+08:00",
+ "updated": "2026-12-17T23:50:00+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -347,18 +347,27 @@
    "region": "EU",
    "start": "2026-12-16",
    "end": "2026-12-17",
-   "decisionAt": null,
-   "status": "scheduled",
-   "result": null,
-   "expectation": "暂无",
-   "verdict": null,
+   "decisionAt": "2026-12-17T21:15:00+08:00",
+   "status": "done",
+   "result": "加息25bp：存款便利利率升至2.75%、主要再融资利率2.90%、边际贷款利率3.15%（2026年12月23日生效）；理由为3月以来的能源冲击更持久、预计带来更强通胀压力。工作人员预测：HICP 2026和2027年均3.1%、2028年2.3%、2029年2.0%；核心HICP 2026年2.4%、2027年2.8%；GDP 2026年1.1%、2027年1.4%",
+   "expectation": "路透调查（12月9日）：全部受访经济学家预期12月17日将存款便利利率由2.50%上调至2.75%",
+   "verdict": "符合预期",
    "sources": [
     {
-     "name": "Narwhal API 央行日程",
-     "url": "https://narwhalapi.com/ja/guides/central-bank-meetings/december-2026"
+     "name": "ECB monetary policy decisions 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+     "name": "ECB monetary policy statement 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+    },
+    {
+     "name": "Reuters 经济学家调查 2026-12-09",
+     "url": "https://www.reuters.com/world/ecb-hike-rates-december-17-again-next-quarter-economists-say-2026-12-09/"
     }
    ],
-   "importance": 2
+   "importance": 2,
+   "note": "CNBC：加息至2.75%，符合市场预期，为欧央行2026年第三次加息。不预先承诺利率路径，逐次会议依数据决定。"
   },
   {
    "id": "boj-2026-09",
@@ -2240,18 +2249,20 @@
    "region": "US",
    "name": "Philly Fed Manufacturing Index",
    "releaseAt": "2026-12-17T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "2.3",
    "forecast": "11.8",
    "previous": "6.3",
-   "verdict": null,
-   "diff": null,
+   "verdict": "低于预期",
+   "diff": "-9.5",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "费城联储 Manufacturing Business Outlook Survey（2026年12月，2026-12-17 8:30 ET）；预期来自 ForexFactory",
+    "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": -80.5,
+   "note": "费城联储：12月当前总体商业活动扩散指数由11月的6.3降至2.3，连续第四个月下降，仍为正（约30%企业报告活动增加、27%报告下降）；新订单指数跃升22点至21.5，出货指数26.7，就业指数降至5.3。ForexFactory预期11.8。"
   },
   {
    "id": "ff-USD-202612182300-RevisedUoMConsumerSe",
