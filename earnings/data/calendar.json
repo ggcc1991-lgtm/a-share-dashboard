@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-17T23:50:00+08:00",
+ "updated": "2026-12-18T23:58:00+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -423,17 +423,22 @@
    "start": "2026-12-17",
    "end": "2026-12-18",
    "decisionAt": null,
-   "status": "scheduled",
-   "result": null,
-   "expectation": "暂无",
-   "verdict": null,
+   "status": "done",
+   "result": "加息25bp：政策利率（无担保隔夜拆借利率目标）由约1.25%上调至约1.5%（7–2；Asada Toichiro、Sato Ayano 反对，主张维持现行政策以进一步观察既往加息的累积效应），2026年12月21日生效；补充存款便利利率1.5%、基本贷款利率1.75%。为1989年以来首次一年内三次加息，政策利率为1995年4月以来最高。声明称日本金融环境仍宽松，将继续上调政策利率、调整货币宽松程度；潜在CPI通胀大体符合2%目标，经济活动和物价总体符合10月展望报告的基准情景。",
+   "expectation": "加息25bp至约1.5%（Bloomberg调查，日本时报2026-12-11转述：54位经济学家中53位预期12月18日加息25bp；路透12月调查亦普遍预期加息至1.5%）",
+   "verdict": "符合预期",
    "sources": [
     {
-     "name": "BOJ 会议日程",
-     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
+     "name": "BOJ Change in the Guideline for Money Market Operations（2026-12-18）",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "name": "日本时报：BOJ watchers expect rate hikes in both December and March（2026-12-11，引Bloomberg调查）",
+     "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"
     }
    ],
-   "importance": 2
+   "importance": 2,
+   "note": "BBC/彭博：本次为日本央行2026年第三次加息（6月、9月之后），植田在记者会上表示政策方向是继续加息，但时机和节奏并非预先确定。"
   },
   {
    "id": "us-elec-2026-election-day",
@@ -2269,36 +2274,40 @@
    "region": "US",
    "name": "Revised UoM Consumer Sentiment",
    "releaseAt": "2026-12-18T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "56.4",
    "forecast": "55.8",
    "previous": "55.7",
-   "verdict": null,
-   "diff": null,
+   "verdict": "高于预期",
+   "diff": "+0.6",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "密歇根大学消费者调查 · 2026年12月终值（2026-12-18 10:00 ET）；预期来自 ForexFactory",
+    "url": "https://www.sca.isr.umich.edu/"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": 1.1,
+   "note": "密歇根大学：12月消费者信心终值56.4（初值55.7，11月终值51.5），为2月以来最高；当前状况52.9、预期指数58.7。访谈期11月17日–12月14日。ForexFactory预期55.8。"
   },
   {
    "id": "ff-USD-202612182300-RevisedUoMInflationE",
    "region": "US",
    "name": "Revised UoM Inflation Expectations",
    "releaseAt": "2026-12-18T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "3.5%",
    "forecast": "暂无",
    "previous": "3.5%",
-   "verdict": null,
+   "verdict": "已发布",
    "diff": null,
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "密歇根大学消费者调查 · 2026年12月终值（一年期通胀预期；2026-12-18 10:00 ET）",
+    "url": "https://www.sca.isr.umich.edu/"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": null,
+   "note": "密歇根大学：一年期通胀预期终值3.5%，与12月初值持平（11月3.7%）；长期通胀预期3.2%（11月3.3%）。发布前一致预期暂无。"
   }
  ]
 }
