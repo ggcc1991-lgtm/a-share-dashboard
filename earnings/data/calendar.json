@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-21T06:45:00+08:00",
+ "updated": "2026-12-23T23:55:00+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -154,15 +154,23 @@
    "start": "2026-12-21",
    "end": "2026-12-21",
    "decisionAt": "2026-12-21T09:00:00+08:00",
-   "status": "scheduled",
-   "result": null,
-   "expectation": "暂无",
-   "verdict": null,
+   "status": "done",
+   "result": "1年期3.00%、5年期以上3.50%，均维持不变（连续19个月不变）",
+   "expectation": "维持不变（路透调查26位受访者一致预计维持不变；格隆汇/FX168转载）",
+   "verdict": "符合预期",
    "note": "12月20日为周日，按规则顺延（推算）",
    "sources": [
     {
-     "name": "人民银行 LPR 说明",
-     "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/index.html"
+     "name": "21财经（来源：中国政府网 / 中国人民银行）",
+     "url": "https://m.21jingji.com/article/20261221/herald/0edc15f0183b1b15f38ddf7f5951232f.html"
+    },
+    {
+     "name": "澎湃新闻",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34748605"
+    },
+    {
+     "name": "格隆汇/FX168（路透调查）",
+     "url": "https://www.fx168news.com/article/1128244"
     }
    ],
    "importance": 2
@@ -2314,72 +2322,80 @@
    "region": "US",
    "name": "CB Consumer Confidence",
    "releaseAt": "2026-12-22T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "92.2",
    "forecast": "101.6",
    "previous": "103.3",
-   "verdict": null,
-   "diff": null,
+   "verdict": "低于预期",
+   "diff": "-9.4",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "世界大型企业联合会（The Conference Board）消费者信心新闻稿（2026-12-22 10:00 ET）/ StockAnalysis 汇总；预期来自 ForexFactory",
+    "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": -9.3,
+   "note": "Conference Board：12月消费者信心指数下降10.2点至92.2（11月由103.3下修至102.4），基本回吐11月升幅；现状指数降11.4点至119.9，预期指数降9.2点至73.8（再度低于80）。ForexFactory预期101.6。"
   },
   {
    "id": "ff-USD-202612232130-CorePCEPriceIndexmm",
    "region": "US",
    "name": "Core PCE Price Index m/m",
    "releaseAt": "2026-12-23T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "0.2%",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "BEA Personal Income and Outlays, November 2026（2026-12-23 08:30 EST）/ 预期来自 ForexFactory",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BEA：11月核心PCE物价指数环比+0.2%（10月+0.3%），同比+3.4%；整体PCE环比+0.1%，同比+3.8%。ForexFactory预期0.2%。"
   },
   {
    "id": "ff-USD-202612232130-FinalGDPqq",
    "region": "US",
    "name": "Final GDP q/q",
    "releaseAt": "2026-12-23T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "4.3%",
    "forecast": "4.3%",
    "previous": "4.3%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "符合预期",
+   "diff": "0.0pp",
    "impact": "High",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "BEA GDP (Third Estimate), 3rd Quarter 2026（2026-12-23 08:30 EST）/ 预期来自 ForexFactory",
+    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
    },
-   "importance": 3
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BEA三估：2026Q3实际GDP环比折年+4.3%，与二估相同（初值+3.4%），为2023年三季度以来最快；Q2为+2.2%。投资和出口上修被消费下修抵消。ForexFactory预期4.3%。"
   },
   {
    "id": "ff-USD-202612232130-FinalGDPPriceIndexqq",
    "region": "US",
    "name": "Final GDP Price Index q/q",
    "releaseAt": "2026-12-23T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "2.1%",
    "forecast": "1.9%",
    "previous": "1.9%",
-   "verdict": null,
-   "diff": null,
+   "verdict": "高于预期",
+   "diff": "+0.2pp",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "BEA GDP Price Index（2026年三季度终值，2026-12-23）；ForexFactory 历史：实际 2.1%，预期 1.9%，前值 1.9%",
+    "url": "https://www.bea.gov/data/prices-inflation/gdp-price-index"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": 10.5,
+   "note": "BEA：2026年三季度 GDP 物价指数终值环比折年 +2.1%（二季度 +6.1%）。ForexFactory 实际 2.1%，预期 1.9%，前值 1.9%，高于预期。同期国内购买价格指数终值 +2.8%（二估 +2.7%）；PCE 价格指数 +2.2%、核心 PCE（季）+2.6%，均较二估上修 0.1 个百分点。"
   }
  ]
 }
