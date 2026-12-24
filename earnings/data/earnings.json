@@ -1,6 +1,6 @@
 {
  "schema": "earnings-v2",
- "updated": "2026-12-21T06:45:00+08:00",
+ "updated": "2026-12-24T23:50:00+08:00",
  "consensusSource": "一致预期：A股年度 ashareAnnual 优先 Tushare report_rc / Wind 一致预期，季度仍 Yahoo；日期优先 overrides / Wind 预约披露 / Tushare disclosure_date / HKEXnews > Yahoo > Nasdaq/Zacks。早发/过期规则：importance≥2 或 nextDate∈now±36h，或 nextDate<今天且 lastReported 已覆盖该期时，清空 nextDate（dateStatus=reported）；overrides 不得回填已过期 nextDate。不编造、不抹 importance/旧 overrides。优先 Wind/THS 缓存，Tushare soft-fallback。",
  "consensusAsOf": "2026-12-07",
  "companies": [
@@ -502,13 +502,14 @@
    "name": "台积电(ADR)",
    "region": "TW",
    "currency": "TWD",
-   "nextDate": "2027-01-21",
-   "dateStatus": "estimated",
+   "nextDate": "2027-01-14T14:00:00+08:00",
+   "dateStatus": "confirmed",
    "sources": {
     "nextDate": {
-     "name": "Nasdaq/Zacks 算法预估",
-     "url": "https://www.nasdaq.com/market-activity/stocks/tsm/earnings",
-     "asOf": "2026-12-07T23:27:32+08:00"
+     "name": "TSMC 官网 Financial Calendar：TSMC 4Q'26 Results - Earnings Conference and Conference Call，2027-01-14 14:00（台北时间，即北京时间 14:00）",
+     "url": "https://investor.tsmc.com/english/financial-calendar",
+     "asOf": "2026-12-24",
+     "note": "官方日程 2027-01-14 14:00 台北；原 TSM 为 Nasdaq/Zacks 算法预估 2027-01-21，2330.TW 原为暂无。写入 overrides 防止 refresh 回退。"
     },
     "consensus": [
      {
@@ -1500,8 +1501,8 @@
    "name": "台积电(现股)",
    "region": "TW",
    "currency": "TWD",
-   "nextDate": null,
-   "dateStatus": "unknown",
+   "nextDate": "2027-01-14T14:00:00+08:00",
+   "dateStatus": "confirmed",
    "sources": {
     "consensus": [
      {
@@ -1516,7 +1517,13 @@
       "url": "https://finance.yahoo.com/quote/2330.TW/analysis",
       "asOf": "2026-11-24T06:27:47+08:00"
      }
-    ]
+    ],
+    "nextDate": {
+     "name": "TSMC 官网 Financial Calendar：TSMC 4Q'26 Results - Earnings Conference and Conference Call，2027-01-14 14:00（台北时间，即北京时间 14:00）",
+     "url": "https://investor.tsmc.com/english/financial-calendar",
+     "asOf": "2026-12-24",
+     "note": "官方日程 2027-01-14 14:00 台北；原 TSM 为 Nasdaq/Zacks 算法预估 2027-01-21，2330.TW 原为暂无。写入 overrides 防止 refresh 回退。"
+    }
    },
    "consensus": {
     "epsAvg": 33.14312,
