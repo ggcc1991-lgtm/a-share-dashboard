@@ -1,6 +1,6 @@
 {
  "schema": "earnings-calendar-v1",
- "updated": "2026-12-16T23:40:00+08:00",
+ "updated": "2026-12-23T23:55:00+08:00",
  "meetings": [
   {
    "id": "fomc-2026-09",
@@ -154,15 +154,23 @@
    "start": "2026-12-21",
    "end": "2026-12-21",
    "decisionAt": "2026-12-21T09:00:00+08:00",
-   "status": "scheduled",
-   "result": null,
-   "expectation": "暂无",
-   "verdict": null,
+   "status": "done",
+   "result": "1年期3.00%、5年期以上3.50%，均维持不变（连续19个月不变）",
+   "expectation": "维持不变（路透调查26位受访者一致预计维持不变；格隆汇/FX168转载）",
+   "verdict": "符合预期",
    "note": "12月20日为周日，按规则顺延（推算）",
    "sources": [
     {
-     "name": "人民银行 LPR 说明",
-     "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/index.html"
+     "name": "21财经（来源：中国政府网 / 中国人民银行）",
+     "url": "https://m.21jingji.com/article/20261221/herald/0edc15f0183b1b15f38ddf7f5951232f.html"
+    },
+    {
+     "name": "澎湃新闻",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34748605"
+    },
+    {
+     "name": "格隆汇/FX168（路透调查）",
+     "url": "https://www.fx168news.com/article/1128244"
     }
    ],
    "importance": 2
@@ -347,18 +355,27 @@
    "region": "EU",
    "start": "2026-12-16",
    "end": "2026-12-17",
-   "decisionAt": null,
-   "status": "scheduled",
-   "result": null,
-   "expectation": "暂无",
-   "verdict": null,
+   "decisionAt": "2026-12-17T21:15:00+08:00",
+   "status": "done",
+   "result": "加息25bp：存款便利利率升至2.75%、主要再融资利率2.90%、边际贷款利率3.15%（2026年12月23日生效）；理由为3月以来的能源冲击更持久、预计带来更强通胀压力。工作人员预测：HICP 2026和2027年均3.1%、2028年2.3%、2029年2.0%；核心HICP 2026年2.4%、2027年2.8%；GDP 2026年1.1%、2027年1.4%",
+   "expectation": "路透调查（12月9日）：全部受访经济学家预期12月17日将存款便利利率由2.50%上调至2.75%",
+   "verdict": "符合预期",
    "sources": [
     {
-     "name": "Narwhal API 央行日程",
-     "url": "https://narwhalapi.com/ja/guides/central-bank-meetings/december-2026"
+     "name": "ECB monetary policy decisions 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+     "name": "ECB monetary policy statement 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+    },
+    {
+     "name": "Reuters 经济学家调查 2026-12-09",
+     "url": "https://www.reuters.com/world/ecb-hike-rates-december-17-again-next-quarter-economists-say-2026-12-09/"
     }
    ],
-   "importance": 2
+   "importance": 2,
+   "note": "CNBC：加息至2.75%，符合市场预期，为欧央行2026年第三次加息。不预先承诺利率路径，逐次会议依数据决定。"
   },
   {
    "id": "boj-2026-09",
@@ -414,17 +431,22 @@
    "start": "2026-12-17",
    "end": "2026-12-18",
    "decisionAt": null,
-   "status": "scheduled",
-   "result": null,
-   "expectation": "暂无",
-   "verdict": null,
+   "status": "done",
+   "result": "加息25bp：政策利率（无担保隔夜拆借利率目标）由约1.25%上调至约1.5%（7–2；Asada Toichiro、Sato Ayano 反对，主张维持现行政策以进一步观察既往加息的累积效应），2026年12月21日生效；补充存款便利利率1.5%、基本贷款利率1.75%。为1989年以来首次一年内三次加息，政策利率为1995年4月以来最高。声明称日本金融环境仍宽松，将继续上调政策利率、调整货币宽松程度；潜在CPI通胀大体符合2%目标，经济活动和物价总体符合10月展望报告的基准情景。",
+   "expectation": "加息25bp至约1.5%（Bloomberg调查，日本时报2026-12-11转述：54位经济学家中53位预期12月18日加息25bp；路透12月调查亦普遍预期加息至1.5%）",
+   "verdict": "符合预期",
    "sources": [
     {
-     "name": "BOJ 会议日程",
-     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
+     "name": "BOJ Change in the Guideline for Money Market Operations（2026-12-18）",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "name": "日本时报：BOJ watchers expect rate hikes in both December and March（2026-12-11，引Bloomberg调查）",
+     "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"
     }
    ],
-   "importance": 2
+   "importance": 2,
+   "note": "BBC/彭博：本次为日本央行2026年第三次加息（6月、9月之后），植田在记者会上表示政策方向是继续加息，但时机和节奏并非预先确定。"
   },
   {
    "id": "us-elec-2026-election-day",
@@ -2240,54 +2262,140 @@
    "region": "US",
    "name": "Philly Fed Manufacturing Index",
    "releaseAt": "2026-12-17T21:30:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "2.3",
    "forecast": "11.8",
    "previous": "6.3",
-   "verdict": null,
-   "diff": null,
+   "verdict": "低于预期",
+   "diff": "-9.5",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "费城联储 Manufacturing Business Outlook Survey（2026年12月，2026-12-17 8:30 ET）；预期来自 ForexFactory",
+    "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": -80.5,
+   "note": "费城联储：12月当前总体商业活动扩散指数由11月的6.3降至2.3，连续第四个月下降，仍为正（约30%企业报告活动增加、27%报告下降）；新订单指数跃升22点至21.5，出货指数26.7，就业指数降至5.3。ForexFactory预期11.8。"
   },
   {
    "id": "ff-USD-202612182300-RevisedUoMConsumerSe",
    "region": "US",
    "name": "Revised UoM Consumer Sentiment",
    "releaseAt": "2026-12-18T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "56.4",
    "forecast": "55.8",
    "previous": "55.7",
-   "verdict": null,
-   "diff": null,
+   "verdict": "高于预期",
+   "diff": "+0.6",
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "密歇根大学消费者调查 · 2026年12月终值（2026-12-18 10:00 ET）；预期来自 ForexFactory",
+    "url": "https://www.sca.isr.umich.edu/"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": 1.1,
+   "note": "密歇根大学：12月消费者信心终值56.4（初值55.7，11月终值51.5），为2月以来最高；当前状况52.9、预期指数58.7。访谈期11月17日–12月14日。ForexFactory预期55.8。"
   },
   {
    "id": "ff-USD-202612182300-RevisedUoMInflationE",
    "region": "US",
    "name": "Revised UoM Inflation Expectations",
    "releaseAt": "2026-12-18T23:00:00+08:00",
-   "status": "upcoming",
-   "actual": null,
+   "status": "released",
+   "actual": "3.5%",
    "forecast": "暂无",
    "previous": "3.5%",
-   "verdict": null,
+   "verdict": "已发布",
    "diff": null,
    "impact": "Medium",
    "source": {
-    "name": "ForexFactory 周历",
-    "url": "https://www.forexfactory.com/calendar"
+    "name": "密歇根大学消费者调查 · 2026年12月终值（一年期通胀预期；2026-12-18 10:00 ET）",
+    "url": "https://www.sca.isr.umich.edu/"
    },
-   "importance": 1
+   "importance": 1,
+   "surprisePct": null,
+   "note": "密歇根大学：一年期通胀预期终值3.5%，与12月初值持平（11月3.7%）；长期通胀预期3.2%（11月3.3%）。发布前一致预期暂无。"
+  },
+  {
+   "id": "ff-USD-202612222300-CBConsumerConfidence",
+   "region": "US",
+   "name": "CB Consumer Confidence",
+   "releaseAt": "2026-12-22T23:00:00+08:00",
+   "status": "released",
+   "actual": "92.2",
+   "forecast": "101.6",
+   "previous": "103.3",
+   "verdict": "低于预期",
+   "diff": "-9.4",
+   "impact": "Medium",
+   "source": {
+    "name": "世界大型企业联合会（The Conference Board）消费者信心新闻稿（2026-12-22 10:00 ET）/ StockAnalysis 汇总；预期来自 ForexFactory",
+    "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+   },
+   "importance": 1,
+   "surprisePct": -9.3,
+   "note": "Conference Board：12月消费者信心指数下降10.2点至92.2（11月由103.3下修至102.4），基本回吐11月升幅；现状指数降11.4点至119.9，预期指数降9.2点至73.8（再度低于80）。ForexFactory预期101.6。"
+  },
+  {
+   "id": "ff-USD-202612232130-CorePCEPriceIndexmm",
+   "region": "US",
+   "name": "Core PCE Price Index m/m",
+   "releaseAt": "2026-12-23T21:30:00+08:00",
+   "status": "released",
+   "actual": "0.2%",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "verdict": "符合预期",
+   "diff": "0.0pp",
+   "impact": "High",
+   "source": {
+    "name": "BEA Personal Income and Outlays, November 2026（2026-12-23 08:30 EST）/ 预期来自 ForexFactory",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   },
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BEA：11月核心PCE物价指数环比+0.2%（10月+0.3%），同比+3.4%；整体PCE环比+0.1%，同比+3.8%。ForexFactory预期0.2%。"
+  },
+  {
+   "id": "ff-USD-202612232130-FinalGDPqq",
+   "region": "US",
+   "name": "Final GDP q/q",
+   "releaseAt": "2026-12-23T21:30:00+08:00",
+   "status": "released",
+   "actual": "4.3%",
+   "forecast": "4.3%",
+   "previous": "4.3%",
+   "verdict": "符合预期",
+   "diff": "0.0pp",
+   "impact": "High",
+   "source": {
+    "name": "BEA GDP (Third Estimate), 3rd Quarter 2026（2026-12-23 08:30 EST）/ 预期来自 ForexFactory",
+    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+   },
+   "importance": 3,
+   "surprisePct": 0.0,
+   "note": "BEA三估：2026Q3实际GDP环比折年+4.3%，与二估相同（初值+3.4%），为2023年三季度以来最快；Q2为+2.2%。投资和出口上修被消费下修抵消。ForexFactory预期4.3%。"
+  },
+  {
+   "id": "ff-USD-202612232130-FinalGDPPriceIndexqq",
+   "region": "US",
+   "name": "Final GDP Price Index q/q",
+   "releaseAt": "2026-12-23T21:30:00+08:00",
+   "status": "released",
+   "actual": "2.1%",
+   "forecast": "1.9%",
+   "previous": "1.9%",
+   "verdict": "高于预期",
+   "diff": "+0.2pp",
+   "impact": "Medium",
+   "source": {
+    "name": "BEA GDP Price Index（2026年三季度终值，2026-12-23）；ForexFactory 历史：实际 2.1%，预期 1.9%，前值 1.9%",
+    "url": "https://www.bea.gov/data/prices-inflation/gdp-price-index"
+   },
+   "importance": 1,
+   "surprisePct": 10.5,
+   "note": "BEA：2026年三季度 GDP 物价指数终值环比折年 +2.1%（二季度 +6.1%）。ForexFactory 实际 2.1%，预期 1.9%，前值 1.9%，高于预期。同期国内购买价格指数终值 +2.8%（二估 +2.7%）；PCE 价格指数 +2.2%、核心 PCE（季）+2.6%，均较二估上修 0.1 个百分点。"
   }
  ]
 }
