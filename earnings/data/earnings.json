@@ -1,6 +1,6 @@
 {
  "schema": "earnings-v2",
- "updated": "2026-12-24T23:50:00+08:00",
+ "updated": "2026-12-30T06:40:00+08:00",
  "consensusSource": "一致预期：A股年度 ashareAnnual 优先 Tushare report_rc / Wind 一致预期，季度仍 Yahoo；日期优先 overrides / Wind 预约披露 / Tushare disclosure_date / HKEXnews > Yahoo > Nasdaq/Zacks。早发/过期规则：importance≥2 或 nextDate∈now±36h，或 nextDate<今天且 lastReported 已覆盖该期时，清空 nextDate（dateStatus=reported）；overrides 不得回填已过期 nextDate。不编造、不抹 importance/旧 overrides。优先 Wind/THS 缓存，Tushare soft-fallback。",
  "consensusAsOf": "2026-12-07",
  "companies": [
@@ -2750,8 +2750,8 @@
    "name": "基恩士",
    "region": "JP",
    "currency": "JPY",
-   "nextDate": null,
-   "dateStatus": "unknown",
+   "nextDate": "2027-02-02",
+   "dateStatus": "confirmed",
    "sources": {
     "consensus": [
      {
@@ -2771,7 +2771,13 @@
       "url": "https://finance.yahoo.com/quote/6861.T/analysis",
       "asOf": "2026-11-24T06:28:16+08:00"
      }
-    ]
+    ],
+    "nextDate": {
+     "name": "キーエンス官网 IR：2026年度第3四半期決算公表日 2027年2月2日",
+     "url": "https://www.keyence.co.jp/investor/",
+     "asOf": "2026-12-30",
+     "note": "官网仅公布日期 2027-02-02，未给出时刻；Yahoo 写 2027-02-02T18:00:00+08:00，时刻未获官方确认，故只记日期。"
+    }
    },
    "consensus": {
     "epsAvg": 122.70388,
