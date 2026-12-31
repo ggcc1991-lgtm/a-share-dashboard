@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:14:00+08:00",
+  "generated_at": "2026-12-31T15:33:10+08:00",
   "as_of": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "triggered_count": 8,
@@ -8,20 +8,20 @@
     {
       "id": "csi1000_vix",
       "name": "中证1000 VIX",
-      "value": 28.93,
+      "value": 28.15,
       "unit": "",
       "threshold": 35,
       "status": "watching",
-      "note": "官方QVIX源(optbbs)不可达(TimeoutError)；用 mo2701（15天到期）平值期权隐含波动率作代理（Black-76，隐含远期 5965.5，asOf 2026-12-31）。此为代理非官方QVIX，勿与官方值混用。",
+      "note": "官方QVIX源(optbbs)不可达(TimeoutError)；用 mo2701（15天到期）平值期权隐含波动率作代理（Black-76，隐含远期 5996.2，asOf 2026-12-31）。此为代理非官方QVIX，勿与官方值混用。",
       "source": "新浪 CFFEX MO期权 → ATM IV 代理",
       "meta": {
         "kind": "atm_iv_proxy",
         "contract": "mo2701",
-        "forward": 5965.5,
+        "forward": 5996.2,
         "as_of": "2026-12-31",
         "proxy": true
       },
-      "updated_at": "2026-12-31T12:13:43+08:00"
+      "updated_at": "2026-12-31T15:32:52+08:00"
     },
     {
       "id": "margin_balance",
@@ -46,26 +46,26 @@
         "threshold_alt": 2.48,
         "date": "2026-12-30"
       },
-      "updated_at": "2026-12-31T12:12:25+08:00"
+      "updated_at": "2026-12-31T15:31:40+08:00"
     },
     {
       "id": "im_basis",
       "name": "IM贴水",
-      "value": 100.4,
+      "value": 98.1,
       "threshold": 160,
       "status": "watching",
-      "note": "约定：贴水=现货(中证1000 5974.8@2026-12-31) − IM连续 5874.4；正数=期货贴水；恐慌≥160点；【纠偏未触发】日线与asOf已对齐",
+      "note": "约定：贴水=现货(中证1000 6007.7@2026-12-31) − IM连续 5909.6；正数=期货贴水；恐慌≥160点；【纠偏未触发】日线与asOf已对齐",
       "source": "akshare.stock_zh_index_daily(sh000852)+sina_live_overlay + sina.nf_IM0",
       "unit": "点",
       "meta": {
-        "index": 5974.8,
-        "futures": 5874.4,
+        "index": 6007.67,
+        "futures": 5909.6,
         "convention": "index - futures",
         "as_of": "2026-12-31",
         "correction": false,
         "align_note": ""
       },
-      "updated_at": "2026-12-31T12:12:28+08:00"
+      "updated_at": "2026-12-31T15:31:42+08:00"
     },
     {
       "id": "three_yin",
@@ -73,7 +73,7 @@
       "value": "3根大阴",
       "threshold": "波段内≥3根跌≥2.0%",
       "status": "triggered",
-      "note": "下跌波段：2026-12-21 高点 6259 → 现 5975（-4.5%）。波段内跌≥2.0%的阴线：12-22(-2.02%)、12-23(-2.26%)、12-25(-2.21%)。前3根中第1根不是最大 → 满足（不要求连续）。",
+      "note": "下跌波段：2026-12-21 高点 6259 → 现 6008（-4.0%）。波段内跌≥2.0%的阴线：12-22(-2.02%)、12-23(-2.26%)、12-25(-2.21%)。前3根中第1根不是最大 → 满足（不要求连续）。",
       "source": "akshare.stock_zh_index_daily(sh000852)+sina_live_overlay",
       "unit": "",
       "meta": {
@@ -114,7 +114,7 @@
         ],
         "rule": "v2"
       },
-      "updated_at": "2026-12-31T12:14:00+08:00"
+      "updated_at": "2026-12-31T15:33:10+08:00"
     },
     {
       "id": "vol_shrink_expand",
@@ -126,19 +126,19 @@
       "source": "akshare.stock_zh_index_daily(sh000852)+sina_live_overlay",
       "unit": "",
       "meta": {
-        "last_chg": 1.62,
-        "vol_vs_prev": 0.61,
+        "last_chg": 2.18,
+        "vol_vs_prev": 0.98,
         "rule": "v2"
       },
-      "updated_at": "2026-12-31T12:14:00+08:00"
+      "updated_at": "2026-12-31T15:33:10+08:00"
     },
     {
       "id": "large_small_ratio",
       "name": "大盘小盘比 MAX",
-      "value": 0.6628,
+      "value": 0.6635,
       "threshold": "近90日触250日极值(粘性)",
       "status": "triggered",
-      "note": "比值=沪深300/中证1000，当前 0.6628，250日最高 0.7051（2026-11-26）。近90日触及：2026-11-19(大盘/小盘 250日最高 0.671)、2026-11-20(大盘/小盘 250日最高 0.7001)、2026-11-25(大盘/小盘 250日最高 0.7035)、2026-11-26(大盘/小盘 250日最高 0.7051) 粘性：曾于 2026-11-26 触发，按规则持续有效。",
+      "note": "比值=沪深300/中证1000，当前 0.6635，250日最高 0.7051（2026-11-26）。近90日触及：2026-11-19(大盘/小盘 250日最高 0.671)、2026-11-20(大盘/小盘 250日最高 0.7001)、2026-11-25(大盘/小盘 250日最高 0.7035)、2026-11-26(大盘/小盘 250日最高 0.7051) 粘性：曾于 2026-11-26 触发，按规则持续有效。",
       "source": "akshare.stock_zh_index_daily(sh000300)+sina_live_overlay|akshare.stock_zh_index_daily(sh000852)+sina_live_overlay",
       "unit": "",
       "meta": {
@@ -152,7 +152,7 @@
         "value": 0.7051,
         "rule": "v2"
       },
-      "updated_at": "2026-12-31T12:14:00+08:00"
+      "updated_at": "2026-12-31T15:33:10+08:00"
     },
     {
       "id": "hike_prob",
@@ -161,7 +161,7 @@
       "unit": "%",
       "threshold": "≥50% 且30日+10pp",
       "status": "triggered",
-      "note": "Fed Decision in January? 加息概率 89.1%；Fed Decision in March? 加息概率 62.6%｜最高:Fed Decision in January? 89.1%，30日前基线 55.0%（2026-12-01），变化 +34.1pp。 触发规则：取未来两次FOMC中『任何加息(25bp+50bp+)』的最高概率 P；P≥50% 且较30日前基线提升≥10个百分点 → 红线（'加息概率提升'）；否则观察。触发后若回落仍应持续监控。",
+      "note": "Fed Decision in January? 加息概率 89.1%；Fed Decision in March? 加息概率 63.8%｜最高:Fed Decision in January? 89.1%，30日前基线 55.0%（2026-12-01），变化 +34.1pp。 触发规则：取未来两次FOMC中『任何加息(25bp+50bp+)』的最高概率 P；P≥50% 且较30日前基线提升≥10个百分点 → 红线（'加息概率提升'）；否则观察。触发后若回落仍应持续监控。",
       "source": "Polymarket Gamma/CLOB API",
       "meta": {
         "meetings": [
@@ -173,7 +173,7 @@
           {
             "title": "Fed Decision in March?",
             "url": "https://polymarket.com/event/fed-decision-in-march-2027",
-            "hike": 62.6
+            "hike": 63.8
           }
         ],
         "baseline_30d": 55.0,
@@ -181,12 +181,12 @@
         "rise_pp": 34.1,
         "link": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
       },
-      "updated_at": "2026-12-31T12:14:39+08:00"
+      "updated_at": "2026-12-31T15:33:48+08:00"
     },
     {
       "id": "im_level",
       "name": "IM指数点位",
-      "value": 5874.4,
+      "value": 5909.6,
       "threshold": 6600,
       "status": "triggered",
       "note": "IM连续；红线≤6600；观察带6400–6700",
@@ -198,12 +198,12 @@
           6700
         ]
       },
-      "updated_at": "2026-12-31T12:12:32+08:00"
+      "updated_at": "2026-12-31T15:31:44+08:00"
     },
     {
       "id": "star50",
       "name": "科创50",
-      "value": 1223.72,
+      "value": 1238.45,
       "threshold": 1250,
       "status": "triggered",
       "note": "000688；红线≤1250；观察带1200–1300",
@@ -215,7 +215,7 @@
           1300
         ]
       },
-      "updated_at": "2026-12-31T12:12:35+08:00"
+      "updated_at": "2026-12-31T15:31:46+08:00"
     },
     {
       "id": "jiuquan_sentiment",
@@ -234,7 +234,7 @@
         "last_low_value": 2.07,
         "method": "页面解密数据(JSON.parse截获)"
       },
-      "updated_at": "2026-12-31T12:13:57+08:00"
+      "updated_at": "2026-12-31T15:33:08+08:00"
     },
     {
       "id": "pcr_3of4",
@@ -242,16 +242,16 @@
       "value": "0/4极端(目标4腿)",
       "threshold": "可得目标腿中≥3/4极端(阈值PCR≥1.0)；缺腿=unknown不虚增",
       "status": "watching",
-      "note": "目标腿PCR(持仓Put/Call)：{沪深300:0.695, 中证1000:0.703, 中证500:0.769, 科创:0.53}；参考腿：{上证50:0.712}；缺失目标腿=无（标unknown，不计入触发分母）。启发式≥1.0为偏极端；当前可得4/4，极端0，需≥3才触发。中证500/科创为ETF期权代理(510500/588000)，非CFFEX指数期权。 CFFEX为未到期合约持仓汇总，已禁用默认到期合约。沪深300:io2701,io2703,io2709,io2706,io2702,io2712(近月io2701)；中证1000:mo2701,mo2703,mo2706,mo2702,mo2709,mo2712(近月mo2701)；上证50:ho2701,ho2703,ho2706,ho2709,ho2702,ho2712(近月ho2701)。",
+      "note": "目标腿PCR(持仓Put/Call)：{沪深300:0.711, 中证1000:0.722, 中证500:0.778, 科创:0.54}；参考腿：{上证50:0.732}；缺失目标腿=无（标unknown，不计入触发分母）。启发式≥1.0为偏极端；当前可得4/4，极端0，需≥3才触发。中证500/科创为ETF期权代理(510500/588000)，非CFFEX指数期权。 CFFEX为未到期合约持仓汇总，已禁用默认到期合约。沪深300:io2701,io2703,io2709,io2706,io2702,io2712(近月io2701)；中证1000:mo2701,mo2703,mo2706,mo2702,mo2709,mo2712(近月mo2701)；上证50:ho2701,ho2703,ho2706,ho2709,ho2702,ho2712(近月ho2701)。",
       "source": "cffex_sina+sse_etf_sina",
       "unit": "",
       "meta": {
         "pcr": {
-          "沪深300": 0.695,
-          "中证1000": 0.703,
-          "上证50": 0.712,
-          "中证500": 0.769,
-          "科创": 0.53
+          "沪深300": 0.711,
+          "中证1000": 0.722,
+          "上证50": 0.732,
+          "中证500": 0.778,
+          "科创": 0.54
         },
         "sources": {
           "沪深300": "cffex_sina",
@@ -282,17 +282,17 @@
         "rule": "≥3/4 of available target legs; missing=unknown no inflate",
         "etf_detail": {
           "中证500": {
-            "pcr": 0.769,
-            "call_oi": 948878.0,
-            "put_oi": 729608.0,
+            "pcr": 0.778,
+            "call_oi": 959088.0,
+            "put_oi": 746024.0,
             "n_call": 72,
             "n_put": 72,
             "underlying": "510500"
           },
           "科创": {
-            "pcr": 0.53,
-            "call_oi": 2421143.0,
-            "put_oi": 1284263.0,
+            "pcr": 0.54,
+            "call_oi": 2417583.0,
+            "put_oi": 1304350.0,
             "n_call": 80,
             "n_put": 80,
             "underlying": "588000"
@@ -326,9 +326,9 @@
         },
         "cffex_detail": {
           "沪深300": {
-            "pcr": 0.695,
-            "call_oi": 119985.0,
-            "put_oi": 83415.0,
+            "pcr": 0.711,
+            "call_oi": 117170.0,
+            "put_oi": 83253.0,
             "contracts": [
               "io2701",
               "io2703",
@@ -340,49 +340,49 @@
             "per_contract": [
               {
                 "contract": "io2701",
-                "pcr": 0.598,
-                "call_oi": 63434.0,
-                "put_oi": 37906.0
+                "pcr": 0.624,
+                "call_oi": 59322.0,
+                "put_oi": 37025.0
               },
               {
                 "contract": "io2703",
-                "pcr": 0.681,
-                "call_oi": 27162.0,
-                "put_oi": 18493.0
+                "pcr": 0.678,
+                "call_oi": 27224.0,
+                "put_oi": 18459.0
               },
               {
                 "contract": "io2709",
-                "pcr": 1.19,
-                "call_oi": 7014.0,
-                "put_oi": 8350.0
+                "pcr": 1.184,
+                "call_oi": 7039.0,
+                "put_oi": 8334.0
               },
               {
                 "contract": "io2706",
-                "pcr": 0.773,
-                "call_oi": 13035.0,
-                "put_oi": 10072.0
+                "pcr": 0.765,
+                "call_oi": 13224.0,
+                "put_oi": 10118.0
               },
               {
                 "contract": "io2702",
-                "pcr": 0.849,
-                "call_oi": 8008.0,
-                "put_oi": 6802.0
+                "pcr": 0.827,
+                "call_oi": 8988.0,
+                "put_oi": 7435.0
               },
               {
                 "contract": "io2712",
-                "pcr": 1.345,
-                "call_oi": 1332.0,
-                "put_oi": 1792.0
+                "pcr": 1.371,
+                "call_oi": 1373.0,
+                "put_oi": 1882.0
               }
             ],
             "near": "io2701",
-            "near_pcr": 0.598,
+            "near_pcr": 0.624,
             "as_of": "2026-12-31"
           },
           "中证1000": {
-            "pcr": 0.703,
-            "call_oi": 255038.0,
-            "put_oi": 179302.0,
+            "pcr": 0.722,
+            "call_oi": 248609.0,
+            "put_oi": 179542.0,
             "contracts": [
               "mo2701",
               "mo2703",
@@ -394,49 +394,49 @@
             "per_contract": [
               {
                 "contract": "mo2701",
-                "pcr": 0.691,
-                "call_oi": 132014.0,
-                "put_oi": 91175.0
+                "pcr": 0.721,
+                "call_oi": 124274.0,
+                "put_oi": 89622.0
               },
               {
                 "contract": "mo2703",
-                "pcr": 0.614,
-                "call_oi": 57905.0,
-                "put_oi": 35580.0
+                "pcr": 0.629,
+                "call_oi": 58142.0,
+                "put_oi": 36571.0
               },
               {
                 "contract": "mo2706",
-                "pcr": 0.699,
-                "call_oi": 27352.0,
-                "put_oi": 19111.0
+                "pcr": 0.686,
+                "call_oi": 27676.0,
+                "put_oi": 18991.0
               },
               {
                 "contract": "mo2702",
-                "pcr": 1.143,
-                "call_oi": 15924.0,
-                "put_oi": 18202.0
+                "pcr": 1.157,
+                "call_oi": 16451.0,
+                "put_oi": 19028.0
               },
               {
                 "contract": "mo2709",
                 "pcr": 0.694,
-                "call_oi": 18558.0,
-                "put_oi": 12886.0
+                "call_oi": 18625.0,
+                "put_oi": 12935.0
               },
               {
                 "contract": "mo2712",
-                "pcr": 0.715,
-                "call_oi": 3285.0,
-                "put_oi": 2348.0
+                "pcr": 0.696,
+                "call_oi": 3441.0,
+                "put_oi": 2395.0
               }
             ],
             "near": "mo2701",
-            "near_pcr": 0.691,
+            "near_pcr": 0.721,
             "as_of": "2026-12-31"
           },
           "上证50": {
-            "pcr": 0.712,
-            "call_oi": 38902.0,
-            "put_oi": 27680.0,
+            "pcr": 0.732,
+            "call_oi": 38462.0,
+            "put_oi": 28140.0,
             "contracts": [
               "ho2701",
               "ho2703",
@@ -448,48 +448,48 @@
             "per_contract": [
               {
                 "contract": "ho2701",
-                "pcr": 0.584,
-                "call_oi": 21403.0,
-                "put_oi": 12505.0
+                "pcr": 0.635,
+                "call_oi": 20178.0,
+                "put_oi": 12816.0
               },
               {
                 "contract": "ho2703",
-                "pcr": 0.78,
-                "call_oi": 7208.0,
-                "put_oi": 5620.0
+                "pcr": 0.764,
+                "call_oi": 7374.0,
+                "put_oi": 5637.0
               },
               {
                 "contract": "ho2706",
-                "pcr": 0.885,
-                "call_oi": 3419.0,
-                "put_oi": 3026.0
+                "pcr": 0.882,
+                "call_oi": 3458.0,
+                "put_oi": 3049.0
               },
               {
                 "contract": "ho2709",
-                "pcr": 1.316,
-                "call_oi": 2410.0,
-                "put_oi": 3171.0
+                "pcr": 1.315,
+                "call_oi": 2381.0,
+                "put_oi": 3132.0
               },
               {
                 "contract": "ho2702",
-                "pcr": 0.661,
-                "call_oi": 4101.0,
-                "put_oi": 2712.0
+                "pcr": 0.617,
+                "call_oi": 4632.0,
+                "put_oi": 2859.0
               },
               {
                 "contract": "ho2712",
-                "pcr": 1.789,
-                "call_oi": 361.0,
-                "put_oi": 646.0
+                "pcr": 1.474,
+                "call_oi": 439.0,
+                "put_oi": 647.0
               }
             ],
             "near": "ho2701",
-            "near_pcr": 0.584,
+            "near_pcr": 0.635,
             "as_of": "2026-12-31"
           }
         }
       },
-      "updated_at": "2026-12-31T12:13:23+08:00"
+      "updated_at": "2026-12-31T15:32:32+08:00"
     },
     {
       "id": "tech_six",
@@ -534,20 +534,20 @@
           }
         }
       },
-      "updated_at": "2026-12-31T12:13:48+08:00"
+      "updated_at": "2026-12-31T15:32:53+08:00"
     }
   ],
   "correction": {
     "triggered": true,
     "log": [
-      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6006.20/5866.40/5974.80 v=12645470500",
-      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6006.20/5866.40/5974.80 v=12645470500",
-      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6006.20/5866.40/5974.80 v=12645470500",
-      "sh000300 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 3944.17/3969.32/3943.57/3960.38 v=10696092900",
-      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6006.20/5866.40/5974.80 v=12645470500",
-      "sh000688 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 1212.59/1231.55/1209.69/1223.72 v=494480500",
-      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6006.20/5866.40/5974.80 v=12645470500",
-      "sh000300 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 3944.17/3969.32/3943.57/3960.38 v=10696092900"
+      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6027.81/5866.40/6007.67 v=20259270300",
+      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6027.81/5866.40/6007.67 v=20259270300",
+      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6027.81/5866.40/6007.67 v=20259270300",
+      "sh000300 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 3944.17/3991.66/3943.57/3985.80 v=18694372800",
+      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6027.81/5866.40/6007.67 v=20259270300",
+      "sh000688 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 1212.59/1242.54/1209.69/1238.45 v=908925600",
+      "sh000852 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 5866.40/6027.81/5866.40/6007.67 v=20259270300",
+      "sh000300 纠偏:日线停在2026-12-30，sina/tencent全价追加2026-12-31 o/h/l/c 3944.17/3991.66/3943.57/3985.80 v=18694372800"
     ]
   },
   "strategy": {
@@ -581,7 +581,7 @@
   },
   "disclaimer": "仅供学习研究，不构成投资建议；市场有风险",
   "verdict": {
-    "generated_at": "2026-12-31T12:14:00+08:00",
+    "generated_at": "2026-12-31T15:33:10+08:00",
     "score": 8,
     "total": 12,
     "band": {
@@ -594,7 +594,7 @@
       "sub": "6–8 项触发：信号增多；距下一档（9 项）还差 1 项",
       "gap_next": 1
     },
-    "summary": "已触发：融资余额、3根大阴线、大盘小盘比 MAX、加息概率提升、IM指数点位、科创50、韭圈情绪指数、6大科技点位。最接近触发：中证1000 VIX（17.34%）、IM贴水（37.25%）。",
+    "summary": "已触发：融资余额、3根大阴线、大盘小盘比 MAX、加息概率提升、IM指数点位、科创50、韭圈情绪指数、6大科技点位。最接近触发：中证1000 VIX（19.57%）、IM贴水（38.69%）。",
     "groups": [
       {
         "name": "价格位置",
@@ -606,9 +606,9 @@
             "name": "IM指数点位",
             "status": "triggered",
             "status_cn": "红线",
-            "value_text": "5874.4点",
+            "value_text": "5909.6点",
             "threshold_text": "≤6600",
-            "dist_text": "已越过红线（5874.4 vs 6600）",
+            "dist_text": "已越过红线（5909.6 vs 6600）",
             "dist_pct": 0.0,
             "progress": 1.0
           },
@@ -617,9 +617,9 @@
             "name": "科创50",
             "status": "triggered",
             "status_cn": "红线",
-            "value_text": "1223.7",
+            "value_text": "1238.5",
             "threshold_text": "≤1250",
-            "dist_text": "已越过红线（1223.7 vs 1250）",
+            "dist_text": "已越过红线（1238.5 vs 1250）",
             "dist_pct": 0.0,
             "progress": 1.0
           },
@@ -635,7 +635,7 @@
             "progress": 1.0
           }
         ],
-        "read": "价格已全面到位：IM 5874.4 已跌破 6600；科创50 1223.7 已跌破 1250；科技板块回撤已到位（4/4 回撤≥25%）"
+        "read": "价格已全面到位：IM 5909.6 已跌破 6600；科创50 1238.5 已跌破 1250；科技板块回撤已到位（4/4 回撤≥25%）"
       },
       {
         "name": "恐慌程度",
@@ -647,22 +647,22 @@
             "name": "中证1000 VIX",
             "status": "watching",
             "status_cn": "观察",
-            "value_text": "28.93",
+            "value_text": "28.15",
             "threshold_text": "≥35",
-            "dist_text": "距红线 6.07（需再升 17.34%）",
-            "dist_pct": 17.34,
-            "progress": 0.827
+            "dist_text": "距红线 6.85（需再升 19.57%）",
+            "dist_pct": 19.57,
+            "progress": 0.804
           },
           {
             "id": "im_basis",
             "name": "IM贴水",
             "status": "watching",
             "status_cn": "观察",
-            "value_text": "100.4点",
+            "value_text": "98.1点",
             "threshold_text": "≥160",
-            "dist_text": "距红线 59.6点（需再升 37.25%）",
-            "dist_pct": 37.25,
-            "progress": 0.628
+            "dist_text": "距红线 61.9点（需再升 38.69%）",
+            "dist_pct": 38.69,
+            "progress": 0.613
           },
           {
             "id": "jiuquan_sentiment",
@@ -687,7 +687,7 @@
             "progress": 0
           }
         ],
-        "read": "恐慌升温但未到极致：贴水仅 100.4 点（红线 160）；VIX(代理) 28.93（红线 35）；韭圈情绪 26.67，已处极端恐惧；PCR 0/4极端(目标4腿)"
+        "read": "恐慌升温但未到极致：贴水仅 98.1 点（红线 160）；VIX(代理) 28.15（红线 35）；韭圈情绪 26.67，已处极端恐惧；PCR 0/4极端(目标4腿)"
       },
       {
         "name": "杠杆资金",
@@ -740,7 +740,7 @@
             "name": "大盘小盘比 MAX",
             "status": "triggered",
             "status_cn": "红线",
-            "value_text": "0.6628",
+            "value_text": "0.6635",
             "threshold_text": "近90日触250日极值(粘性)",
             "dist_text": "已触发",
             "dist_pct": null,
@@ -773,101 +773,65 @@
       {
         "id": "csi1000_vix",
         "name": "中证1000 VIX",
-        "dist_pct": 17.34,
-        "dist_text": "距红线 6.07（需再升 17.34%）",
-        "value_text": "28.93",
+        "dist_pct": 19.57,
+        "dist_text": "距红线 6.85（需再升 19.57%）",
+        "value_text": "28.15",
         "threshold_text": "≥35",
-        "progress": 0.827
+        "progress": 0.804
       },
       {
         "id": "im_basis",
         "name": "IM贴水",
-        "dist_pct": 37.25,
-        "dist_text": "距红线 59.6点（需再升 37.25%）",
-        "value_text": "100.4点",
+        "dist_pct": 38.69,
+        "dist_text": "距红线 61.9点（需再升 38.69%）",
+        "value_text": "98.1点",
         "threshold_text": "≥160",
-        "progress": 0.628
+        "progress": 0.613
       }
     ],
     "changes": {
-      "prev_at": "2026-12-30T15:34:38+08:00",
-      "score_prev": 7,
-      "score_delta": 1,
-      "flipped": [
-        {
-          "id": "three_yin",
-          "name": "3根大阴线",
-          "from": "观察",
-          "to": "红线",
-          "dir": "up"
-        }
-      ],
+      "prev_at": "2026-12-31T12:14:00+08:00",
+      "score_prev": 8,
+      "score_delta": 0,
+      "flipped": [],
       "moves": [
         {
           "id": "csi1000_vix",
           "name": "中证1000 VIX",
-          "prev": 30.44,
-          "now": 28.93,
-          "delta": -1.51
-        },
-        {
-          "id": "margin_balance",
-          "name": "融资余额",
-          "prev": 2.152,
-          "now": 2.1439,
-          "delta": -0.0081
+          "prev": 28.93,
+          "now": 28.15,
+          "delta": -0.78
         },
         {
           "id": "im_basis",
           "name": "IM贴水",
-          "prev": 97.6,
-          "now": 100.4,
-          "delta": 2.8
-        },
-        {
-          "id": "three_yin",
-          "name": "3根大阴线",
-          "prev": "4根大阴",
-          "now": "3根大阴",
-          "delta": null
+          "prev": 100.4,
+          "now": 98.1,
+          "delta": -2.3
         },
         {
           "id": "large_small_ratio",
           "name": "大盘小盘比 MAX",
-          "prev": 0.6719,
-          "now": 0.6628,
-          "delta": -0.0091
-        },
-        {
-          "id": "hike_prob",
-          "name": "加息概率提升",
-          "prev": 88.1,
-          "now": 89.1,
-          "delta": 1.0
+          "prev": 0.6628,
+          "now": 0.6635,
+          "delta": 0.0007
         },
         {
           "id": "im_level",
           "name": "IM指数点位",
-          "prev": 5781.8,
-          "now": 5874.4,
-          "delta": 92.6
+          "prev": 5874.4,
+          "now": 5909.6,
+          "delta": 35.2
         },
         {
           "id": "star50",
           "name": "科创50",
-          "prev": 1217.91,
-          "now": 1223.72,
-          "delta": 5.81
-        },
-        {
-          "id": "jiuquan_sentiment",
-          "name": "韭圈情绪指数",
-          "prev": 21.11,
-          "now": 26.67,
-          "delta": 5.56
+          "prev": 1223.72,
+          "now": 1238.45,
+          "delta": 14.73
         }
       ],
-      "text": "红线 7 → 8（+1）；状态翻转：3根大阴线 观察→红线"
+      "text": "红线数持平（8）；无指标状态翻转"
     },
     "advice": {
       "empty": [
