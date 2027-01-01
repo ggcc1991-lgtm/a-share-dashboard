@@ -20,6 +20,16 @@ Each workflow uses its own fetch concurrency group with `cancel-in-progress: fal
 Publish jobs share `dashboard-publish-main` with `cancel-in-progress: false`, so
 concurrent fetches can run together and only the git publish step is serialized.
 
+Fetch jobs record SHA-256 digests of the refreshed files. Publish jobs download
+each artifact into its repo-relative directory (`data`, `sentiment/data`,
+`momentum/data`, or `openrouter/data`) and refuse to run `auto_publish.py` unless
+those files match the fetch hashes. This keeps `actions/upload-artifact@v4` from
+silently dropping parent directories.
+
+On a weekend or holiday, `refresh-bottom.yml` exits 0 when the latest trading day
+is already published, matching the emotion pipeline. PCR history is stamped with
+the latest trading date (`as_of`), never a later calendar day.
+
 ## Secrets
 
 Configure these in GitHub Actions repository secrets:

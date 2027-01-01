@@ -29,6 +29,9 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      skip_publish: ${{ steps.refresh.outputs.skip_publish }}
+      artifact_sha256: ${{ steps.hashes.outputs.artifact_sha256 }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -42,18 +45,30 @@ jobs:
       - name: Install dependencies
         run: python3 -m pip install -r pipelines/requirements.txt
       - name: Refresh bottom data
+        id: refresh
         env:
           TUSHARE_TOKEN: ${{ secrets.TUSHARE_TOKEN }}
           TUSHARE_HTTP_URL: ${{ secrets.TUSHARE_HTTP_URL }}
           GITHUB_WORKSPACE: ${{ github.workspace }}
         run: python3 pipelines/bottom/run_refresh.py
       - name: Validate session snapshot
+        if: steps.refresh.outputs.skip_publish != 'true'
         env:
           SESSION: ${{ github.event_name == 'workflow_dispatch' && inputs.session || (github.event.schedule == '20 4 * * 1-5' && 'noon' || 'close') }}
+          ALLOW_OFF_SESSION: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: |
           DATE=$(python3 -c "import json; print(json.load(open('data/bottom.json'))['as_of'])")
-          python3 pipelines/bottom/bottom_session.py --session "$SESSION" --date "$DATE" --dry-run
+          extra=""
+          if [ "$ALLOW_OFF_SESSION" = "1" ]; then
+            extra="--allow-off-session"
+          fi
+          python3 pipelines/bottom/bottom_session.py --session "$SESSION" --date "$DATE" --dry-run $extra
+      - name: Record fetched file hashes
+        id: hashes
+        if: steps.refresh.outputs.skip_publish != 'true'
+        run: python3 scripts/record_artifact_sha256.py data/bottom.json data/history.json data/extra_history.json data/score_history.json
       - name: Upload refreshed files
+        if: steps.refresh.outputs.skip_publish != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: bottom-refresh
@@ -66,6 +81,7 @@ jobs:
 
   publish:
     needs: refresh
+    if: needs.refresh.outputs.skip_publish != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency:
@@ -87,7 +103,11 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: bottom-refresh
-          path: .
+          path: data
+      - name: Assert downloaded artifact SHA-256
+        env:
+          ARTIFACT_SHA256: ${{ needs.refresh.outputs.artifact_sha256 }}
+        run: python3 scripts/assert_artifact_sha256.py --manifest "$ARTIFACT_SHA256"
       - name: Publish through safety guards
         id: publish
         env:

@@ -29,6 +29,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      artifact_sha256: ${{ steps.hashes.outputs.artifact_sha256 }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -63,6 +65,9 @@ jobs:
       - name: Stop local emotion backend
         if: always()
         run: pkill -f "pipelines/emotion/server/index.js" || pkill -f "server/index.js" || true
+      - name: Record fetched file hashes
+        id: hashes
+        run: python3 scripts/record_artifact_sha256.py sentiment/data/history.json
       - name: Upload refreshed files
         uses: actions/upload-artifact@v4
         with:
@@ -93,7 +98,11 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: emotion-refresh
-          path: .
+          path: sentiment/data
+      - name: Assert downloaded artifact SHA-256
+        env:
+          ARTIFACT_SHA256: ${{ needs.refresh.outputs.artifact_sha256 }}
+        run: python3 scripts/assert_artifact_sha256.py --manifest "$ARTIFACT_SHA256"
       - name: Publish through safety guards
         id: publish
         env:

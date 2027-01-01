@@ -23,6 +23,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    outputs:
+      artifact_sha256: ${{ steps.hashes.outputs.artifact_sha256 }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -41,6 +43,9 @@ jobs:
           TUSHARE_HTTP_URL: ${{ secrets.TUSHARE_HTTP_URL }}
         working-directory: pipelines/etf_momentum
         run: python3 refresh.py
+      - name: Record fetched file hashes
+        id: hashes
+        run: python3 scripts/record_artifact_sha256.py momentum/data/momentum.json
       - name: Upload refreshed files
         uses: actions/upload-artifact@v4
         with:
@@ -71,7 +76,11 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: etf-momentum-refresh
-          path: .
+          path: momentum/data
+      - name: Assert downloaded artifact SHA-256
+        env:
+          ARTIFACT_SHA256: ${{ needs.refresh.outputs.artifact_sha256 }}
+        run: python3 scripts/assert_artifact_sha256.py --manifest "$ARTIFACT_SHA256"
       - name: Publish through safety guards
         id: publish
         env:

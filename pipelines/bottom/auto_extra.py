@@ -2,7 +2,7 @@
 抄底额外指标。csi1000_vix / hike_prob / jiuquan_sentiment 保留原源；
 可替换指数/ETF 序列：akshare/sina 为主（不依赖 tushare），可选 tushare 软回退；
 日线经 live_overlay 新浪纠偏。自动源：Polymarket、中证1000 ATM IV(QVIX代理)、CPO/半导体。"""
-import json, math, signal
+import json, math, os, signal
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -420,14 +420,50 @@ def run(inds):
         if hh:
             since = [x for x in hh if x["d"] >= HIST_START]
             h["jiuquan"] = (since or hh)[-280:]
-        else: _append(h, "jiuquan", {"d": date.today().isoformat(), "v": new["value"]})
+        else:
+            import live_overlay as lo
+            _append(h, "jiuquan", {"d": lo.as_of(), "v": new["value"]})
         h["jiuquan_state"] = st
         _save(h)
         for i, x in enumerate(inds):
             if x["id"] == new["id"]: inds[i] = new
     except Exception as e:
         print("[warn] jiuquan", type(e).__name__, e)
+        prev = _published_jiuquan()
+        if prev:
+            print("[jiuquan] preserved previously published indicator")
+            for i, x in enumerate(inds):
+                if x.get("id") == "jiuquan_sentiment":
+                    inds[i] = prev
+                    break
     return h
+
+
+def _published_jiuquan():
+    """Keep the last good 韭圈 snapshot when the live source is unavailable."""
+    candidates = [
+        ROOT / "data" / "bottom.json",
+        Path(__file__).resolve().parents[2] / "data" / "bottom.json",
+    ]
+    workspace = (os.environ.get("GITHUB_WORKSPACE") or "").strip()
+    if workspace:
+        candidates.append(Path(workspace) / "data" / "bottom.json")
+    for path in candidates:
+        if not path.is_file():
+            continue
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for item in payload.get("indicators") or []:
+            if item.get("id") != "jiuquan_sentiment":
+                continue
+            if item.get("value") in (None, ""):
+                continue
+            if item.get("status") not in ("triggered", "watching"):
+                continue
+            return dict(item)
+    return None
 
 
 # ---------- v2 规则：3根大阴 / 缩量+放量 / 大小盘比MAX(粘性) ----------
