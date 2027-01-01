@@ -8,6 +8,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests, pandas as pd
 import akshare as ak
+import ak_compat
 
 TZ = ZoneInfo("Asia/Shanghai")
 ROOT = Path(__file__).resolve().parent
@@ -39,7 +40,7 @@ def _ak_series(sym: str, kind: str):
     df = None
     try:
         if kind == "index":
-            df = ak.stock_zh_index_daily(symbol=sym)
+            df = ak_compat.index_daily(ak, sym)
         else:
             df = ak.fund_etf_hist_sina(symbol=sym)
     except Exception as e:
@@ -180,7 +181,7 @@ def _atm_iv_proxy_once():
     import live_overlay as lo
     asof = lo.as_of()
     today = date.fromisoformat(asof)  # 绑 asOf，周末不跳到日历日
-    codes = ak.option_cffex_zz1000_list_sina()["中证1000指数"]
+    codes = ak_compat.listed_contracts(ak_compat.cffex_option_list(ak, "zz1000"), "中证1000指数")
     cands = []
     for c in codes:
         y, m = 2000 + int(c[2:4]), int(c[4:6])
@@ -193,7 +194,10 @@ def _atm_iv_proxy_once():
     # 优先 7–60 天到期
     preferred = [x for x in cands if 7 <= x[0] <= 60] or cands
     days, code, exp = sorted(preferred)[0]
-    df = ak.option_cffex_zz1000_spot_sina(symbol=code)
+    spot_fn = ak_compat.cffex_option_spot(ak, "zz1000")
+    if spot_fn is None:
+        raise RuntimeError("akshare zz1000 option spot API missing")
+    df = spot_fn(symbol=code)
     num = lambda col: pd.to_numeric(df[col], errors="coerce")
     df = df.copy()
     df["cm"] = (num("看涨合约-买价") + num("看涨合约-卖价")) / 2
@@ -430,7 +434,7 @@ def run(inds):
 def _idx(sym):
     d = _ak_series(sym, "index")
     if d is None or len(d) == 0:
-        d = ak.stock_zh_index_daily(symbol=sym).copy()
+        d = ak_compat.index_daily(ak, sym).copy()
     else:
         d = d.copy()
     if "date" not in d.columns and "trade_date" in d.columns:

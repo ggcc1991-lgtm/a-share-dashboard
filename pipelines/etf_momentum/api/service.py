@@ -214,9 +214,15 @@ def _sync_trade_calendar(start_date: str, end_date: str) -> list[str]:
     # 2) 回退新浪日历
     # akshare>=1.20.45 将 tool_trade_date_hist_sina 更名为 calendar_trade_date_hist_sina
     if not open_dates:
-        _cal_fn = getattr(ak, "tool_trade_date_hist_sina", None) or getattr(
-            ak, "calendar_trade_date_hist_sina", None
-        )
+        try:
+            _cal_fn = getattr(ak, "tool_trade_date_hist_sina")
+        except AttributeError:
+            _cal_fn = None
+        if _cal_fn is None:
+            try:
+                _cal_fn = getattr(ak, "calendar_trade_date_hist_sina")
+            except AttributeError:
+                _cal_fn = None
         if _cal_fn is None:
             raise RuntimeError("akshare 缺少交易日历接口")
         calendar = _cal_fn()

@@ -2,7 +2,7 @@ name: Refresh GPU rental index
 
 on:
   schedule:
-    - cron: "40 0 * * *"
+    - cron: "43 0 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -16,7 +16,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: dashboard-publish-main
+  group: refresh-gpu-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
-      published: ${{ steps.publish.outputs.published }}
+      skip_publish: ${{ steps.refresh.outputs.skip_publish }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -43,21 +43,56 @@ jobs:
           restore-keys: |
             gpu-history-
       - name: Refresh GPU rental index
+        id: refresh
         env:
           SILICONDATA_TOKEN: ${{ secrets.SILICONDATA_TOKEN }}
-        run: python3 pipelines/gpu/run_refresh.py
+        run: |
+          if [ -z "$SILICONDATA_TOKEN" ]; then
+            echo "SKIP gpu publish: SILICONDATA_TOKEN is not set"
+            echo "skip_publish=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "skip_publish=false" >> "$GITHUB_OUTPUT"
+          python3 pipelines/gpu/run_refresh.py
+      - name: Upload refreshed files
+        if: steps.refresh.outputs.skip_publish != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: gpu-refresh
+          if-no-files-found: error
+          path: openrouter/data/openrouter.json
+
+  publish:
+    needs: refresh
+    if: needs.refresh.outputs.skip_publish != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: dashboard-publish-main
+      cancel-in-progress: false
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download refreshed files
+        uses: actions/download-artifact@v4
+        with:
+          name: gpu-refresh
+          path: .
       - name: Publish through safety guards
         id: publish
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
-          SILICONDATA_TOKEN: ${{ secrets.SILICONDATA_TOKEN }}
         run: |
-          if [ -z "$SILICONDATA_TOKEN" ]; then
-            echo "SKIP gpu publish: SILICONDATA_TOKEN is not set"
-            echo "published=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
           python3 scripts/auto_publish.py --column gpu --dry-run
           if [ "$DRY_RUN" = "true" ]; then
             echo "published=false" >> "$GITHUB_OUTPUT"
@@ -75,8 +110,8 @@ jobs:
           PY
 
   deploy:
-    needs: refresh
-    if: needs.refresh.outputs.published == 'true'
+    needs: publish
+    if: needs.publish.outputs.published == 'true'
     uses: ./.github/workflows/deploy-pages.yml
     permissions:
       contents: read

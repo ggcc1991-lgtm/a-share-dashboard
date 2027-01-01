@@ -101,6 +101,20 @@ console.log('[midday] volume raw', snapshot?.factorScores?.find((f) => f.id === 
 console.log('[midday] gates', JSON.stringify(ms.gateStatus))
 
 if (String(ms.effectiveDate).replace(/-/g, '') !== TODAY && snapshot?.dataMeta?.tradeDateRaw !== TODAY) {
+  const effective = String(ms.effectiveDate || snapshot?.dataMeta?.tradeDateRaw || '').replace(/-/g, '')
+  let publishedHasEffective = false
+  try {
+    if (fs.existsSync(OUT_DASH)) {
+      const published = JSON.parse(fs.readFileSync(OUT_DASH, 'utf8'))
+      publishedHasEffective = (published.days || []).some((d) => String(d.date) === effective)
+    }
+  } catch {
+    publishedHasEffective = false
+  }
+  if (process.env.EMOTION_NON_TRADING_OK === '1' && publishedHasEffective) {
+    console.log('[midday] non-trading day / already up to date')
+    process.exit(0)
+  }
   console.error('[midday] FAIL: effective date is not today — abort export overwrite of prior good day')
   process.exit(2)
 }

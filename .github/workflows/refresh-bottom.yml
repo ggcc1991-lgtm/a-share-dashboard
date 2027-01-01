@@ -22,15 +22,13 @@ permissions:
   id-token: write
 
 concurrency:
-  group: dashboard-publish-main
+  group: refresh-bottom-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    outputs:
-      published: ${{ steps.publish.outputs.published }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -55,6 +53,41 @@ jobs:
         run: |
           DATE=$(python3 -c "import json; print(json.load(open('data/bottom.json'))['as_of'])")
           python3 pipelines/bottom/bottom_session.py --session "$SESSION" --date "$DATE" --dry-run
+      - name: Upload refreshed files
+        uses: actions/upload-artifact@v4
+        with:
+          name: bottom-refresh
+          if-no-files-found: error
+          path: |
+            data/bottom.json
+            data/history.json
+            data/extra_history.json
+            data/score_history.json
+
+  publish:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: dashboard-publish-main
+      cancel-in-progress: false
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download refreshed files
+        uses: actions/download-artifact@v4
+        with:
+          name: bottom-refresh
+          path: .
       - name: Publish through safety guards
         id: publish
         env:
@@ -78,8 +111,8 @@ jobs:
           PY
 
   deploy:
-    needs: refresh
-    if: needs.refresh.outputs.published == 'true'
+    needs: publish
+    if: needs.publish.outputs.published == 'true'
     uses: ./.github/workflows/deploy-pages.yml
     permissions:
       contents: read

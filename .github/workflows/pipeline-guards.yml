@@ -24,6 +24,8 @@ jobs:
           python-version: "3.12"
       - name: Publisher safety tests
         run: python3 scripts/test_auto_publish.py
+      - name: akshare rename compatibility tests
+        run: python3 scripts/test_ak_compat.py
       - name: Validate workflow YAML
         run: |
           python3 -m pip install pyyaml

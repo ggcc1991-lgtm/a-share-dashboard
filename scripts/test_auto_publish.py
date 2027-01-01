@@ -2,13 +2,23 @@
 """Safety tests for auto_publish.py. Uses a local git remote; never touches GitHub."""
 from __future__ import annotations
 
+import base64
+import importlib.util
 import json
+import os
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parent / "auto_publish.py"
+
+
+def load_publisher():
+    spec = importlib.util.spec_from_file_location("auto_publish", SCRIPT)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def git(args, cwd):
@@ -112,6 +122,52 @@ def main() -> int:
         code, payload = run_pub(["--column", "bottom", "--config", str(cfg_path), "--dry-run"])
         ok = code != 0 and "rewrote historical" in json.dumps(payload)
         results.append({"test": "c_rewritten_history", "ok": ok, "code": code, "payload": payload})
+
+        pub = load_publisher()
+        token = "ghs_" + ("B" * 36)
+        old_github = os.environ.get("GITHUB_TOKEN")
+        old_gh = os.environ.get("GH_TOKEN")
+        try:
+            os.environ["GITHUB_TOKEN"] = token
+            os.environ.pop("GH_TOKEN", None)
+            header = pub.git_http_extraheader()
+            env = pub.git_process_env({})
+            decoded = ""
+            if header and header.startswith("AUTHORIZATION: basic "):
+                decoded = base64.b64decode(header.split(" ", 2)[2]).decode("utf-8")
+            leaked = token in json.dumps({"header": header, "env_keys": list(env)})
+            ok = (
+                header is not None
+                and header.startswith("AUTHORIZATION: basic ")
+                and "bearer" not in header.lower()
+                and decoded == f"x-access-token:{token}"
+                and env.get("GIT_CONFIG_KEY_0") == "http.https://github.com/.extraheader"
+                and env.get("GIT_CONFIG_VALUE_0") == header
+                and token not in (env.get("GIT_CONFIG_VALUE_0") or "")
+                and pub.git_auth_args() == []
+                and token not in pub.redact(f"fatal: {token} {header}")
+                and not leaked
+            )
+            results.append({
+                "test": "e_github_https_basic_auth_header",
+                "ok": ok,
+                "header_scheme": None if not header else header.split(" ", 2)[:2],
+                "decoded_user": decoded.split(":", 1)[0] if decoded else "",
+            })
+
+            os.environ.pop("GITHUB_TOKEN", None)
+            os.environ.pop("GH_TOKEN", None)
+            ok = pub.git_http_extraheader() is None and "GIT_CONFIG_VALUE_0" not in pub.git_process_env({})
+            results.append({"test": "e_no_token_uses_existing_git_credentials", "ok": ok})
+        finally:
+            if old_github is None:
+                os.environ.pop("GITHUB_TOKEN", None)
+            else:
+                os.environ["GITHUB_TOKEN"] = old_github
+            if old_gh is None:
+                os.environ.pop("GH_TOKEN", None)
+            else:
+                os.environ["GH_TOKEN"] = old_gh
 
     print(json.dumps({"ok": all(r["ok"] for r in results), "results": results}, ensure_ascii=False, indent=2))
     return 0 if all(r["ok"] for r in results) else 1
