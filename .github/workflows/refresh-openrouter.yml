@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Restore rankings cache
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: |
             pipelines/openrouter/daily_rankings_raw
@@ -68,6 +68,14 @@ jobs:
           name: openrouter-refresh
           if-no-files-found: error
           path: openrouter/data/openrouter.json
+      - name: Save rankings cache
+        if: steps.refresh.outputs.skip_publish != 'true' && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            pipelines/openrouter/daily_rankings_raw
+            pipelines/openrouter/models_catalog.json
+          key: openrouter-rankings-${{ github.run_id }}
 
   publish:
     needs: refresh

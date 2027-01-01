@@ -28,6 +28,8 @@ jobs:
         run: python3 scripts/test_ak_compat.py
       - name: Bottom holiday / PCR / session tests
         run: python3 scripts/test_bottom_pipeline.py
+      - name: OpenRouter cache vs published tests
+        run: python3 scripts/test_openrouter_cache_published.py
       - name: Validate workflow YAML
         run: |
           python3 -m pip install pyyaml
