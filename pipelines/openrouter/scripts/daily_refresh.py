@@ -221,6 +221,15 @@ def published_data_start(dash: dict) -> date | None:
         return None
 
 
+def cache_ahead_of_published(cache_max: date | None, published_end: date | None) -> bool:
+    """True when restored rankings cache is newer than published openrouter.json."""
+    if cache_max is None:
+        return False
+    if published_end is None:
+        return True
+    return cache_max > published_end
+
+
 def main() -> int:
     if not DASH.exists():
         out({"status": "error", "reason": "missing dashboard json"})
@@ -279,10 +288,19 @@ def main() -> int:
         fetched.append(day)
 
     llm_new = bool(fetched)
-    if not llm_new and not gpu_newer:
+    cache_dates = set(have)
+    cache_dates.update(fetched)
+    cache_max = max_date(cache_dates)
+    published_lags_cache = cache_ahead_of_published(cache_max, published_end)
+    # Rebuild from cache whenever published JSON is behind, even if no new
+    # upstream day was fetched. A dry-run or failed publish can leave cache
+    # ahead of main; treating that as no_update would freeze the dashboard.
+    llm_rebuild = llm_new or published_lags_cache
+    if not llm_rebuild and not gpu_newer:
         out({
             "status": "no_update",
             "dataEnd": prev_data_end,
+            "cacheDataEnd": cache_max.isoformat() if cache_max else None,
             "gpuAsOf": prev_gpu_asof,
             "latestCompleteUtcDay": latest_complete.isoformat(),
             "skippedIncomplete": skipped_incomplete,
@@ -312,17 +330,23 @@ def main() -> int:
 
     try:
         n_models = None
-        if llm_new:
-            with JSONL.open("a") as f:
-                for day in fetched:
-                    for row in new_day_rows[day]:
-                        f.write(json.dumps(row, ensure_ascii=False) + chr(10))
-            catalog = api_get("/models", {}, key, timeout=90)
-            cat_list = catalog.get("data") if isinstance(catalog, dict) else catalog
-            if not cat_list:
-                raise RuntimeError("models catalog empty")
-            CATALOG_PATH.write_text(json.dumps(catalog, ensure_ascii=False) + chr(10))
-            n_models = len(cat_list)
+        if llm_rebuild:
+            if fetched:
+                with JSONL.open("a") as f:
+                    for day in fetched:
+                        for row in new_day_rows[day]:
+                            f.write(json.dumps(row, ensure_ascii=False) + chr(10))
+            if fetched or not CATALOG_PATH.exists():
+                catalog = api_get("/models", {}, key, timeout=90)
+                cat_list = catalog.get("data") if isinstance(catalog, dict) else catalog
+                if not cat_list:
+                    raise RuntimeError("models catalog empty")
+                CATALOG_PATH.write_text(json.dumps(catalog, ensure_ascii=False) + chr(10))
+                n_models = len(cat_list)
+            if not JSONL.exists():
+                raise RuntimeError("rankings jsonl missing; cannot rebuild openrouter/data/openrouter.json")
+            if not CATALOG_PATH.exists():
+                raise RuntimeError("models catalog missing; cannot rebuild openrouter/data/openrouter.json")
             for script in ("aggregate.py", "compile_dashboard.py", "enrich_dashboard.py"):
                 proc = subprocess.run(
                     [sys.executable, str(SCRIPTS / script)],
@@ -336,7 +360,7 @@ def main() -> int:
                         script, proc.returncode, (proc.stderr or "")[-1500:], (proc.stdout or "")[-800:]
                     ))
 
-        if llm_new:
+        if llm_rebuild:
             have_after = jsonl_dates()
             have_after_max = max_date(have_after)
             if published_end and (have_after_max is None or have_after_max < published_end):
