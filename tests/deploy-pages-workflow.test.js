@@ -9,6 +9,7 @@ const yml = fs.readFileSync(
 );
 
 test("Pages upload finishes in an earlier job than deploy", () => {
+  assert.match(yml, /workflow_call:/);
   assert.match(yml, /^ {2}build:/m);
   assert.match(yml, /^ {2}deploy:/m);
   assert.match(yml, /needs:\s*build/);
