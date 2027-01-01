@@ -37,6 +37,8 @@ except ImportError:
     print("请先: python3 -m venv .venv && .venv/bin/pip install akshare pandas requests")
     sys.exit(1)
 
+import ak_compat
+
 
 def now_iso() -> str:
     return datetime.now(TZ).isoformat(timespec="seconds")
@@ -71,8 +73,8 @@ def _idx_daily(symbol: str, limit: int = 400, label: str = ""):
     """akshare 日线为主 → 新浪实时纠偏；tushare 仅软回退。返回 (df, source)。"""
     import live_overlay as lo
 
-    df = safe(lambda: ak.stock_zh_index_daily(symbol=symbol), label=label or symbol)
-    src = f"akshare.stock_zh_index_daily({symbol})" if df is not None and len(df) else None
+    df = safe(lambda: ak_compat.index_daily(ak, symbol), label=label or symbol)
+    src = f"akshare.index_daily({symbol})" if df is not None and len(df) else None
     if df is None or not len(df):
         df = _ts_idx(symbol, limit=limit)
         if df is not None and len(df):
@@ -185,7 +187,7 @@ def fetch_csi1000_vix():
                 unit="",
             )
     # fallback: 20日年化实现波动率（仅参考，非正式VIX）
-    df = safe(lambda: ak.stock_zh_index_daily(symbol="sh000852"), label="rvol")
+    df = safe(lambda: ak_compat.index_daily(ak, "sh000852"), label="rvol")
     if df is not None and len(df) > 25:
         rets = df["close"].pct_change().dropna().tail(20)
         rvol = float(rets.std() * math.sqrt(242) * 100)
@@ -1054,11 +1056,7 @@ def _pcr_cffex_leg(list_fn, spot_fn, list_key: str, as_of: str, label: str) -> d
     import refresh_guards as guards
 
     raw = list_fn()
-    listed = None
-    if isinstance(raw, dict):
-        listed = raw.get(list_key) or next((v for v in raw.values() if isinstance(v, (list, tuple))), None)
-    elif isinstance(raw, (list, tuple)):
-        listed = raw
+    listed = ak_compat.listed_contracts(raw, list_key)
     contracts = guards.select_active_cffex_contracts(list(listed or []), as_of)
     if not contracts:
         print(f"[warn] pcr_{label}: no active contracts after filtering expired defaults")
@@ -1115,11 +1113,16 @@ def fetch_pcr():
 
     as_of = lo.as_of()
     cffex_specs = [
-        ("沪深300", ak.option_cffex_hs300_list_sina, ak.option_cffex_hs300_spot_sina, "沪深300指数"),
-        ("中证1000", ak.option_cffex_zz1000_list_sina, ak.option_cffex_zz1000_spot_sina, "中证1000指数"),
-        ("上证50", ak.option_cffex_sz50_list_sina, ak.option_cffex_sz50_spot_sina, "上证50指数"),
+        ("沪深300", "hs300", "沪深300指数"),
+        ("中证1000", "zz1000", "中证1000指数"),
+        ("上证50", "sz50", "上证50指数"),
     ]
-    for key, list_fn, spot_fn, list_key in cffex_specs:
+    for key, kind, list_key in cffex_specs:
+        list_fn = ak_compat.cffex_option_list_fn(ak, kind)
+        spot_fn = ak_compat.cffex_option_spot(ak, kind)
+        if list_fn is None or spot_fn is None:
+            print(f"[warn] pcr_{key}: CFFEX option API unavailable or renamed; skipping leg")
+            continue
         info = safe(lambda lf=list_fn, sf=spot_fn, lk=list_key, k=key: _pcr_cffex_leg(lf, sf, lk, as_of, k),
                     label=f"pcr_{key}")
         if not info or info.get("pcr") is None:
@@ -1272,7 +1275,7 @@ def fetch_history(latest_inds):
     h = {"generated_at": now_iso(), "from": HIST_START}
     idx, _ = _idx_daily("sh000852", limit=N_HIST_FETCH, label="h_1000")
     if idx is None:
-        idx = safe(lambda: ak.stock_zh_index_daily(symbol="sh000852"), label="h_1000")
+        idx = safe(lambda: ak_compat.index_daily(ak, "sh000852"), label="h_1000")
     if idx is not None:
         d = idx.copy()
         d["d"] = pd.to_datetime(d["date"]).dt.strftime("%Y-%m-%d")
@@ -1313,7 +1316,7 @@ def fetch_history(latest_inds):
             h["im_basis"].append({"d": k["d"], "v": round(k["c"] - float(fm[k["d"]]), 1)})
     star, _ = _idx_daily("sh000688", limit=N_HIST_FETCH, label="h_star")
     if star is None:
-        star = safe(lambda: ak.stock_zh_index_daily(symbol="sh000688"), label="h_star")
+        star = safe(lambda: ak_compat.index_daily(ak, "sh000688"), label="h_star")
     if star is not None:
         star = star.copy()
         star["d"] = pd.to_datetime(star["date"]).dt.strftime("%Y-%m-%d")
@@ -1321,7 +1324,7 @@ def fetch_history(latest_inds):
         h["star50"] = [{"d": r.d, "v": round(r.close, 2)} for r in star.itertuples()]
     hs, _ = _idx_daily("sh000300", limit=N_HIST_FETCH, label="h_300")
     if hs is None:
-        hs = safe(lambda: ak.stock_zh_index_daily(symbol="sh000300"), label="h_300")
+        hs = safe(lambda: ak_compat.index_daily(ak, "sh000300"), label="h_300")
     if hs is not None and idx is not None:
         m = hs[["date", "close"]].merge(idx[["date", "close"]], on="date", suffixes=("_3", "_1"))
         m["r"] = m["close_3"] / m["close_1"]
@@ -1525,7 +1528,15 @@ def main():
         fetch_im_level(),
         fetch_star50(),
         fetch_jiuquan(),
-        fetch_pcr(),
+        safe(fetch_pcr, default=indicator(
+            "pcr_3of4",
+            "PCR 3/4",
+            None,
+            "可得目标腿中≥3/4极端(阈值PCR≥1.0)；缺腿=unknown不虚增",
+            "unknown",
+            note="PCR 接口暂不可用或已更名，本轮跳过该指标，不中断刷新。",
+            source="pcr_unavailable",
+        ), label="pcr"),
         fetch_tech(),
     ]
     try:

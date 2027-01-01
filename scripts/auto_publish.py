@@ -8,6 +8,7 @@ Never force-pushes. Only whitelisted repo paths may be written.
 from __future__ import annotations
 
 import argparse
+import base64
 import fcntl
 import hashlib
 import json
@@ -219,9 +220,9 @@ def check_date_keys(remote, candidate, keys: list[str], label: str) -> None:
 
 
 def run(cmd: list[str], cwd: Path | None = None, check: bool = True) -> subprocess.CompletedProcess:
-    proc = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    proc = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, env=git_process_env())
     if check and proc.returncode != 0:
-        shown = " ".join("***" if "AUTHORIZATION:" in part or "bearer " in part.lower() else part for part in cmd)
+        shown = " ".join(redact(part) for part in cmd)
         raise PublishError(
             f"command failed ({proc.returncode}): {shown}\n{redact((proc.stderr or proc.stdout)[-800:])}"
         )
@@ -252,22 +253,51 @@ def github_token() -> str:
     return (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
 
 
+def git_http_extraheader(token: str | None = None) -> str | None:
+    """GitHub HTTPS git auth uses HTTP Basic (x-access-token), not Bearer.
+
+    The token is never placed in the remote URL. Callers should pass the
+    returned header through process environment, not argv.
+    """
+    value = (token if token is not None else github_token()).strip()
+    if not value:
+        return None
+    encoded = base64.b64encode(f"x-access-token:{value}".encode("utf-8")).decode("ascii")
+    return f"AUTHORIZATION: basic {encoded}"
+
+
 def git_auth_args() -> list[str]:
-    token = github_token()
-    if not token:
-        return []
-    return ["-c", f"http.https://github.com/.extraheader=AUTHORIZATION: bearer {token}"]
+    """Kept for callers/tests; auth is applied via git_process_env() instead of argv."""
+    return []
+
+
+def git_process_env(base: dict | None = None) -> dict[str, str]:
+    env = dict(os.environ if base is None else base)
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    header = git_http_extraheader()
+    if not header:
+        return env
+    count = int(env.get("GIT_CONFIG_COUNT") or "0")
+    env["GIT_CONFIG_COUNT"] = str(count + 1)
+    env[f"GIT_CONFIG_KEY_{count}"] = "http.https://github.com/.extraheader"
+    env[f"GIT_CONFIG_VALUE_{count}"] = header
+    return env
 
 
 def redact(text: str) -> str:
     token = github_token()
     if token:
         text = text.replace(token, "***")
+        encoded = base64.b64encode(f"x-access-token:{token}".encode("utf-8")).decode("ascii")
+        text = text.replace(encoded, "***")
+        header = git_http_extraheader(token)
+        if header:
+            text = text.replace(header, "AUTHORIZATION: basic ***")
     return text
 
 
 def clone_main(url: str, dest: Path) -> str:
-    run(["git", *git_auth_args(), "clone", "--branch", "main", "--single-branch", url, str(dest)])
+    run(["git", "clone", "--branch", "main", "--single-branch", url, str(dest)])
     head = run(["git", "rev-parse", "HEAD"], cwd=dest).stdout.strip()
     return head
 
@@ -448,12 +478,11 @@ def publish(args) -> dict:
             return result
         message = args.message or f"{args.column}: auto publish"
         run(["git", "-c", "user.name=dashboard-auto-publish", "-c", "user.email=dashboard-auto-publish@users.noreply.github.com", "commit", "-m", message], cwd=repo_dir)
-        auth = git_auth_args()
-        run(["git", *auth, "fetch", "origin", "main"], cwd=repo_dir)
+        run(["git", "fetch", "origin", "main"], cwd=repo_dir)
         ff = run(["git", "merge-base", "--is-ancestor", "origin/main", "HEAD"], cwd=repo_dir, check=False)
         if ff.returncode != 0:
             raise PublishError("refusing to push: local commit is not a fast-forward of origin/main")
-        run(["git", *auth, "push", "origin", "HEAD:main"], cwd=repo_dir)
+        run(["git", "push", "origin", "HEAD:main"], cwd=repo_dir)
         new_sha = run(["git", "rev-parse", "HEAD"], cwd=repo_dir).stdout.strip()
         result["commit"] = new_sha
         result["status"] = "published"

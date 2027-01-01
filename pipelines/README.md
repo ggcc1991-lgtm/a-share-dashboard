@@ -11,12 +11,14 @@ earnings, feed, feed analysis, and ETF tracker files are not updated here.
 | `refresh-bottom.yml` noon | `20 4 * * 1-5` | weekdays 12:20 |
 | `refresh-bottom.yml` close | `40 7 * * 1-5` | weekdays 15:40 |
 | `refresh-emotion.yml` midday | `30 4 * * 1-5` | weekdays 12:30 |
-| `refresh-emotion.yml` close | `40 7 * * 1-5` | weekdays 15:40 |
+| `refresh-emotion.yml` close | `43 7 * * 1-5` | weekdays 15:43 |
 | `refresh-etf-momentum.yml` | `10 8 * * 1-5` | weekdays 16:10 |
 | `refresh-openrouter.yml` | `40 0 * * *` | daily 08:40 |
-| `refresh-gpu.yml` | `40 0 * * *` | daily 08:40 |
+| `refresh-gpu.yml` | `43 0 * * *` | daily 08:43 |
 
-All publish jobs share the `dashboard-publish-main` concurrency group.
+Each workflow uses its own fetch concurrency group with `cancel-in-progress: false`.
+Publish jobs share `dashboard-publish-main` with `cancel-in-progress: false`, so
+concurrent fetches can run together and only the git publish step is serialized.
 
 ## Secrets
 

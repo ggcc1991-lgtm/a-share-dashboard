@@ -21,20 +21,63 @@ function run(cmd, args, opts = {}) {
   return r;
 }
 
-if (mode === 'calendar') {
-  const r = run('python3', ['-c', "import akshare as ak,json; print('CAL='+json.dumps([str(x).replace('-','') for x in ak.tool_trade_date_hist_sina()['trade_date'][-800:]]))"], { timeout: 30000 });
+function loadTradeCalendar() {
+  const py = [
+    'import json, akshare as ak',
+    'fn = getattr(ak, "tool_trade_date_hist_sina", None) or getattr(ak, "calendar_trade_date_hist_sina", None)',
+    'if fn is None: raise SystemExit("akshare trade calendar API missing")',
+    'cal = fn()',
+    'print("CAL="+json.dumps([str(x).replace("-","")[:8] for x in cal["trade_date"].tolist()]))',
+  ].join('\n');
+  const r = run('python3', ['-c', py], { timeout: 30000 });
   const line = (r.stdout || '').split('\n').find(l => l.startsWith('CAL='));
-  if (r.status !== 0 || !line) throw new Error('交易日历获取失败: ' + (r.stderr || '').slice(-1000));
-  const cal = JSON.parse(line.slice(4));
+  if (r.status !== 0 || !line) throw new Error('交易日历获取失败: ' + (r.stderr || r.stdout || '').slice(-1000));
+  return JSON.parse(line.slice(4));
+}
+
+function publishedLastDate() {
+  if (!fs.existsSync(DASH)) return null;
+  const days = json(DASH).days || [];
+  return days.length ? String(days.at(-1).date) : null;
+}
+
+if (mode === 'calendar') {
+  const cal = loadTradeCalendar();
   if (!cal.length || cal.at(-1) < today) throw new Error('交易日历未覆盖 ' + today);
   console.log('RESULT=' + JSON.stringify({ trading: cal.includes(today), prev: cal.filter(d => d < today).at(-1) }));
   process.exit(0);
 }
 
+let tradeDate = today;
+let nonTradingDay = false;
+try {
+  const cal = loadTradeCalendar();
+  if (cal.length && !cal.includes(today)) {
+    nonTradingDay = true;
+    const lastTrading = cal.filter(d => d <= today).at(-1) || null;
+    const publishedLast = publishedLastDate();
+    if (!lastTrading || (publishedLast && publishedLast >= lastTrading)) {
+      console.log('non-trading day / already up to date');
+      console.log('RESULT=' + JSON.stringify({
+        skipped: true,
+        reason: 'non-trading day / already up to date',
+        today,
+        lastTrading,
+        publishedLast,
+      }));
+      process.exit(0);
+    }
+    tradeDate = lastTrading;
+    console.log(`non-trading day ${today}; latest trading day ${lastTrading} is not yet published`);
+  }
+} catch (e) {
+  console.warn('[calendar] unavailable, continuing with requested date:', e.message || e);
+}
+
 const seed = run(process.execPath, [path.join(ROOT, 'scripts/seed_published_history.mjs')]);
 if (seed.status !== 0) throw new Error('seed published history failed: ' + ((seed.stderr || seed.stdout || '').slice(-2000)));
 
-const target = mode === 'preopen' ? prev : today;
+const target = mode === 'preopen' ? prev : tradeDate;
 const Database = req('better-sqlite3');
 const db = new Database(path.join(ROOT, 'data/market-emotion.db'));
 const algo = 'market-emotion-eod-v3';
@@ -110,6 +153,7 @@ if (needs) {
     DATA_PROVIDER: 'eastmoney',
     EM_SKIP_PUSH2: '1',
     TRADE_DATE: target,
+    EMOTION_NON_TRADING_OK: nonTradingDay ? '1' : '0',
     FAKE_NOW: label(target) + 'T15:31:00+08:00',
     MIDDAY_NOTE: label(target) + ' 午间盘中快照（未收盘，收盘后将覆盖）',
     GITHUB_WORKSPACE: DASH_ROOT,
