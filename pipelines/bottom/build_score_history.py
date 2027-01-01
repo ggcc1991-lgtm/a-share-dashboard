@@ -19,7 +19,11 @@ def smap(arr):
 def main() -> None:
     h = json.loads((ROOT / "data/history.json").read_text(encoding="utf-8"))
     e = json.loads((ROOT / "data/extra_history.json").read_text(encoding="utf-8"))
-    b = json.loads((ROOT / "data/bottom.json").read_text(encoding="utf-8"))
+    # refresh_data writes the live snapshot to latest.json; bottom.json in the
+    # work dir is the seeded published copy and would keep a stale triggered_count.
+    latest_path = ROOT / "data/latest.json"
+    bottom_path = latest_path if latest_path.exists() else (ROOT / "data/bottom.json")
+    b = json.loads(bottom_path.read_text(encoding="utf-8"))
 
     im = smap(h["im_level"])
     st = smap(h["star50"])

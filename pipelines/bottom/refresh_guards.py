@@ -257,6 +257,44 @@ def validate_margin(meta_date: str | None, as_of: str | None, calendar: list[str
     return True, lines
 
 
+def stamp_pcr_history(pcr_hist: list | None, pcr_now: dict | None, as_of: str) -> list:
+    """Append/replace the PCR snapshot on the latest trading date.
+
+    Never records a calendar date strictly after as_of (weekends/holidays).
+    """
+    asof = _iso(as_of)
+    cleaned = []
+    for row in pcr_hist or []:
+        day = _iso(row.get("d"))
+        if not day or (asof and day > asof):
+            continue
+        cleaned.append(row)
+    if asof and pcr_now and not pcr_values_are_frozen_defaults(pcr_now):
+        cleaned = [x for x in cleaned if _iso(x.get("d")) != asof] + [{"d": asof, **pcr_now}]
+    cleaned.sort(key=lambda row: _iso(row.get("d")))
+    return cleaned
+
+
+def should_skip_non_trading_refresh(
+    today: str,
+    trading_days: list[str] | None,
+    published_as_of: str | None,
+) -> tuple[bool, str | None]:
+    """Skip when today is after the latest trading day already published on main."""
+    today_iso = _iso(today)
+    days = [_iso(d) for d in (trading_days or []) if _iso(d)]
+    if not today_iso or not days:
+        return False, None
+    if today_iso in days:
+        return False, today_iso
+    prior = [d for d in days if d <= today_iso]
+    last_trading = prior[-1] if prior else None
+    published = _iso(published_as_of) if published_as_of else ""
+    if last_trading and published and published >= last_trading:
+        return True, last_trading
+    return False, last_trading
+
+
 def validate_pcr(pcr: dict | None, contracts_by_leg: dict | None, as_of: str, sources: dict | None = None) -> tuple[bool, list[str]]:
     lines: list[str] = []
     ok = True

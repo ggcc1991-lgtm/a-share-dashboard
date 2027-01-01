@@ -1273,6 +1273,7 @@ def _hist_since(rows):
 
 def fetch_history(latest_inds):
     h = {"generated_at": now_iso(), "from": HIST_START}
+    asof = None
     idx, _ = _idx_daily("sh000852", limit=N_HIST_FETCH, label="h_1000")
     if idx is None:
         idx = safe(lambda: ak_compat.index_daily(ak, "sh000852"), label="h_1000")
@@ -1363,9 +1364,10 @@ def fetch_history(latest_inds):
     pcr_hist = cleaned
     pcr_ind = next((i for i in latest_inds if i["id"] == "pcr_3of4"), None)
     pcr_now = (pcr_ind.get("meta") or {}).get("pcr") if pcr_ind else None
-    if pcr_now and not guards.pcr_values_are_frozen_defaults(pcr_now):
-        today = datetime.now(TZ).strftime("%Y-%m-%d")
-        pcr_hist = [x for x in pcr_hist if x.get("d") != today] + [{"d": today, **pcr_now}]
+    if not asof:
+        import live_overlay as lo
+        asof = lo.as_of()
+    pcr_hist = guards.stamp_pcr_history(pcr_hist, pcr_now, asof)
     h["pcr"] = _hist_since(pcr_hist)
     h["n"] = len(h.get("csi1000_kline") or h.get("im_level") or [])
     HIST_PATH.write_text(json.dumps(h, ensure_ascii=False), encoding="utf-8")

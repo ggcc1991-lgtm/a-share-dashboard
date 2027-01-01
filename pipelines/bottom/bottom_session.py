@@ -48,7 +48,7 @@ def series_map(obj):
     return out
 
 
-def validate(session: str, date: str, data_dir: Path | None = None) -> dict:
+def validate(session: str, date: str, data_dir: Path | None = None, allow_off_session: bool = False) -> dict:
     problems = []
     notes = []
     root = data_dir or DATA
@@ -75,10 +75,11 @@ def validate(session: str, date: str, data_dir: Path | None = None) -> dict:
             hour = int(generated.split("T", 1)[1][:2])
         except ValueError:
             hour = None
-    if session == "noon" and hour is not None and not (11 <= hour <= 13):
-        problems.append(f"noon session but generated_at hour is {hour}")
-    if session == "close" and hour is not None and hour < 15:
-        problems.append(f"close session but generated_at hour is {hour}")
+    if not allow_off_session:
+        if session == "noon" and hour is not None and not (11 <= hour <= 13):
+            problems.append(f"noon session but generated_at hour is {hour}")
+        if session == "close" and hour is not None and hour < 15:
+            problems.append(f"close session but generated_at hour is {hour}")
 
     indicators = bottom.get("indicators") or []
     if len(indicators) != 12:
@@ -156,8 +157,18 @@ def main() -> int:
     ap.add_argument("--date", required=True)
     ap.add_argument("--dry-run", action="store_true", default=True)
     ap.add_argument("--data-dir", help="Directory containing the four bottom JSON files")
+    ap.add_argument(
+        "--allow-off-session",
+        action="store_true",
+        help="Skip noon/close hour windows so a manual dry-run outside 15:xx can still validate.",
+    )
     args = ap.parse_args()
-    report = validate(args.session, args.date, Path(args.data_dir) if args.data_dir else None)
+    report = validate(
+        args.session,
+        args.date,
+        Path(args.data_dir) if args.data_dir else None,
+        allow_off_session=args.allow_off_session,
+    )
     pub = subprocess.run(
         [sys.executable, str(PUBLISHER), "--column", "bottom", "--dry-run"],
         capture_output=True,

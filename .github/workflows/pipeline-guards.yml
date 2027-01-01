@@ -26,6 +26,8 @@ jobs:
         run: python3 scripts/test_auto_publish.py
       - name: akshare rename compatibility tests
         run: python3 scripts/test_ak_compat.py
+      - name: Bottom holiday / PCR / session tests
+        run: python3 scripts/test_bottom_pipeline.py
       - name: Validate workflow YAML
         run: |
           python3 -m pip install pyyaml
@@ -35,6 +37,8 @@ jobs:
               yaml.safe_load(path.read_text())
               print("ok", path)
           PY
+      - name: Artifact path and SHA-256 mapping
+        run: python3 scripts/test_workflow_artifacts.py
       - name: Secret scan pipeline sources
         run: |
           python3 - <<'PY'
