@@ -1,0 +1,368 @@
+{
+  "repo": "ggcc1991-lgtm/a-share-dashboard",
+  "branch": "main",
+  "remote_url": "https://github.com/ggcc1991-lgtm/a-share-dashboard.git",
+  "pages_base": "https://ggcc1991-lgtm.github.io/a-share-dashboard/",
+  "lock_path": "/tmp/a-share-dashboard-publish.lock",
+  "columns": {
+    "bottom": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "data/bottom.json",
+          "local_path": "data/bottom.json",
+          "required_keys": [
+            "as_of",
+            "generated_at",
+            "indicators",
+            "triggered_count",
+            "total"
+          ],
+          "history": "snapshot",
+          "min_list": {
+            "indicators": 12
+          }
+        },
+        {
+          "repo_path": "data/history.json",
+          "local_path": "data/history.json",
+          "required_keys": [
+            "csi1000_kline",
+            "im_level",
+            "im_basis"
+          ],
+          "history": "append"
+        },
+        {
+          "repo_path": "data/extra_history.json",
+          "local_path": "data/extra_history.json",
+          "required_keys": [
+            "hike_prob",
+            "csi1000_vix",
+            "jiuquan"
+          ],
+          "history": "append"
+        },
+        {
+          "repo_path": "data/score_history.json",
+          "local_path": "data/score_history.json",
+          "required_keys": [
+            "points"
+          ],
+          "history": "append",
+          "ignore_keys": [
+            "live"
+          ]
+        }
+      ],
+      "pages": [
+        "bottom/",
+        "data/bottom.json",
+        "data/history.json",
+        "data/extra_history.json",
+        "data/score_history.json"
+      ],
+      "ui_pages": [
+        "bottom/"
+      ]
+    },
+    "emotion": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "sentiment/data/history.json",
+          "local_path": "sentiment/data/history.json",
+          "required_keys": [
+            "days",
+            "algoVersion"
+          ],
+          "history": "append",
+          "min_list": {
+            "days": 1
+          }
+        }
+      ],
+      "pages": [
+        "sentiment/",
+        "sentiment/data/history.json"
+      ],
+      "ui_pages": [
+        "sentiment/"
+      ]
+    },
+    "etf_momentum": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "momentum/data/momentum.json",
+          "local_path": "momentum/data/momentum.json",
+          "required_keys": [
+            "tradeDate",
+            "ranking",
+            "schemaVersion"
+          ],
+          "history": "snapshot",
+          "min_list": {
+            "ranking": 1
+          },
+          "date_keys": [
+            "tradeDate"
+          ]
+        }
+      ],
+      "pages": [
+        "momentum/",
+        "momentum/data/momentum.json"
+      ],
+      "ui_pages": [
+        "momentum/"
+      ]
+    },
+    "openrouter": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "openrouter/data/openrouter.json",
+          "local_path": "openrouter/data/openrouter.json",
+          "required_keys": [
+            "schemaVersion",
+            "asOf",
+            "token",
+            "revenue"
+          ],
+          "history": "append",
+          "date_keys": [
+            "asOf"
+          ]
+        }
+      ],
+      "pages": [
+        "openrouter/",
+        "openrouter/data/openrouter.json"
+      ],
+      "ui_pages": [
+        "openrouter/"
+      ]
+    },
+    "gpu": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "openrouter/data/openrouter.json",
+          "local_path": "openrouter/data/openrouter.json",
+          "required_keys": [
+            "schemaVersion",
+            "gpuRentalIndex"
+          ],
+          "history": "append"
+        }
+      ],
+      "pages": [
+        "openrouter/",
+        "openrouter/data/openrouter.json"
+      ],
+      "ui_pages": [
+        "openrouter/"
+      ]
+    },
+    "policy": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "policy/snapshot.json",
+          "local_path": "policy/snapshot.json",
+          "required_keys": [
+            "schema",
+            "meta",
+            "sectors"
+          ],
+          "history": "snapshot"
+        },
+        {
+          "repo_path": "policy/home-summary.json",
+          "local_path": "policy/home-summary.json",
+          "required_keys": [
+            "schema",
+            "meta"
+          ],
+          "history": "snapshot"
+        }
+      ],
+      "pages": [
+        "policy/",
+        "policy/snapshot.json",
+        "policy/home-summary.json"
+      ],
+      "ui_pages": [
+        "policy/"
+      ]
+    },
+    "etf_tracker": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "data/etf.json",
+          "local_path": "data/etf.json",
+          "required_keys": [
+            "dates",
+            "series",
+            "etfs"
+          ],
+          "history": "append",
+          "min_list": {
+            "dates": 1,
+            "etfs": 1
+          }
+        }
+      ],
+      "pages": [
+        "etf/",
+        "data/etf.json"
+      ],
+      "ui_pages": [
+        "etf/"
+      ]
+    },
+    "mutual_funds": {
+      "publish_allowed": false,
+      "hold_reason": "Local /workspace/data-dashboard/funds/data/mutual.json is an older 2026-12-02 snapshot. Live main has the 2026-12-23 snapshot from 154f577, and newer snapshots sit on unmerged PR #207. Do not publish the local file.",
+      "files": [
+        {
+          "repo_path": "funds/data/mutual.json",
+          "local_path": "funds/data/mutual.json",
+          "required_keys": [
+            "schemaVersion",
+            "sections",
+            "asOf"
+          ],
+          "history": "append",
+          "date_keys": [
+            "asOf"
+          ]
+        }
+      ],
+      "pages": [
+        "funds/",
+        "funds/data/mutual.json"
+      ],
+      "ui_pages": [
+        "funds/"
+      ]
+    },
+    "private_funds": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "funds/data/private.json",
+          "local_path": "funds/data/private.json",
+          "required_keys": [
+            "schemaVersion",
+            "sections",
+            "asOf"
+          ],
+          "history": "append",
+          "date_keys": [
+            "asOf"
+          ]
+        }
+      ],
+      "pages": [
+        "funds/?view=private",
+        "funds/data/private.json"
+      ],
+      "ui_pages": [
+        "funds/?view=private"
+      ]
+    },
+    "earnings": {
+      "publish_allowed": true,
+      "files": [
+        {
+          "repo_path": "earnings/data/earnings.json",
+          "local_path": "earnings/data/earnings.json",
+          "required_keys": [
+            "schema",
+            "companies"
+          ],
+          "history": "snapshot",
+          "min_list": {
+            "companies": 1
+          }
+        },
+        {
+          "repo_path": "earnings/data/calendar.json",
+          "local_path": "earnings/data/calendar.json",
+          "required_keys": [
+            "schema",
+            "macro",
+            "meetings"
+          ],
+          "history": "snapshot",
+          "min_list": {
+            "macro": 1
+          }
+        }
+      ],
+      "pages": [
+        "earnings/",
+        "earnings/data/earnings.json",
+        "earnings/data/calendar.json"
+      ],
+      "ui_pages": [
+        "earnings/"
+      ]
+    },
+    "feed": {
+      "publish_allowed": false,
+      "hold_reason": "Local feed.json is a degraded Mp2RSS-expired snapshot (42 items) versus 123 items on main. Publishing it would drop public-account and X items.",
+      "files": [
+        {
+          "repo_path": "data/feed.json",
+          "local_path": "data/feed.json",
+          "required_keys": [
+            "items",
+            "updated"
+          ],
+          "history": "rolling",
+          "min_list": {
+            "items": 1
+          }
+        }
+      ],
+      "pages": [
+        "feed/",
+        "data/feed.json"
+      ],
+      "ui_pages": [
+        "feed/"
+      ]
+    },
+    "feed_analysis": {
+      "publish_allowed": false,
+      "hold_reason": "Local feed-analysis.json is older than main and is not paired with the current live feed.",
+      "files": [
+        {
+          "repo_path": "data/feed-analysis.json",
+          "local_path": "data/feed-analysis.json",
+          "required_keys": [
+            "schemaVersion",
+            "title"
+          ],
+          "history": "snapshot",
+          "date_keys": [
+            "updated",
+            "analyzedAt",
+            "generatedAt"
+          ]
+        }
+      ],
+      "pages": [
+        "feed/",
+        "data/feed-analysis.json"
+      ],
+      "ui_pages": [
+        "feed/"
+      ]
+    }
+  }
+}

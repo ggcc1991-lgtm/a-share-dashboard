@@ -1,0 +1,34 @@
+# Runtime / local secrets — never commit
+.env
+.env.*
+**/.env
+**/.env.*
+**/openrouter_api_key.txt
+**/*token*.txt
+**/*secret*
+
+# Pipeline runtime artifacts
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.db
+**/*.db-*
+pipelines/bottom/data/
+pipelines/emotion/data/
+pipelines/etf_momentum/data/
+pipelines/etf_momentum/exports/
+pipelines/openrouter/daily_rankings_raw/
+pipelines/openrouter/enrich_raw/
+pipelines/openrouter/models_catalog.json
+pipelines/openrouter/weekly_embed.json
+pipelines/openrouter/*.csv
+pipelines/openrouter/enrich_summary.json
+pipelines/openrouter/methodology_notes.md
+pipelines/gpu/raw/
+pipelines/gpu/series_30d.json
+pipelines/gpu/gpu_rental_index_latest.json
+pipelines/gpu/gpu_rental_index_table.json
+pipelines/gpu/history_all.json
+pipelines/gpu/gpu_rental_history.jsonl
+pipelines/scratch/

@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
@@ -26,6 +27,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # GITHUB_TOKEN pushes do not start this workflow via on:push.
+          # Data-update workflows call this file after a real commit, and
+          # that caller's GITHUB_SHA is still the pre-push commit, so Pages
+          # must check out the current main tip.
+          ref: main
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

@@ -1,0 +1,84 @@
+name: Refresh GPU rental index
+
+on:
+  schedule:
+    - cron: "40 0 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Run guards only; do not commit or push
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: dashboard-publish-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore GPU history cache
+        uses: actions/cache@v4
+        with:
+          path: pipelines/gpu/gpu_rental_history.jsonl
+          key: gpu-history-${{ github.run_id }}
+          restore-keys: |
+            gpu-history-
+      - name: Refresh GPU rental index
+        env:
+          SILICONDATA_TOKEN: ${{ secrets.SILICONDATA_TOKEN }}
+        run: python3 pipelines/gpu/run_refresh.py
+      - name: Publish through safety guards
+        id: publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          SILICONDATA_TOKEN: ${{ secrets.SILICONDATA_TOKEN }}
+        run: |
+          if [ -z "$SILICONDATA_TOKEN" ]; then
+            echo "SKIP gpu publish: SILICONDATA_TOKEN is not set"
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 scripts/auto_publish.py --column gpu --dry-run
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            echo "dry-run: guards finished, no commit"
+            exit 0
+          fi
+          python3 scripts/auto_publish.py --column gpu --publish --message "gpu: auto refresh" | tee /tmp/publish.json
+          python3 - <<'PY'
+          import json, os
+          status = json.load(open("/tmp/publish.json")).get("status")
+          published = "true" if status == "published" else "false"
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"published={published}\n")
+          print("publish status:", status)
+          PY
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.published == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

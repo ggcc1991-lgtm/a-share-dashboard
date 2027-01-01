@@ -1,0 +1,61 @@
+name: Pipeline safety guards
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "pipelines/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: read
+
+jobs:
+  guards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publisher safety tests
+        run: python3 scripts/test_auto_publish.py
+      - name: Validate workflow YAML
+        run: |
+          python3 -m pip install pyyaml
+          python3 - <<'PY'
+          import pathlib, yaml
+          for path in sorted(pathlib.Path(".github/workflows").glob("*.yml")):
+              yaml.safe_load(path.read_text())
+              print("ok", path)
+          PY
+      - name: Secret scan pipeline sources
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          pats = [
+              re.compile(r"ghp_[A-Za-z0-9]{20,}"),
+              re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
+              re.compile(r"sk-[A-Za-z0-9]{20,}"),
+              re.compile(r"AKIA[0-9A-Z]{16}"),
+              re.compile(r"-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----"),
+          ]
+          hits = []
+          roots = [pathlib.Path("scripts"), pathlib.Path("pipelines"), pathlib.Path(".github")]
+          for root in roots:
+              for path in root.rglob("*"):
+                  if not path.is_file():
+                      continue
+                  text = path.read_text(errors="replace")
+                  for pat in pats:
+                      if pat.search(text):
+                          hits.append(str(path))
+          if hits:
+              print("secret-like values found:", hits)
+              sys.exit(1)
+          print("secret scan clean")
+          PY
